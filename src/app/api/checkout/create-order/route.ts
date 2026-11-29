@@ -172,7 +172,9 @@ export async function POST(req: Request) {
 
   const totalPaise = Math.max(0, built.subtotalPaise - discountPaise + built.shippingPaise);
 
-  const uniqueCategoryIds = Array.from(new Set(built.codLines.map((l) => l.categoryId)));
+  const uniqueCategoryIds = Array.from(
+    new Set(built.codLines.map((l) => l.categoryId).filter(Boolean))
+  );
   const categoryList = await Promise.all(
     uniqueCategoryIds.map((id) => categoryRepo.findById(id))
   );

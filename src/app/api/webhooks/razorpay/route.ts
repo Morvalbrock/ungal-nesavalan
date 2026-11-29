@@ -46,12 +46,15 @@ export async function POST(req: Request) {
       rawWebhookLog: rawBody
     });
     await orderRepo.updateStatus(order.id, "paid");
+    await orderRepo.recordAmountPaid(order.id, record.amountPaise);
     await productRepo.adjustStock(
       order.items.map((i) => ({ productId: i.productId, variantId: i.variantId, delta: -i.quantity }))
     );
 
     // Send order notifications to admin (ungalnesavalan01@gmail.com) and customer
     void sendOrderPlacedNotifications(order.id);
+  } else if (captured && (order.amountPaidPaise === undefined || order.amountPaidPaise === 0)) {
+    await orderRepo.recordAmountPaid(order.id, record.amountPaise);
   } else if (failed) {
     await paymentRepo.updateStatus(record.id, {
       status: "failed",

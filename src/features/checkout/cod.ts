@@ -10,6 +10,7 @@ export interface CodCartLine {
   productId: string;
   categoryId: string;
   linePaise: number;
+  quantity?: number;
 }
 
 export interface CodQuote {
@@ -46,12 +47,13 @@ function ruleForCategory(cat: Category | undefined): Rule {
   return rule;
 }
 
-function advanceForLine(linePaise: number, rule: Rule): number {
-  if (linePaise <= 0) return 0;
+function advanceForLine(line: CodCartLine, rule: Rule): number {
+  if (line.linePaise <= 0) return 0;
+  const qty = typeof line.quantity === "number" && line.quantity > 0 ? line.quantity : 1;
   const raw =
     rule.type === "percent"
-      ? Math.ceil((linePaise * rule.value) / 100)
-      : Math.min(rule.value, linePaise);
+      ? Math.ceil((line.linePaise * rule.value) / 100)
+      : Math.min(rule.value * qty, line.linePaise);
   return Math.max(raw, 0);
 }
 
@@ -72,12 +74,12 @@ export function computeCodDepositForCart(
 
   // Resolve per-line rule; take the strictest min-order across the cart.
   let maxMinOrder = 0;
-  let maxAdvance = 0;
+  let totalAdvance = 0;
   for (const line of lines) {
     const rule = ruleForCategory(categoryById.get(line.categoryId));
     if (rule.minOrderPaise > maxMinOrder) maxMinOrder = rule.minOrderPaise;
-    const adv = advanceForLine(line.linePaise, rule);
-    if (adv > maxAdvance) maxAdvance = adv;
+    const adv = advanceForLine(line, rule);
+    totalAdvance += adv;
   }
 
   if (payablePaise < maxMinOrder) {
@@ -91,7 +93,7 @@ export function computeCodDepositForCart(
   }
 
   // Floor on the deposit; cap at the full payable so we never exceed the order.
-  const deposit = Math.min(Math.max(maxAdvance, GLOBAL_COD.minDepositPaise), payablePaise);
+  const deposit = Math.min(Math.max(totalAdvance, GLOBAL_COD.minDepositPaise), payablePaise);
   return {
     eligible: true,
     depositPaise: deposit,

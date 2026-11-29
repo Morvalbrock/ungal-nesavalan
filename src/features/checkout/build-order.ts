@@ -116,7 +116,8 @@ export async function buildOrderFromCart(
     codLines.push({
       productId: product.id,
       categoryId: product.categoryId,
-      linePaise
+      linePaise,
+      quantity: line.quantity
     });
     items.push({
       id: newId("oi"),

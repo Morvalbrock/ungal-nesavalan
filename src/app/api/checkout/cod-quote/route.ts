@@ -35,7 +35,8 @@ export async function POST(req: Request) {
   const codLines: CodCartLine[] = items.map((i) => ({
     productId: i.productId,
     categoryId: categoryByProduct.get(i.productId) ?? "",
-    linePaise: i.unitPricePaise * i.quantity
+    linePaise: i.unitPricePaise * i.quantity,
+    quantity: i.quantity
   }));
 
   const uniqueCategoryIds = Array.from(
