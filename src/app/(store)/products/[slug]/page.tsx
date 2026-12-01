@@ -4,6 +4,7 @@ import { Container } from "@/components/layout/Container";
 import { ProductCard } from "@/components/product/ProductCard";
 import { ProductGallery } from "@/components/product/ProductGallery";
 import { PurchasePanel } from "@/components/product/PurchasePanel";
+import { AvailableOffers } from "@/components/product/AvailableOffers";
 import { DeliveryChecker } from "@/components/product/DeliveryChecker";
 import { RatingStars } from "@/components/product/RatingStars";
 import { ReviewsSection } from "@/components/product/ReviewsSection";
@@ -11,6 +12,7 @@ import { QuestionsSection } from "@/components/product/QuestionsSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Ornament } from "@/components/home/Ornament";
 import {
+  couponRepo,
   orderRepo,
   productRepo,
   categoryRepo,
@@ -48,15 +50,20 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const product = await productRepo.findBySlug(slug);
   if (!product) notFound();
 
-  const [category, catalog, related, reviewsPage, aggregate, questions, session] = await Promise.all([
+  const [category, catalog, related, reviewsPage, aggregate, questions, session, allCoupons] = await Promise.all([
     categoryRepo.findById(product.categoryId),
     catalogRepo.findBySlug(product.weave),
     productRepo.list({ category: product.categoryId, perPage: 8 }),
     reviewRepo.listByProduct(product.id, { perPage: 10 }),
     reviewRepo.aggregateFor(product.id),
     questionRepo.listByProduct(product.id),
-    getSession()
+    getSession(),
+    couponRepo.list()
   ]);
+  const now = Date.now();
+  const activeCoupons = allCoupons.filter(
+    (c) => c.active && (!c.expiresAt || new Date(c.expiresAt).getTime() >= now)
+  );
   const catalogLabel = catalog?.name ?? product.weave;
   const others = related.items.filter((p) => p.id !== product.id).slice(0, 4);
 
@@ -234,6 +241,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
             <div className="mt-6">
               <PurchasePanel product={product} />
             </div>
+
+            <AvailableOffers coupons={activeCoupons} />
 
             <DeliveryChecker />
 

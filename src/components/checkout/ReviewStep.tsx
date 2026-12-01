@@ -1,11 +1,17 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
+import { CreditCard, Landmark, Smartphone, Sparkles } from "lucide-react";
 import { CartLine } from "@/components/cart/CartLine";
 import { CartSummary } from "@/components/cart/CartSummary";
 import { useCartStore, useCartTotals } from "@/features/cart/cart.store";
 import { useAppliedCouponStore } from "@/features/coupons/applied-coupon.store";
 import type { AddressForm } from "@/features/checkout/checkout.schema";
 import type { ShippingCharge, ShippingDefaults } from "@/types/shipping-charge";
+import type { OnlinePaymentMethod } from "@/types/coupon";
+import {
+  ONLINE_PAYMENT_METHODS,
+  isCouponCompatibleWithPayment
+} from "@/features/coupons/format";
 import { shippingEta, estimatedDeliveryLabel } from "@/features/shipping/calculate";
 import { computeShipping } from "@/features/shipping/compute-shipping";
 import { RECOMMENDED_COURIERS, isRecommendedCourier } from "@/features/shipping/couriers";
@@ -47,6 +53,8 @@ export function ReviewStep({
   onPreferredCourierChange,
   paymentMode,
   onPaymentModeChange,
+  onlineMethod,
+  onOnlineMethodChange,
   shippingCharges,
   shippingDefaults
 }: {
@@ -56,13 +64,21 @@ export function ReviewStep({
   onPreferredCourierChange: (value: string) => void;
   paymentMode: "prepaid" | "cod";
   onPaymentModeChange: (value: "prepaid" | "cod") => void;
+  onlineMethod: OnlinePaymentMethod;
+  onOnlineMethodChange: (value: OnlinePaymentMethod) => void;
   shippingCharges: ShippingCharge[];
   shippingDefaults: ShippingDefaults;
 }) {
   const items = useCartStore((s) => s.items);
   const totals = useCartTotals();
   const applied = useAppliedCouponStore((s) => s.coupon);
-  const discount = applied?.subtotalPaise === totals.subtotal ? applied.discountPaise : 0;
+  const isAppliedValidForPayment = applied
+    ? isCouponCompatibleWithPayment(applied.paymentRestriction, paymentMode, onlineMethod)
+    : false;
+  const discount =
+    applied && applied.subtotalPaise === totals.subtotal && isAppliedValidForPayment
+      ? applied.discountPaise
+      : 0;
 
   const shipping = useMemo(
     () =>
@@ -221,23 +237,78 @@ export function ReviewStep({
         <section className="rounded-2xl border border-purple-100 bg-white p-5 sm:p-6 shadow-xs">
           <h2 className="font-heritage text-xl font-bold text-brand-plum">Payment Options</h2>
           <div className="mt-3.5 space-y-2.5">
-            <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-purple-200/80 p-3.5 text-sm hover:border-brand-purple transition bg-purple-50/20">
-              <input
-                type="radio"
-                name="paymentMode"
-                checked={paymentMode === "prepaid"}
-                onChange={() => onPaymentModeChange("prepaid")}
-                className="mt-0.5 accent-purple-800"
-              />
-              <div>
-                <p className="font-bold text-brand-plum">Pay Full Amount Now (UPI, Cards, Netbanking)</p>
-                <p className="text-xs text-purple-900/60">Instant verification · Priority dispatch from loom within 24 hours.</p>
-              </div>
-            </label>
+            <div
+              className={cn(
+                "rounded-xl border p-3.5 text-sm transition",
+                paymentMode === "prepaid"
+                  ? "border-brand-purple bg-purple-50/40 ring-1 ring-brand-purple/20"
+                  : "border-purple-200/80 bg-purple-50/20 hover:border-brand-purple"
+              )}
+            >
+              <label className="flex cursor-pointer items-start gap-3">
+                <input
+                  type="radio"
+                  name="paymentMode"
+                  checked={paymentMode === "prepaid"}
+                  onChange={() => onPaymentModeChange("prepaid")}
+                  className="mt-0.5 accent-purple-800"
+                />
+                <div className="flex-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <p className="font-bold text-brand-plum">
+                      Online Payment (UPI, Credit/Debit Card, Net Banking)
+                    </p>
+                    <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-900">
+                      <Sparkles className="h-3 w-3" /> Coupon Offers Available
+                    </span>
+                  </div>
+                  <p className="text-xs text-purple-900/60 mt-0.5">
+                    Instant verification · Priority dispatch from loom within 24 hours.
+                  </p>
+                </div>
+              </label>
+
+              {paymentMode === "prepaid" && (
+                <div className="mt-3 ml-6 grid gap-2 sm:grid-cols-3">
+                  {ONLINE_PAYMENT_METHODS.map((m) => {
+                    const selected = onlineMethod === m.id;
+                    const Icon =
+                      m.id === "upi" ? Smartphone : m.id === "card" ? CreditCard : Landmark;
+                    return (
+                      <button
+                        key={m.id}
+                        type="button"
+                        onClick={() => onOnlineMethodChange(m.id)}
+                        className={cn(
+                          "flex items-start gap-2.5 rounded-xl border p-2.5 text-left transition",
+                          selected
+                            ? "border-brand-purple bg-white text-brand-plum ring-1 ring-brand-purple/30 shadow-xs"
+                            : "border-purple-200/70 bg-white/70 text-slate-700 hover:border-brand-purple/50"
+                        )}
+                      >
+                        <Icon
+                          className={cn(
+                            "mt-0.5 h-4 w-4 shrink-0",
+                            selected ? "text-brand-purple" : "text-slate-400"
+                          )}
+                        />
+                        <div>
+                          <p className="text-xs font-bold leading-tight">{m.label}</p>
+                          <p className="text-[10px] text-slate-500 mt-0.5">{m.subtitle}</p>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+
             <label
               className={`flex items-start gap-3 rounded-xl border p-3.5 text-sm transition ${
                 canUseCod
-                  ? "cursor-pointer border-purple-200/80 hover:border-brand-purple bg-purple-50/20"
+                  ? paymentMode === "cod"
+                    ? "cursor-pointer border-brand-purple bg-purple-50/40 ring-1 ring-brand-purple/20"
+                    : "cursor-pointer border-purple-200/80 hover:border-brand-purple bg-purple-50/20"
                   : "cursor-not-allowed border-purple-100 bg-slate-50 opacity-60"
               }`}
             >
@@ -253,7 +324,7 @@ export function ReviewStep({
                 <p className="font-bold text-brand-plum">Cash on Delivery (Tamil Nadu Exclusive)</p>
                 {canUseCod ? (
                   <p className="text-xs text-purple-900/70">
-                    Pay <strong>{formatINR(codDeposit)}</strong> deposit now to confirm loom booking · {formatINR(codDue)} cash upon delivery.
+                    Pay <strong>{formatINR(codDeposit)}</strong> deposit now to confirm loom booking · {formatINR(codDue)} cash upon delivery. Online payment coupons do not apply.
                   </p>
                 ) : !isTnAddress ? (
                   <p className="text-xs text-purple-900/60">
@@ -271,6 +342,22 @@ export function ReviewStep({
           </div>
         </section>
 
+        {/* Coupon Offers */}
+        <section className="rounded-2xl border border-purple-100 bg-white p-5 sm:p-6 shadow-xs">
+          <h2 className="font-heritage text-xl font-bold text-brand-plum mb-3">
+            Coupon Offers &amp; Promo Code
+          </h2>
+          <CouponBox
+            paymentMode={paymentMode}
+            onlineMethod={onlineMethod}
+            customerPhone={address.phone}
+            onSelectOnlinePayment={(method) => {
+              onPaymentModeChange("prepaid");
+              if (method) onOnlineMethodChange(method);
+            }}
+          />
+        </section>
+
         {/* Order items */}
         <section className="rounded-2xl border border-purple-100 bg-white p-5 sm:p-6 shadow-xs">
           <h2 className="font-heritage text-xl font-bold text-brand-plum">Selected Sarees ({items.length})</h2>
@@ -279,27 +366,25 @@ export function ReviewStep({
           </div>
         </section>
 
-        {/* Coupon */}
-        <section className="rounded-2xl border border-purple-100 bg-white p-5 sm:p-6 shadow-xs">
-          <h2 className="font-heritage text-xl font-bold text-brand-plum mb-3">Apply Coupon or Gift Code</h2>
-          <div>
-            <CouponBox />
-          </div>
-        </section>
-
         <PayButton
           address={address}
           amountPaise={chargeNowPaise}
-          couponCode={applied?.code}
+          couponCode={isAppliedValidForPayment ? applied?.code : undefined}
           preferredCourier={preferredCourier || undefined}
           paymentMode={paymentMode}
+          onlineMethod={paymentMode === "prepaid" ? onlineMethod : undefined}
           dueOnDeliveryPaise={paymentMode === "cod" ? codDue : 0}
           disabled={items.length === 0}
         />
       </div>
 
       <div>
-        <CartSummary showCheckoutButton={false} shippingPaise={shipping.shippingPaise} />
+        <CartSummary
+          showCheckoutButton={false}
+          shippingPaise={shipping.shippingPaise}
+          paymentMode={paymentMode}
+          onlineMethod={onlineMethod}
+        />
       </div>
     </div>
   );

@@ -23,6 +23,7 @@ const bodySchema = z.object({
   couponCode: z.string().trim().min(1).max(64).optional(),
   preferredCourier: z.string().trim().min(1).max(50).optional(),
   paymentMode: z.enum(["prepaid", "cod"]).optional(),
+  onlineMethod: z.enum(["upi", "card", "netbanking"]).optional(),
   idempotencyKey: z.string().trim().min(8).max(128).optional(),
   items: z
     .array(
@@ -64,7 +65,15 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "invalid_input", issues: parsed.error.flatten() }, { status: 400 });
   }
 
-  const { address, items, couponCode, preferredCourier, paymentMode: requestedMode, idempotencyKey } = parsed.data;
+  const {
+    address,
+    items,
+    couponCode,
+    preferredCourier,
+    paymentMode: requestedMode,
+    onlineMethod,
+    idempotencyKey
+  } = parsed.data;
 
   // Idempotency: if the browser retries (double-click, flaky network) with the same
   // key, replay the original response instead of creating a second order+payment.
@@ -111,6 +120,69 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "server_error" }, { status: 500 });
   }
 
+  const uniqueCategoryIds = Array.from(
+    new Set(built.codLines.map((l) => l.categoryId).filter(Boolean))
+  );
+  const categoryList = await Promise.all(
+    uniqueCategoryIds.map((id) => categoryRepo.findById(id))
+  );
+  const categoryById = new Map(
+    categoryList.filter((c): c is NonNullable<typeof c> => Boolean(c)).map((c) => [c.id, c])
+  );
+  const preDiscountTotalPaise = Math.max(0, built.subtotalPaise + built.shippingPaise);
+  const codQuotePreliminary = computeCodDepositForCart(built.codLines, categoryById, preDiscountTotalPaise);
+
+  const paymentMode: "prepaid" | "cod" =
+    requestedMode === "cod" &&
+    codQuotePreliminary.eligible &&
+    isTamilNaduAddress({ state: address.state, pincode: address.pincode })
+      ? "cod"
+      : "prepaid";
+
+  // Evaluate coupon BEFORE creating any guest user record so invalid coupons
+  // fail fast without leaving orphan guest rows.
+  let discountPaise = 0;
+  let couponSnapshot;
+  let couponForRedemption;
+  if (couponCode) {
+    const evalResult = await evaluateCoupon({
+      code: couponCode,
+      subtotalPaise: built.subtotalPaise,
+      userId: user?.id ?? null,
+      paymentMode,
+      onlineMethod: paymentMode === "prepaid" ? onlineMethod : undefined,
+      customerPhone: address.phone
+    });
+    if (!evalResult.ok) {
+      return NextResponse.json(
+        { error: evalResult.error, message: couponErrorMessage(evalResult.error, evalResult.coupon) },
+        { status: 400 }
+      );
+    }
+    discountPaise = evalResult.discountPaise;
+    couponSnapshot = {
+      code: evalResult.coupon.code,
+      kind: evalResult.coupon.kind,
+      value: evalResult.coupon.value
+    };
+    couponForRedemption = evalResult.coupon;
+  }
+
+  const totalPaise = Math.max(0, built.subtotalPaise - discountPaise + built.shippingPaise);
+  const codQuote =
+    discountPaise > 0
+      ? computeCodDepositForCart(built.codLines, categoryById, totalPaise)
+      : codQuotePreliminary;
+  const chargeNowPaise = paymentMode === "cod" ? codQuote.depositPaise : totalPaise;
+  const amountDuePaise = paymentMode === "cod" ? totalPaise - chargeNowPaise : 0;
+
+  if (chargeNowPaise < 100) {
+    return NextResponse.json(
+      { error: "invalid_amount", message: "Order amount must be at least 100 paise (₹1.00)" },
+      { status: 400 }
+    );
+  }
+
   if (!user) {
     // Guest checkout: always create a fresh user record (never look up by phone/email —
     // that would let a guest effectively "sign in" as an existing shopper without OTP).
@@ -145,52 +217,6 @@ export async function POST(req: Request) {
       await userRepo.update(user.id, userPatch).catch(() => null);
     }
   }
-
-  let discountPaise = 0;
-  let couponSnapshot;
-  let couponForRedemption;
-  if (couponCode) {
-    const evalResult = await evaluateCoupon({
-      code: couponCode,
-      subtotalPaise: built.subtotalPaise,
-      userId: user.id
-    });
-    if (!evalResult.ok) {
-      return NextResponse.json(
-        { error: evalResult.error, message: couponErrorMessage(evalResult.error) },
-        { status: 400 }
-      );
-    }
-    discountPaise = evalResult.discountPaise;
-    couponSnapshot = {
-      code: evalResult.coupon.code,
-      kind: evalResult.coupon.kind,
-      value: evalResult.coupon.value
-    };
-    couponForRedemption = evalResult.coupon;
-  }
-
-  const totalPaise = Math.max(0, built.subtotalPaise - discountPaise + built.shippingPaise);
-
-  const uniqueCategoryIds = Array.from(
-    new Set(built.codLines.map((l) => l.categoryId).filter(Boolean))
-  );
-  const categoryList = await Promise.all(
-    uniqueCategoryIds.map((id) => categoryRepo.findById(id))
-  );
-  const categoryById = new Map(
-    categoryList.filter((c): c is NonNullable<typeof c> => Boolean(c)).map((c) => [c.id, c])
-  );
-  const codQuote = computeCodDepositForCart(built.codLines, categoryById, totalPaise);
-
-  const paymentMode: "prepaid" | "cod" =
-    requestedMode === "cod" &&
-    codQuote.eligible &&
-    isTamilNaduAddress({ state: address.state, pincode: address.pincode })
-      ? "cod"
-      : "prepaid";
-  const chargeNowPaise = paymentMode === "cod" ? codQuote.depositPaise : totalPaise;
-  const amountDuePaise = paymentMode === "cod" ? totalPaise - chargeNowPaise : 0;
 
   const order = await orderRepo.create({
     userId: user.id,
@@ -232,20 +258,18 @@ export async function POST(req: Request) {
     });
   }
 
-  if (chargeNowPaise < 100) {
-    return NextResponse.json(
-      { error: "invalid_amount", message: "Order amount must be at least 100 paise (₹1.00)" },
-      { status: 400 }
-    );
-  }
-
   const provider = getPaymentProvider();
   let providerOrder;
   try {
     providerOrder = await provider.createOrder({
       amountPaise: chargeNowPaise,
       receipt: order.orderNumber,
-      notes: { orderId: order.id, userId: user.id, paymentMode }
+      notes: {
+        orderId: order.id,
+        userId: user.id,
+        paymentMode,
+        ...(paymentMode === "prepaid" && onlineMethod ? { onlineMethod } : {})
+      }
     });
   } catch (err: unknown) {
     console.error("[create-order] Payment order creation failed:", err);

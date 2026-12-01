@@ -7,6 +7,7 @@ import { useAuth } from "@/features/auth/AuthContext";
 import { track } from "@/features/analytics/track";
 import type { AddressForm } from "@/features/checkout/checkout.schema";
 import type { ShippingCharge, ShippingDefaults } from "@/types/shipping-charge";
+import type { OnlinePaymentMethod } from "@/types/coupon";
 import { AddressStep } from "./AddressStep";
 import { ReviewStep } from "./ReviewStep";
 
@@ -29,6 +30,7 @@ export function CheckoutFlow({
   const [address, setAddress] = useState<AddressForm | null>(null);
   const [preferredCourier, setPreferredCourier] = useState<string>("ST Courier");
   const [paymentMode, setPaymentMode] = useState<"prepaid" | "cod">("prepaid");
+  const [onlineMethod, setOnlineMethod] = useState<OnlinePaymentMethod>("upi");
 
   // Fire begin_checkout once per checkout mount with a non-empty cart.
   useEffect(() => {
@@ -136,6 +138,8 @@ export function CheckoutFlow({
               onPreferredCourierChange={setPreferredCourier}
               paymentMode={paymentMode}
               onPaymentModeChange={setPaymentMode}
+              onlineMethod={onlineMethod}
+              onOnlineMethodChange={setOnlineMethod}
               shippingCharges={shippingCharges}
               shippingDefaults={shippingDefaults}
             />

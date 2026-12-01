@@ -2,21 +2,30 @@
 import Link from "next/link";
 import { useCartTotals } from "@/features/cart/cart.store";
 import { useAppliedCouponStore } from "@/features/coupons/applied-coupon.store";
+import { isCouponCompatibleWithPayment } from "@/features/coupons/format";
+import type { OnlinePaymentMethod } from "@/types/coupon";
 import { formatINR } from "@/lib/utils";
 
 export function CartSummary({
   showCheckoutButton = true,
-  shippingPaise
+  shippingPaise,
+  paymentMode,
+  onlineMethod
 }: {
   showCheckoutButton?: boolean;
   // When undefined, the summary renders "Calculated at checkout" and omits
   // shipping from the total — because shipping is state-based and the state
   // isn't known until the customer picks it in checkout step 2.
   shippingPaise?: number;
+  paymentMode?: "prepaid" | "cod";
+  onlineMethod?: OnlinePaymentMethod;
 }) {
   const { subtotal, count } = useCartTotals();
   const applied = useAppliedCouponStore((s) => s.coupon);
-  const discount = applied?.subtotalPaise === subtotal ? applied.discountPaise : 0;
+  const paymentOk = paymentMode
+    ? isCouponCompatibleWithPayment(applied?.paymentRestriction, paymentMode, onlineMethod)
+    : true;
+  const discount = applied && applied.subtotalPaise === subtotal && paymentOk ? applied.discountPaise : 0;
   const shippingKnown = typeof shippingPaise === "number";
   const total = Math.max(0, subtotal - discount + (shippingKnown ? shippingPaise : 0));
 

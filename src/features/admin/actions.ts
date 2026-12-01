@@ -669,6 +669,13 @@ const couponSchema = z.object({
   kind: z.enum(["percent", "fixed"]),
   value: z.coerce.number().min(1),
   minSubtotalPaise: z.coerce.number().int().min(0).default(0),
+  maxDiscountPaise: z
+    .union([z.coerce.number().int().min(1), z.literal("").transform(() => null)])
+    .nullable()
+    .optional(),
+  description: z.string().trim().max(240).optional(),
+  paymentRestriction: z.enum(["all", "online", "upi", "card", "netbanking"]).default("online"),
+  firstOrderOnly: z.boolean().default(false),
   maxRedemptions: z
     .union([z.coerce.number().int().min(1), z.literal("").transform(() => null)])
     .nullable()
@@ -703,6 +710,10 @@ export async function upsertCoupon(values: CouponFormValues): Promise<ActionResu
     kind: d.kind,
     value: d.value,
     minSubtotalPaise: d.minSubtotalPaise,
+    maxDiscountPaise: d.maxDiscountPaise ?? null,
+    description: d.description?.trim() || undefined,
+    paymentRestriction: d.paymentRestriction,
+    firstOrderOnly: d.firstOrderOnly,
     maxRedemptions: d.maxRedemptions ?? null,
     perUserLimit: d.perUserLimit,
     expiresAt: d.expiresAt ? new Date(d.expiresAt).toISOString() : null,

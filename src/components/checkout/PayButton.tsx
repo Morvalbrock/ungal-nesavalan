@@ -2,9 +2,10 @@
 import Script from "next/script";
 import { useCallback, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { useCartStore } from "@/features/cart/cart.store";
+import { useCartStore, useCartTotals } from "@/features/cart/cart.store";
 import { useAppliedCouponStore } from "@/features/coupons/applied-coupon.store";
 import type { AddressForm } from "@/features/checkout/checkout.schema";
+import type { OnlinePaymentMethod } from "@/types/coupon";
 import { formatINR } from "@/lib/utils";
 
 function makeIdempotencyKey(): string {
@@ -35,7 +36,7 @@ interface RazorpayOptions {
   description: string;
   order_id: string;
   handler: (r: { razorpay_order_id: string; razorpay_payment_id: string; razorpay_signature: string }) => void;
-  prefill?: { name?: string; email?: string; contact?: string };
+  prefill?: { name?: string; email?: string; contact?: string; method?: "upi" | "card" | "netbanking" };
   theme?: { color?: string };
   modal?: { ondismiss?: () => void };
 }
@@ -56,6 +57,7 @@ export function PayButton({
   couponCode,
   preferredCourier,
   paymentMode = "prepaid",
+  onlineMethod,
   dueOnDeliveryPaise = 0
 }: {
   address: AddressForm;
@@ -64,10 +66,12 @@ export function PayButton({
   couponCode?: string;
   preferredCourier?: string;
   paymentMode?: "prepaid" | "cod";
+  onlineMethod?: OnlinePaymentMethod;
   dueOnDeliveryPaise?: number;
 }) {
   const router = useRouter();
   const items = useCartStore((s) => s.items);
+  const { subtotal } = useCartTotals();
   const clear = useCartStore((s) => s.clear);
   const clearCoupon = useAppliedCouponStore((s) => s.clear);
   const [scriptReady, setScriptReady] = useState(false);
@@ -106,6 +110,28 @@ export function PayButton({
     setError(null);
     setBusy(true);
 
+    // Pre-flight coupon eligibility check before creating the payment order.
+    if (couponCode) {
+      const checkRes = await fetch("/api/checkout/apply-coupon", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          code: couponCode,
+          subtotalPaise: subtotal,
+          paymentMode,
+          onlineMethod: paymentMode === "prepaid" ? onlineMethod : undefined,
+          customerPhone: address.phone
+        })
+      });
+      if (!checkRes.ok) {
+        const checkBody = (await checkRes.json().catch(() => ({}))) as { message?: string };
+        clearCoupon();
+        setError(checkBody.message ?? "Applied coupon is no longer eligible. Please review your order total.");
+        setBusy(false);
+        return;
+      }
+    }
+
     const res = await fetch("/api/checkout/create-order", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -114,6 +140,7 @@ export function PayButton({
         couponCode,
         preferredCourier,
         paymentMode,
+        onlineMethod: paymentMode === "prepaid" ? onlineMethod : undefined,
         idempotencyKey: idempotencyKeyRef.current,
         items: items.map((i) => ({
           productId: i.productId,
@@ -128,6 +155,22 @@ export function PayButton({
       if (res.status === 401) {
         router.push("/login?next=/checkout");
         return;
+      }
+      if (
+        body.error &&
+        [
+          "not_found",
+          "inactive",
+          "expired",
+          "below_minimum",
+          "max_redemptions_reached",
+          "user_limit_reached",
+          "online_payment_required",
+          "payment_method_mismatch",
+          "first_online_order_only"
+        ].includes(body.error)
+      ) {
+        clearCoupon();
       }
       setError(body.message ?? "Could not create the order");
       setBusy(false);
@@ -161,7 +204,8 @@ export function PayButton({
       prefill: {
         name: data.customer.name,
         email: data.customer.email,
-        contact: data.customer.phone
+        contact: data.customer.phone,
+        ...(paymentMode === "prepaid" && onlineMethod ? { method: onlineMethod } : {})
       },
       theme: { color: "#4a0e4e" },
       modal: {
@@ -185,7 +229,7 @@ export function PayButton({
     });
 
     rzp.open();
-  }, [address, items, couponCode, preferredCourier, paymentMode, confirm, router]);
+  }, [address, items, subtotal, couponCode, preferredCourier, paymentMode, onlineMethod, clearCoupon, confirm, router]);
 
   return (
     <div>

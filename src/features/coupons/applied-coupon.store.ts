@@ -1,5 +1,6 @@
 "use client";
 import { create } from "zustand";
+import type { CouponPaymentRestriction } from "@/types/coupon";
 
 export interface AppliedCoupon {
   code: string;
@@ -7,6 +8,9 @@ export interface AppliedCoupon {
   value: number;
   discountPaise: number;
   subtotalPaise: number;
+  paymentRestriction?: CouponPaymentRestriction;
+  maxDiscountPaise?: number | null;
+  description?: string;
 }
 
 interface AppliedCouponState {

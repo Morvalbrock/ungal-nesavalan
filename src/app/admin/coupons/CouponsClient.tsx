@@ -7,6 +7,11 @@ import { CouponForm } from "@/components/admin/CouponForm";
 import { deleteCoupon, toggleCouponActive } from "@/features/admin/actions";
 import { formatINR } from "@/lib/utils";
 import { formatISTDate } from "@/lib/datetime";
+import {
+  formatCouponDescription,
+  formatCouponMaxDiscount,
+  formatCouponPaymentBadge
+} from "@/features/coupons/format";
 import { ConfirmModal } from "@/components/admin/ConfirmModal";
 
 type ActiveFilter = "all" | "active" | "inactive";
@@ -110,8 +115,9 @@ export function CouponsClient({ initialCoupons }: { initialCoupons: Coupon[] }) 
           <thead className="bg-cream-warm text-xs uppercase tracking-wider text-ink-muted">
             <tr>
               <th className="px-4 py-3 text-left">Code</th>
-              <th className="px-4 py-3 text-left">Discount</th>
-              <th className="px-4 py-3 text-left">Min subtotal</th>
+              <th className="px-4 py-3 text-left">Offer</th>
+              <th className="px-4 py-3 text-left">Payment</th>
+              <th className="px-4 py-3 text-left">Min / Max</th>
               <th className="px-4 py-3 text-left">Expires</th>
               <th className="px-4 py-3 text-left">Status</th>
               <th className="px-4 py-3" />
@@ -120,18 +126,32 @@ export function CouponsClient({ initialCoupons }: { initialCoupons: Coupon[] }) 
           <tbody className="divide-y divide-border/60">
             {filtered.length === 0 ? (
               <tr>
-                <td colSpan={6} className="px-4 py-8 text-center text-ink-muted">
+                <td colSpan={7} className="px-4 py-8 text-center text-ink-muted">
                   {initialCoupons.length === 0 ? "No coupons yet." : "No coupons match your filters."}
                 </td>
               </tr>
             ) : (
               filtered.map((c) => (
                 <tr key={c.id}>
-                  <td className="px-4 py-3 font-mono">{c.code}</td>
+                  <td className="px-4 py-3 font-mono font-semibold">{c.code}</td>
                   <td className="px-4 py-3">
-                    {c.kind === "percent" ? `${c.value}% off` : `${formatINR(c.value)} off`}
+                    <div className="font-medium">
+                      {c.kind === "percent" ? `${c.value}% off` : `${formatINR(c.value)} off`}
+                    </div>
+                    <div className="text-xs text-ink-muted">{formatCouponDescription(c)}</div>
                   </td>
-                  <td className="px-4 py-3">{c.minSubtotalPaise ? formatINR(c.minSubtotalPaise) : "—"}</td>
+                  <td className="px-4 py-3 text-xs">
+                    <span className="rounded-full bg-cream-warm px-2.5 py-0.5 font-medium text-ink-soft">
+                      {formatCouponPaymentBadge(c.paymentRestriction)}
+                    </span>
+                    {c.firstOrderOnly && (
+                      <div className="mt-1 text-[11px] text-ink-muted">First online order</div>
+                    )}
+                  </td>
+                  <td className="px-4 py-3 text-xs">
+                    <div>Min: {c.minSubtotalPaise ? formatINR(c.minSubtotalPaise) : "None"}</div>
+                    <div className="text-ink-muted">{formatCouponMaxDiscount(c)}</div>
+                  </td>
                   <td className="px-4 py-3">
                     {c.expiresAt ? formatISTDate(c.expiresAt) : "Never"}
                   </td>
