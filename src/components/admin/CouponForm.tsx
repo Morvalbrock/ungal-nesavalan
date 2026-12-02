@@ -18,6 +18,7 @@ type Values = {
   perUserLimit: number | string;
   expiresAt: string;
   active: boolean;
+  primary: boolean;
 };
 
 function toInitial(c?: Coupon): Values {
@@ -35,7 +36,8 @@ function toInitial(c?: Coupon): Values {
         maxRedemptions: c.maxRedemptions ?? "",
         perUserLimit: c.perUserLimit,
         expiresAt: c.expiresAt ? c.expiresAt.slice(0, 10) : "",
-        active: c.active
+        active: c.active,
+        primary: Boolean(c.primary)
       }
     : {
         code: "",
@@ -49,7 +51,8 @@ function toInitial(c?: Coupon): Values {
         maxRedemptions: "",
         perUserLimit: 1,
         expiresAt: "",
-        active: true
+        active: true,
+        primary: false
       };
 }
 
@@ -85,7 +88,8 @@ export function CouponForm({
         maxRedemptions:
           values.maxRedemptions === "" ? null : (values.maxRedemptions as unknown as number),
         perUserLimit: values.perUserLimit as unknown as number,
-        expiresAt: values.expiresAt || null
+        expiresAt: values.expiresAt || null,
+        primary: values.primary
       };
       const res = await upsertCoupon(payload);
       if (res.ok) {
@@ -175,6 +179,17 @@ export function CouponForm({
         <label className="flex items-center gap-2 text-sm">
           <input type="checkbox" checked={values.firstOrderOnly} onChange={(e) => set("firstOrderOnly", e.target.checked)} />
           <span>First online purchase only</span>
+        </label>
+        <label className="flex items-center gap-2 text-sm">
+          <input
+            type="checkbox"
+            checked={values.primary}
+            onChange={(e) => set("primary", e.target.checked)}
+          />
+          <span>
+            Primary (auto-applied at checkout)
+            <span className="ml-1 text-[11px] text-ink-muted">· only one allowed</span>
+          </span>
         </label>
       </div>
 

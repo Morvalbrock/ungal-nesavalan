@@ -1,10 +1,10 @@
 "use client";
 import { useMemo, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
-import { Pencil, Plus, Trash2, Search } from "lucide-react";
+import { Pencil, Plus, Star, Trash2, Search } from "lucide-react";
 import type { Coupon } from "@/types/coupon";
 import { CouponForm } from "@/components/admin/CouponForm";
-import { deleteCoupon, toggleCouponActive } from "@/features/admin/actions";
+import { deleteCoupon, setCouponPrimary, toggleCouponActive } from "@/features/admin/actions";
 import { formatINR } from "@/lib/utils";
 import { formatISTDate } from "@/lib/datetime";
 import {
@@ -132,8 +132,17 @@ export function CouponsClient({ initialCoupons }: { initialCoupons: Coupon[] }) 
               </tr>
             ) : (
               filtered.map((c) => (
-                <tr key={c.id}>
-                  <td className="px-4 py-3 font-mono font-semibold">{c.code}</td>
+                <tr key={c.id} className={c.primary ? "bg-amber-50/40" : undefined}>
+                  <td className="px-4 py-3 font-mono font-semibold">
+                    <div className="flex items-center gap-2">
+                      <span>{c.code}</span>
+                      {c.primary && (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-900">
+                          <Star className="h-3 w-3 fill-amber-500 text-amber-500" /> Primary
+                        </span>
+                      )}
+                    </div>
+                  </td>
                   <td className="px-4 py-3">
                     <div className="font-medium">
                       {c.kind === "percent" ? `${c.value}% off` : `${formatINR(c.value)} off`}
@@ -175,6 +184,25 @@ export function CouponsClient({ initialCoupons }: { initialCoupons: Coupon[] }) 
                     </button>
                   </td>
                   <td className="px-4 py-3 text-right">
+                    {!c.primary && (
+                      <button
+                        type="button"
+                        disabled={pending}
+                        onClick={() =>
+                          startTransition(async () => {
+                            const res = await setCouponPrimary(c.id);
+                            if (!res.ok) {
+                              setError(res.error ?? "failed");
+                              return;
+                            }
+                            router.refresh();
+                          })
+                        }
+                        className="mr-2 inline-flex items-center gap-1 rounded-card border border-amber-400/70 bg-amber-50 px-2.5 py-1 text-xs text-amber-900 hover:bg-amber-100"
+                      >
+                        <Star className="h-3 w-3" /> Make Primary
+                      </button>
+                    )}
                     <button
                       type="button"
                       onClick={() => setEditing(c)}

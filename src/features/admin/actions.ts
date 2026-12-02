@@ -685,7 +685,8 @@ const couponSchema = z.object({
     .union([z.string().trim().min(1), z.literal("").transform(() => null)])
     .nullable()
     .optional(),
-  active: z.boolean().default(true)
+  active: z.boolean().default(true),
+  primary: z.boolean().default(false)
 });
 
 export type CouponFormValues = z.input<typeof couponSchema>;
@@ -717,10 +718,21 @@ export async function upsertCoupon(values: CouponFormValues): Promise<ActionResu
     maxRedemptions: d.maxRedemptions ?? null,
     perUserLimit: d.perUserLimit,
     expiresAt: d.expiresAt ? new Date(d.expiresAt).toISOString() : null,
-    active: d.active
+    active: d.active,
+    primary: d.primary
   };
 
   try {
+    // Single-primary invariant: before persisting a primary=true coupon, demote
+    // every other coupon so the checkout never sees two primaries.
+    if (d.primary) {
+      const all = await couponRepo.list();
+      await Promise.all(
+        all
+          .filter((c) => c.id !== d.id && c.primary)
+          .map((c) => couponRepo.update(c.id, { primary: false }))
+      );
+    }
     if (d.id) {
       const updated = await couponRepo.update(d.id, payload);
       if (!updated) return { ok: false, error: "not_found" };
@@ -733,6 +745,24 @@ export async function upsertCoupon(values: CouponFormValues): Promise<ActionResu
     }
     throw err;
   }
+  revalidatePath("/admin/coupons");
+  return { ok: true };
+}
+
+// Promote one coupon to Primary from the list view with a single click. Demotes
+// every other coupon in the same transaction window so only one primary exists.
+export async function setCouponPrimary(id: string): Promise<ActionResult> {
+  await requireAdmin();
+  const target = await couponRepo.findById(id);
+  if (!target) return { ok: false, error: "not_found" };
+  const all = await couponRepo.list();
+  await Promise.all(
+    all
+      .filter((c) => c.id !== id && c.primary)
+      .map((c) => couponRepo.update(c.id, { primary: false }))
+  );
+  const updated = await couponRepo.update(id, { primary: true });
+  if (!updated) return { ok: false, error: "not_found" };
   revalidatePath("/admin/coupons");
   return { ok: true };
 }

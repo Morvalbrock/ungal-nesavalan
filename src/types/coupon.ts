@@ -18,6 +18,10 @@ export interface Coupon {
   perUserLimit: number;
   expiresAt: string | null;
   active: boolean;
+  // Exactly one coupon may be marked primary at a time. The checkout surfaces
+  // only the primary coupon and auto-applies it when eligible — customers do
+  // not type codes or click Apply.
+  primary?: boolean;
   createdAt: string;
 }
 

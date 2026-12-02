@@ -75,13 +75,14 @@ export default async function AdminOrdersPage({
   // Default-on-load = prepaid so the finance/dispatch workflow starts with ready-to-ship orders.
   const filter = sp.status?.trim() || "prepaid";
 
-  // "Active" (in-flight) orders for Full Paid / COD = payment captured AND not yet closed out.
-  // Delivered, cancelled, and refunded orders don't need operator attention on those tabs.
-  const INFLIGHT_STATUSES = new Set(["paid", "packed", "shipped", "return_requested"]);
+  // Full Paid / COD = orders whose payment (or COD deposit) is captured but not
+  // yet moved into the packing/shipping/delivered pipeline. Packed and Shipped
+  // have their own tabs, so including them here was double-counting operator
+  // attention.
   const isPrepaidActive = (o: (typeof orders)[number]) =>
-    o.paymentMode !== "cod" && INFLIGHT_STATUSES.has(o.status);
+    o.paymentMode !== "cod" && o.status === "paid";
   const isCodActive = (o: (typeof orders)[number]) =>
-    o.paymentMode === "cod" && INFLIGHT_STATUSES.has(o.status);
+    o.paymentMode === "cod" && o.status === "paid";
 
   const filtered = orders.filter((o) => {
     if (filter === "all") return matchesSearch(o);

@@ -55,13 +55,19 @@ export async function POST(req: Request) {
     (c) => c.active && (!c.expiresAt || new Date(c.expiresAt).getTime() >= now)
   );
 
-  const onlineOnlyCount = activeCoupons.filter((c) => isCouponOnlineOnly(c)).length;
+  // Checkout only exposes the Primary coupon — everything else stays in the
+  // admin panel. If no coupon has been promoted to primary, the checkout shows
+  // the plain "no offers" state.
+  const primaryCoupon = activeCoupons.find((c) => c.primary);
+  const primaryList = primaryCoupon ? [primaryCoupon] : [];
+
+  const onlineOnlyCount = primaryList.filter((c) => isCouponOnlineOnly(c)).length;
 
   // When Cash on Delivery is selected, online-payment-only coupons are not available.
   const visibleCoupons =
     paymentMode === "cod"
-      ? activeCoupons.filter((c) => !isCouponOnlineOnly(c))
-      : activeCoupons;
+      ? primaryList.filter((c) => !isCouponOnlineOnly(c))
+      : primaryList;
 
   const needsOrders = visibleCoupons.some((c) => c.firstOrderOnly);
   const allOrders = needsOrders ? await orderRepo.listAll() : undefined;

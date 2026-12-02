@@ -93,6 +93,27 @@ export function ReviewStep({
   const eta = useMemo(() => shippingEta({ pincode: address.pincode }), [address.pincode]);
   const payable = Math.max(0, totals.subtotal - discount + shipping.shippingPaise);
 
+  // Side-by-side comparison for the Payment Options card: show the customer
+  // what they'd pay under each mode. The primary coupon is typically online-only,
+  // so Online shows a lower total — which nudges them to pay online instead of
+  // picking Cash on Delivery.
+  const couponReady = Boolean(applied && applied.subtotalPaise === totals.subtotal);
+  const discountIfOnline =
+    couponReady && applied
+      ? isCouponCompatibleWithPayment(applied.paymentRestriction, "prepaid", onlineMethod)
+        ? applied.discountPaise
+        : 0
+      : 0;
+  const discountIfCod =
+    couponReady && applied
+      ? isCouponCompatibleWithPayment(applied.paymentRestriction, "cod")
+        ? applied.discountPaise
+        : 0
+      : 0;
+  const onlineTotalPaise = Math.max(0, totals.subtotal - discountIfOnline + shipping.shippingPaise);
+  const codTotalPaise = Math.max(0, totals.subtotal - discountIfCod + shipping.shippingPaise);
+  const codExtraPaise = Math.max(0, codTotalPaise - onlineTotalPaise);
+
   useEffect(() => {
     if (!preferredCourier || !isRecommendedCourier(preferredCourier)) {
       onPreferredCourierChange(RECOMMENDED_COURIERS[0]);
@@ -265,6 +286,19 @@ export function ReviewStep({
                   <p className="text-xs text-purple-900/60 mt-0.5">
                     Instant verification · Priority dispatch from loom within 24 hours.
                   </p>
+                  <div className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-emerald-700">
+                      You pay
+                    </span>
+                    <span className="text-lg font-bold text-emerald-800">
+                      {formatINR(onlineTotalPaise)}
+                    </span>
+                    {codExtraPaise > 0 && (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-900">
+                        Save {formatINR(codExtraPaise)} vs COD
+                      </span>
+                    )}
+                  </div>
                 </div>
               </label>
 
@@ -320,12 +354,27 @@ export function ReviewStep({
                 disabled={!canUseCod}
                 className="mt-0.5 accent-purple-800"
               />
-              <div>
+              <div className="flex-1">
                 <p className="font-bold text-brand-plum">Cash on Delivery (Tamil Nadu Exclusive)</p>
                 {canUseCod ? (
-                  <p className="text-xs text-purple-900/70">
-                    Pay <strong>{formatINR(codDeposit)}</strong> deposit now to confirm loom booking · {formatINR(codDue)} cash upon delivery. Online payment coupons do not apply.
-                  </p>
+                  <>
+                    <p className="text-xs text-purple-900/70">
+                      Pay <strong>{formatINR(codDeposit)}</strong> deposit now to confirm loom booking · {formatINR(codDue)} cash upon delivery. Online payment coupons do not apply.
+                    </p>
+                    <div className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                      <span className="text-[11px] font-semibold uppercase tracking-wider text-amber-800">
+                        You pay
+                      </span>
+                      <span className="text-lg font-bold text-amber-900">
+                        {formatINR(codTotalPaise)}
+                      </span>
+                      {codExtraPaise > 0 && (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-900">
+                          {formatINR(codExtraPaise)} more than online
+                        </span>
+                      )}
+                    </div>
+                  </>
                 ) : !isTnAddress ? (
                   <p className="text-xs text-purple-900/60">
                     Cash on Delivery is available across Tamil Nadu (pincodes 600001–643999).

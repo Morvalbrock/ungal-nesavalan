@@ -1,20 +1,20 @@
 "use client";
-import { useCallback, useEffect, useState, useTransition } from "react";
-import { AlertCircle, CheckCircle2, Lock, Sparkles, Tag, X } from "lucide-react";
+import { useCallback, useEffect, useState } from "react";
+import { AlertCircle, CheckCircle2, Lock, Sparkles } from "lucide-react";
 import { useCartTotals } from "@/features/cart/cart.store";
 import { useAppliedCouponStore } from "@/features/coupons/applied-coupon.store";
 import type { CouponPaymentRestriction, OnlinePaymentMethod } from "@/types/coupon";
 import type { CheckoutCouponOffer } from "@/app/api/checkout/coupons/route";
 import {
-  formatCouponDiscountBadge,
-  formatCouponExpiry,
-  formatCouponMaxDiscount,
-  formatCouponMinPurchase,
-  formatCouponPaymentBadge,
   isCouponCompatibleWithPayment
 } from "@/features/coupons/format";
-import { cn, formatINR } from "@/lib/utils";
+import { formatINR } from "@/lib/utils";
 
+// The checkout no longer accepts manual promo codes or per-offer Apply clicks.
+// Admins promote exactly one coupon to Primary (see /admin/coupons); this box
+// auto-applies it the moment it becomes eligible for the current subtotal +
+// payment selection, and auto-removes it when the customer swaps to a payment
+// mode the coupon doesn't allow (e.g. COD on an online-only coupon).
 export function CouponBox({
   paymentMode = "prepaid",
   onlineMethod = "upi",
@@ -31,13 +31,9 @@ export function CouponBox({
   const apply = useAppliedCouponStore((s) => s.apply);
   const clear = useAppliedCouponStore((s) => s.clear);
 
-  const [code, setCode] = useState("");
-  const [error, setError] = useState<string | null>(null);
-  const [notice, setNotice] = useState<string | null>(null);
-  const [offers, setOffers] = useState<CheckoutCouponOffer[]>([]);
+  const [primaryOffer, setPrimaryOffer] = useState<CheckoutCouponOffer | null>(null);
   const [onlineOnlyHiddenCount, setOnlineOnlyHiddenCount] = useState(0);
-  const [loadingOffers, setLoadingOffers] = useState(true);
-  const [pending, startTransition] = useTransition();
+  const [loadingOffer, setLoadingOffer] = useState(true);
 
   const applyCodeToServer = useCallback(
     async (
@@ -87,10 +83,11 @@ export function CouponBox({
     [apply, customerPhone, onlineMethod, paymentMode, subtotal]
   );
 
-  // Fetch eligible coupons whenever subtotal or payment selection changes.
+  // Fetch the primary coupon whenever subtotal or payment selection changes.
+  // The API returns at most one coupon — the Primary — filtered by COD visibility.
   useEffect(() => {
     let cancelled = false;
-    setLoadingOffers(true);
+    setLoadingOffer(true);
     (async () => {
       try {
         const res = await fetch("/api/checkout/coupons", {
@@ -109,16 +106,16 @@ export function CouponBox({
           onlineOnlyHiddenCount?: number;
         };
         if (!cancelled) {
-          setOffers(data.coupons ?? []);
+          setPrimaryOffer(data.coupons?.[0] ?? null);
           setOnlineOnlyHiddenCount(data.onlineOnlyHiddenCount ?? 0);
         }
       } catch {
         if (!cancelled) {
-          setOffers([]);
+          setPrimaryOffer(null);
           setOnlineOnlyHiddenCount(0);
         }
       } finally {
-        if (!cancelled) setLoadingOffers(false);
+        if (!cancelled) setLoadingOffer(false);
       }
     })();
     return () => {
@@ -126,18 +123,11 @@ export function CouponBox({
     };
   }, [subtotal, paymentMode, onlineMethod, customerPhone]);
 
-  // Clear or revalidate applied coupon when payment mode, online method, or subtotal changes.
+  // Clear or revalidate an already-applied coupon when inputs change.
   useEffect(() => {
     if (!applied) return;
     if (!isCouponCompatibleWithPayment(applied.paymentRestriction, paymentMode, onlineMethod)) {
-      const removedCode = applied.code;
       clear();
-      setError(null);
-      setNotice(
-        paymentMode === "cod"
-          ? `Coupon ${removedCode} was removed because online payment coupons are not valid with Cash on Delivery.`
-          : `Coupon ${removedCode} was removed because it requires ${formatCouponPaymentBadge(applied.paymentRestriction)}.`
-      );
       return;
     }
     if (applied.subtotalPaise !== subtotal) {
@@ -146,7 +136,6 @@ export function CouponBox({
         const result = await applyCodeToServer(applied.code);
         if (!cancelled && !result.ok) {
           clear();
-          setNotice(`Coupon ${applied.code} was removed: ${result.message}`);
         }
       })();
       return () => {
@@ -155,118 +144,55 @@ export function CouponBox({
     }
   }, [applied, clear, onlineMethod, paymentMode, subtotal, applyCodeToServer]);
 
-  const submitManual = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!code.trim()) return;
-    setError(null);
-    setNotice(null);
-    startTransition(async () => {
-      const result = await applyCodeToServer(code);
-      if (!result.ok) {
-        setError(result.message);
-        return;
+  // Auto-apply the primary coupon as soon as it becomes eligible. Guard against
+  // re-apply loops by only firing when the current applied coupon doesn't
+  // already match the primary code + subtotal.
+  useEffect(() => {
+    if (!primaryOffer) return;
+    if (!primaryOffer.eligible) return;
+    if (
+      applied &&
+      applied.code === primaryOffer.code &&
+      applied.subtotalPaise === subtotal
+    ) {
+      return;
+    }
+    let cancelled = false;
+    (async () => {
+      const result = await applyCodeToServer(primaryOffer.code);
+      if (!cancelled && !result.ok) {
+        clear();
       }
-      setCode("");
-    });
-  };
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [primaryOffer, applied, subtotal, applyCodeToServer, clear]);
 
-  const handleApplyOffer = (offer: CheckoutCouponOffer) => {
-    setError(null);
-    setNotice(null);
-    startTransition(async () => {
-      const result = await applyCodeToServer(offer.code);
-      if (!result.ok) {
-        setError(result.message);
-      }
-    });
-  };
-
-  const handleSwitchMethodAndApply = (offer: CheckoutCouponOffer, method: OnlinePaymentMethod) => {
-    setError(null);
-    setNotice(null);
-    onSelectOnlinePayment?.(method);
-    startTransition(async () => {
-      const result = await applyCodeToServer(offer.code, {
-        overridePaymentMode: "prepaid",
-        overrideOnlineMethod: method
-      });
-      if (!result.ok) {
-        setError(result.message);
-      }
-    });
-  };
-
-  return (
-    <div className="space-y-4">
-      {notice && (
-        <div className="flex items-start gap-2 rounded-xl border border-amber-300/70 bg-amber-50 px-3.5 py-2.5 text-xs text-amber-900">
-          <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
-          <span className="flex-1">{notice}</span>
-          <button
-            type="button"
-            onClick={() => setNotice(null)}
-            className="text-amber-700 hover:text-amber-950"
-            aria-label="Dismiss notice"
-          >
-            <X className="h-3.5 w-3.5" />
-          </button>
+  const renderAppliedBanner = () =>
+    applied && (
+      <div className="flex items-start gap-2.5 rounded-xl border border-emerald-300 bg-emerald-50/80 px-4 py-3 text-sm text-emerald-950">
+        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+        <div className="flex-1">
+          <p className="font-semibold">
+            Primary offer <span className="font-mono text-emerald-900">{applied.code}</span> auto-applied · You save{" "}
+            <strong>{formatINR(applied.discountPaise)}</strong>
+          </p>
+          {applied.description && (
+            <p className="text-xs text-emerald-800/80">{applied.description}</p>
+          )}
+          <p className="mt-1 text-[11px] text-emerald-800/70">
+            The discount is already reflected in your order total below.
+          </p>
         </div>
-      )}
+      </div>
+    );
 
-      {applied && (
-        <div className="flex items-center justify-between gap-3 rounded-xl border border-emerald-300 bg-emerald-50/80 px-4 py-3 text-sm text-emerald-950">
-          <div className="flex items-start gap-2.5">
-            <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
-            <div>
-              <p className="font-semibold">
-                <span className="font-mono text-emerald-900">{applied.code}</span> applied · You save{" "}
-                <strong>{formatINR(applied.discountPaise)}</strong>
-              </p>
-              {applied.description && (
-                <p className="text-xs text-emerald-800/80">{applied.description}</p>
-              )}
-            </div>
-          </div>
-          <button
-            type="button"
-            onClick={() => {
-              clear();
-              setNotice(null);
-            }}
-            className="inline-flex items-center gap-1 rounded-lg border border-emerald-300 bg-white px-2.5 py-1 text-xs font-semibold text-rose-700 transition hover:bg-rose-50 hover:border-rose-200"
-            aria-label="Remove coupon"
-          >
-            <X className="h-3.5 w-3.5" /> Remove
-          </button>
-        </div>
-      )}
-
-      {/* Manual coupon code entry */}
-      <form onSubmit={submitManual} className="space-y-2">
-        <div className="flex gap-2">
-          <input
-            value={code}
-            onChange={(e) => setCode(e.target.value.toUpperCase())}
-            placeholder={
-              paymentMode === "cod"
-                ? "Online payment coupons unavailable on COD"
-                : "Enter coupon code (e.g. ONLINE10)"
-            }
-            className="flex-1 rounded-xl border border-purple-200 bg-purple-50/20 px-3.5 py-2 text-sm text-slate-800 outline-none transition focus:border-brand-purple focus:bg-white focus:ring-2 focus:ring-brand-purple/20"
-          />
-          <button
-            type="submit"
-            disabled={pending || !code.trim()}
-            className="btn-ghost rounded-xl !border-purple-300 hover:!bg-purple-50 !text-brand-plum text-xs font-semibold px-4"
-          >
-            {pending ? "Checking…" : "Apply Code"}
-          </button>
-        </div>
-        {error && <p className="text-xs text-rose-600 font-medium">{error}</p>}
-      </form>
-
-      {/* Payment-mode-aware available coupon offers */}
-      {paymentMode === "cod" ? (
+  if (paymentMode === "cod") {
+    // On COD we can't apply an online-restricted primary coupon. Surface a
+    // one-click switch so customers see what they'd save by paying online.
+    return (
+      <div className="space-y-4">
         <div className="rounded-xl border border-slate-200 bg-slate-50/90 p-4 text-xs text-slate-700">
           <div className="flex items-start gap-2.5">
             <Lock className="mt-0.5 h-4 w-4 shrink-0 text-slate-500" />
@@ -276,7 +202,7 @@ export function CouponBox({
               </p>
               <p className="text-slate-600 leading-relaxed">
                 {onlineOnlyHiddenCount > 0
-                  ? `${onlineOnlyHiddenCount} online-only offer${onlineOnlyHiddenCount === 1 ? "" : "s"} hidden while COD is selected. Choose Online Payment (UPI, Card, or Net Banking) to view and apply coupons.`
+                  ? `Our primary offer is reserved for online payments. Switch to Online Payment (UPI, Card, or Net Banking) to apply it automatically.`
                   : "Switch to Online Payment (UPI, Card, or Net Banking) to unlock instant coupon discounts."}
               </p>
               {onSelectOnlinePayment && (
@@ -292,133 +218,34 @@ export function CouponBox({
             </div>
           </div>
         </div>
-      ) : (
-        <div className="space-y-2.5">
-          <div className="flex items-center justify-between">
-            <p className="text-xs font-bold uppercase tracking-wider text-brand-plum flex items-center gap-1.5">
-              <Tag className="h-3.5 w-3.5 text-brand-purple" />
-              Available Online Payment Offers
+      </div>
+    );
+  }
+
+  // Online payment path.
+  return (
+    <div className="space-y-4">
+      {renderAppliedBanner()}
+
+      {loadingOffer && !applied ? (
+        <div className="h-20 animate-pulse rounded-xl bg-purple-50" />
+      ) : !primaryOffer ? (
+        <p className="rounded-xl border border-purple-100 bg-purple-50/30 p-3 text-xs text-purple-900/70">
+          No active coupons available right now.
+        </p>
+      ) : !primaryOffer.eligible ? (
+        <div className="flex items-start gap-2.5 rounded-xl border border-amber-300/70 bg-amber-50/70 p-3.5 text-xs text-amber-950">
+          <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+          <div className="flex-1">
+            <p className="font-semibold">
+              Primary offer <span className="font-mono">{primaryOffer.code}</span> can't be applied yet
             </p>
-            <span className="text-[11px] font-medium text-purple-900/60">
-              {loadingOffers ? "Checking…" : `${offers.filter((o) => o.eligible).length} eligible`}
-            </span>
+            {primaryOffer.reason && (
+              <p className="mt-0.5 text-amber-800">{primaryOffer.reason}</p>
+            )}
           </div>
-
-          {loadingOffers && offers.length === 0 ? (
-            <div className="space-y-2">
-              <div className="h-20 animate-pulse rounded-xl bg-purple-50" />
-              <div className="h-20 animate-pulse rounded-xl bg-purple-50" />
-            </div>
-          ) : offers.length === 0 ? (
-            <p className="rounded-xl border border-purple-100 bg-purple-50/30 p-3 text-xs text-purple-900/70">
-              No active coupons available right now.
-            </p>
-          ) : (
-            <div className="space-y-2.5">
-              {offers.map((offer) => {
-                const isApplied = applied?.code === offer.code;
-                const methodMismatch =
-                  !offer.eligible &&
-                  offer.error === "payment_method_mismatch" &&
-                  (offer.paymentRestriction === "upi" ||
-                    offer.paymentRestriction === "card" ||
-                    offer.paymentRestriction === "netbanking");
-
-                return (
-                  <div
-                    key={offer.id}
-                    className={cn(
-                      "rounded-xl border p-3.5 transition",
-                      isApplied
-                        ? "border-emerald-400 bg-emerald-50/50 ring-1 ring-emerald-300/60"
-                        : offer.eligible
-                          ? "border-purple-200 bg-purple-50/20 hover:border-brand-purple/60"
-                          : "border-slate-200 bg-slate-50/60 opacity-85"
-                    )}
-                  >
-                    <div className="flex flex-wrap items-start justify-between gap-3">
-                      <div className="space-y-1 min-w-0 flex-1">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="rounded-md border border-dashed border-brand-purple/60 bg-white px-2 py-0.5 font-mono text-xs font-bold tracking-wide text-brand-plum">
-                            {offer.code}
-                          </span>
-                          <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-900">
-                            {formatCouponDiscountBadge(offer)}
-                          </span>
-                          <span className="rounded-full bg-purple-100 px-2 py-0.5 text-[10px] font-semibold text-brand-purple">
-                            {formatCouponPaymentBadge(offer.paymentRestriction)}
-                          </span>
-                        </div>
-
-                        <p className="text-xs sm:text-sm font-semibold text-slate-800">
-                          {offer.description}
-                        </p>
-
-                        <div className="flex flex-wrap gap-x-3 gap-y-0.5 text-[11px] text-slate-600">
-                          <span>{formatCouponMinPurchase(offer)}</span>
-                          <span>·</span>
-                          <span>{formatCouponMaxDiscount(offer)}</span>
-                          <span>·</span>
-                          <span>Expires: {formatCouponExpiry(offer.expiresAt)}</span>
-                        </div>
-
-                        {!offer.eligible && offer.reason && (
-                          <p className="pt-0.5 text-[11px] font-medium text-amber-800">
-                            {offer.reason}
-                          </p>
-                        )}
-                      </div>
-
-                      <div className="shrink-0 flex flex-col items-end gap-1">
-                        {isApplied ? (
-                          <button
-                            type="button"
-                            onClick={() => clear()}
-                            className="rounded-lg border border-rose-200 bg-white px-3 py-1.5 text-xs font-semibold text-rose-700 transition hover:bg-rose-50"
-                          >
-                            Remove
-                          </button>
-                        ) : offer.eligible ? (
-                          <button
-                            type="button"
-                            disabled={pending}
-                            onClick={() => handleApplyOffer(offer)}
-                            className="rounded-lg bg-brand-purple px-3.5 py-1.5 text-xs font-semibold text-white shadow-xs transition hover:bg-brand-deep disabled:opacity-50"
-                          >
-                            {pending ? "Applying…" : `Apply · Save ${formatINR(offer.discountPaise)}`}
-                          </button>
-                        ) : methodMismatch && onSelectOnlinePayment ? (
-                          <button
-                            type="button"
-                            disabled={pending}
-                            onClick={() =>
-                              handleSwitchMethodAndApply(
-                                offer,
-                                offer.paymentRestriction as OnlinePaymentMethod
-                              )
-                            }
-                            className="rounded-lg border border-brand-purple bg-white px-3 py-1.5 text-xs font-semibold text-brand-purple transition hover:bg-purple-50 disabled:opacity-50"
-                          >
-                            Use {offer.paymentRestriction.toUpperCase()} &amp; Apply
-                          </button>
-                        ) : (
-                          <button
-                            type="button"
-                            disabled
-                            className="cursor-not-allowed rounded-lg border border-slate-200 bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-400"
-                          >
-                            Not Eligible
-                          </button>
-                        )}
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          )}
         </div>
-      )}
+      ) : null}
     </div>
   );
 }
