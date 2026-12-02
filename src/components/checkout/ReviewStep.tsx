@@ -7,7 +7,8 @@ import { useCartStore, useCartTotals } from "@/features/cart/cart.store";
 import { useAppliedCouponStore } from "@/features/coupons/applied-coupon.store";
 import type { AddressForm } from "@/features/checkout/checkout.schema";
 import type { ShippingCharge, ShippingDefaults } from "@/types/shipping-charge";
-import type { OnlinePaymentMethod } from "@/types/coupon";
+import type { CouponPaymentRestriction, OnlinePaymentMethod } from "@/types/coupon";
+import type { CheckoutCouponOffer } from "@/app/api/checkout/coupons/route";
 import {
   ONLINE_PAYMENT_METHODS,
   isCouponCompatibleWithPayment
@@ -93,23 +94,55 @@ export function ReviewStep({
   const eta = useMemo(() => shippingEta({ pincode: address.pincode }), [address.pincode]);
   const payable = Math.max(0, totals.subtotal - discount + shipping.shippingPaise);
 
-  // Side-by-side comparison for the Payment Options card: show the customer
-  // what they'd pay under each mode. The primary coupon is typically online-only,
-  // so Online shows a lower total — which nudges them to pay online instead of
-  // picking Cash on Delivery.
-  const couponReady = Boolean(applied && applied.subtotalPaise === totals.subtotal);
-  const discountIfOnline =
-    couponReady && applied
-      ? isCouponCompatibleWithPayment(applied.paymentRestriction, "prepaid", onlineMethod)
-        ? applied.discountPaise
-        : 0
-      : 0;
-  const discountIfCod =
-    couponReady && applied
-      ? isCouponCompatibleWithPayment(applied.paymentRestriction, "cod")
-        ? applied.discountPaise
-        : 0
-      : 0;
+  // Side-by-side comparison for the Payment Options card. We pull the primary
+  // coupon straight from the server (not the applied-coupon store) because the
+  // applied coupon gets cleared when the shopper switches to COD — and we still
+  // want to show "you'd save ₹X by paying online" on that view.
+  const [primaryOffer, setPrimaryOffer] = useState<CheckoutCouponOffer | null>(null);
+  useEffect(() => {
+    if (totals.subtotal <= 0) {
+      setPrimaryOffer(null);
+      return;
+    }
+    let cancelled = false;
+    (async () => {
+      try {
+        const res = await fetch("/api/checkout/coupons", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            subtotalPaise: totals.subtotal,
+            paymentMode: "prepaid",
+            onlineMethod,
+            customerPhone: address.phone
+          })
+        });
+        if (!res.ok) throw new Error("coupons_fetch_failed");
+        const data = (await res.json()) as { coupons?: CheckoutCouponOffer[] };
+        if (!cancelled) setPrimaryOffer(data.coupons?.[0] ?? null);
+      } catch {
+        if (!cancelled) setPrimaryOffer(null);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [totals.subtotal, onlineMethod, address.phone]);
+
+  const primaryRestriction: CouponPaymentRestriction | undefined =
+    primaryOffer?.paymentRestriction;
+  const primaryDiscountPaise =
+    primaryOffer && primaryOffer.eligible ? primaryOffer.discountPaise : 0;
+  const discountIfOnline = isCouponCompatibleWithPayment(
+    primaryRestriction,
+    "prepaid",
+    onlineMethod
+  )
+    ? primaryDiscountPaise
+    : 0;
+  const discountIfCod = isCouponCompatibleWithPayment(primaryRestriction, "cod")
+    ? primaryDiscountPaise
+    : 0;
   const onlineTotalPaise = Math.max(0, totals.subtotal - discountIfOnline + shipping.shippingPaise);
   const codTotalPaise = Math.max(0, totals.subtotal - discountIfCod + shipping.shippingPaise);
   const codExtraPaise = Math.max(0, codTotalPaise - onlineTotalPaise);
@@ -286,20 +319,27 @@ export function ReviewStep({
                   <p className="text-xs text-purple-900/60 mt-0.5">
                     Instant verification · Priority dispatch from loom within 24 hours.
                   </p>
-                  <div className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                  <div className="mt-2 flex flex-wrap items-baseline gap-x-2">
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-emerald-700">
                       You pay
                     </span>
                     <span className="text-lg font-bold text-emerald-800">
                       {formatINR(onlineTotalPaise)}
                     </span>
-                    {codExtraPaise > 0 && (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-900">
-                        Save {formatINR(codExtraPaise)} vs COD
-                      </span>
-                    )}
                   </div>
                 </div>
+                {codExtraPaise > 0 && (
+                  <div className="shrink-0 self-start text-right">
+                    <div className="rounded-xl border border-emerald-300 bg-emerald-100 px-3 py-1.5">
+                      <p className="text-[10px] font-semibold uppercase tracking-wider text-emerald-800">
+                        You save
+                      </p>
+                      <p className="text-base font-bold text-emerald-900 leading-tight">
+                        {formatINR(codExtraPaise)}
+                      </p>
+                    </div>
+                  </div>
+                )}
               </label>
 
               {paymentMode === "prepaid" && (
@@ -361,18 +401,13 @@ export function ReviewStep({
                     <p className="text-xs text-purple-900/70">
                       Pay <strong>{formatINR(codDeposit)}</strong> deposit now to confirm loom booking · {formatINR(codDue)} cash upon delivery. Online payment coupons do not apply.
                     </p>
-                    <div className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                    <div className="mt-2 flex flex-wrap items-baseline gap-x-2">
                       <span className="text-[11px] font-semibold uppercase tracking-wider text-amber-800">
                         You pay
                       </span>
                       <span className="text-lg font-bold text-amber-900">
                         {formatINR(codTotalPaise)}
                       </span>
-                      {codExtraPaise > 0 && (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-900">
-                          {formatINR(codExtraPaise)} more than online
-                        </span>
-                      )}
                     </div>
                   </>
                 ) : !isTnAddress ? (
@@ -387,6 +422,18 @@ export function ReviewStep({
                   </p>
                 )}
               </div>
+              {canUseCod && codExtraPaise > 0 && (
+                <div className="shrink-0 self-start text-right">
+                  <div className="rounded-xl border border-amber-300 bg-amber-100 px-3 py-1.5">
+                    <p className="text-[10px] font-semibold uppercase tracking-wider text-amber-800">
+                      Extra vs online
+                    </p>
+                    <p className="text-base font-bold text-amber-900 leading-tight">
+                      +{formatINR(codExtraPaise)}
+                    </p>
+                  </div>
+                </div>
+              )}
             </label>
           </div>
         </section>
