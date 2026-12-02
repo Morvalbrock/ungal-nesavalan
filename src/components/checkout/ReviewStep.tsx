@@ -456,7 +456,33 @@ export function ReviewStep({
 
         {/* Order items */}
         <section className="rounded-2xl border border-purple-100 bg-white p-5 sm:p-6 shadow-xs">
-          <h2 className="font-heritage text-xl font-bold text-brand-plum">Selected Sarees ({items.length})</h2>
+          <div className="flex items-start justify-between gap-3">
+            <h2 className="font-heritage text-xl font-bold text-brand-plum">
+              Selected Sarees ({items.length})
+            </h2>
+            {paymentMode === "prepaid" && discount > 0 && applied && (
+              <div className="shrink-0 rounded-lg border border-emerald-300 bg-emerald-50 px-2.5 py-1 text-right">
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-emerald-800">
+                  Coupon savings
+                </p>
+                <p className="text-sm font-bold text-emerald-900 leading-tight">
+                  −{formatINR(discount)}
+                </p>
+                <p className="text-[10px] font-mono text-emerald-800/80 leading-tight">
+                  {applied.code}
+                </p>
+              </div>
+            )}
+          </div>
+          {paymentMode === "prepaid" && discount > 0 && (
+            <p className="mt-1 text-xs text-emerald-800/80">
+              Original <span className="line-through">{formatINR(totals.subtotal)}</span>{" "}
+              · Now{" "}
+              <strong className="text-emerald-900">
+                {formatINR(totals.subtotal - discount)}
+              </strong>
+            </p>
+          )}
           <div className="mt-3">
             {items.map((i) => <CartLine key={i.lineKey} item={i} compact />)}
           </div>
