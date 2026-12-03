@@ -37,9 +37,11 @@ export function isCouponCompatibleWithPayment(
   paymentMode: "prepaid" | "cod",
   onlineMethod?: OnlinePaymentMethod | "all"
 ): boolean {
+  // Coupons are exclusive to Online Payment — never apply on COD regardless of
+  // admin-set restriction (even "all" means "online payment only" at checkout).
+  if (paymentMode === "cod") return false;
   const r = restriction ?? "all";
   if (r === "all") return true;
-  if (paymentMode === "cod") return false;
   if (r === "online") return true;
   if (!onlineMethod || onlineMethod === "all") return true;
   return r === onlineMethod;
@@ -80,7 +82,9 @@ export function formatCouponPaymentBadge(
     case "online":
       return "Online Payment Only";
     case "all":
-      return "Online & COD";
+      // Coupons never apply on COD (see isCouponCompatibleWithPayment), so even
+      // the "all" restriction is surfaced as online-only to shoppers.
+      return "Online Payment Only";
   }
 }
 

@@ -9,8 +9,7 @@ import {
 } from "@/features/coupons/evaluate";
 import {
   computeCouponDiscountPaise,
-  formatCouponDescription,
-  isCouponOnlineOnly
+  formatCouponDescription
 } from "@/features/coupons/format";
 import { formatINR } from "@/lib/utils";
 
@@ -61,13 +60,11 @@ export async function POST(req: Request) {
   const primaryCoupon = activeCoupons.find((c) => c.primary);
   const primaryList = primaryCoupon ? [primaryCoupon] : [];
 
-  const onlineOnlyCount = primaryList.filter((c) => isCouponOnlineOnly(c)).length;
-
-  // When Cash on Delivery is selected, online-payment-only coupons are not available.
-  const visibleCoupons =
-    paymentMode === "cod"
-      ? primaryList.filter((c) => !isCouponOnlineOnly(c))
-      : primaryList;
+  // Coupons are exclusive to online payment — on COD, every primary coupon is
+  // hidden (even restriction="all"), and surfaced only via the "switch to
+  // online to unlock" CTA so the shopper understands why nothing applied.
+  const visibleCoupons = paymentMode === "cod" ? [] : primaryList;
+  const onlineOnlyHiddenCount = paymentMode === "cod" ? primaryList.length : 0;
 
   const needsOrders = visibleCoupons.some((c) => c.firstOrderOnly);
   const allOrders = needsOrders ? await orderRepo.listAll() : undefined;
@@ -120,6 +117,6 @@ export async function POST(req: Request) {
 
   return NextResponse.json({
     coupons: offers,
-    onlineOnlyHiddenCount: paymentMode === "cod" ? onlineOnlyCount : 0
+    onlineOnlyHiddenCount
   });
 }

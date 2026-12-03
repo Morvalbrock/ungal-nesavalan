@@ -144,13 +144,16 @@ export async function POST(req: Request) {
   let discountPaise = 0;
   let couponSnapshot;
   let couponForRedemption;
-  if (couponCode) {
+  // Coupons are online-payment only. If the client sends a couponCode alongside
+  // paymentMode="cod" (stale state after toggling), silently drop it rather than
+  // erroring — COD is simply not a coupon-bearing flow.
+  if (couponCode && paymentMode === "prepaid") {
     const evalResult = await evaluateCoupon({
       code: couponCode,
       subtotalPaise: built.subtotalPaise,
       userId: user?.id ?? null,
       paymentMode,
-      onlineMethod: paymentMode === "prepaid" ? onlineMethod : undefined,
+      onlineMethod,
       customerPhone: address.phone
     });
     if (!evalResult.ok) {

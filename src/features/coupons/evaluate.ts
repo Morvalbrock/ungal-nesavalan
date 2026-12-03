@@ -86,10 +86,12 @@ export async function evaluateCouponRecord(
     return { ok: false, error: "expired", coupon };
   }
 
-  const restriction = coupon.paymentRestriction ?? "all";
-  if (restriction !== "all" && paymentMode === "cod") {
+  // Coupons are online-payment only — reject COD regardless of the admin-set
+  // restriction (including "all"). See isCouponCompatibleWithPayment.
+  if (paymentMode === "cod") {
     return { ok: false, error: "online_payment_required", coupon };
   }
+  const restriction = coupon.paymentRestriction ?? "all";
   if (!isCouponCompatibleWithPayment(restriction, paymentMode, onlineMethod)) {
     return { ok: false, error: "payment_method_mismatch", coupon };
   }

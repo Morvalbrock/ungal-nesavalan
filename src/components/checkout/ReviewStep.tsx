@@ -506,6 +506,8 @@ export function ReviewStep({
           shippingPaise={shipping.shippingPaise}
           paymentMode={paymentMode}
           onlineMethod={onlineMethod}
+          codDepositPaise={paymentMode === "cod" ? codDeposit : undefined}
+          codDuePaise={paymentMode === "cod" ? codDue : undefined}
         />
       </div>
     </div>
