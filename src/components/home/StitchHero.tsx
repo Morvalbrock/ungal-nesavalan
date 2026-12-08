@@ -32,7 +32,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
     ctaSecondaryLabel: "Contact Us",
     ctaSecondaryHref: "/contact",
     featureImageUrl:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg",
+      "/api/uploads/products/qykhe6ausxa7gskreldn.jpg",
     featureImageAlt: "Royal Violet Aarani Soft Silk Saree with Pure Zari Border",
     featureEyebrow: "Aarani Soft Silk",
     featureTitle: "Tradition Since 1994",
@@ -43,7 +43,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
   {
     id: "hs_default_2",
     imageUrl:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792655649/ungal-nesavalan/products/ymfuoncj81pfa6l3ywna.jpg",
+      "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg",
     imageAlt: "Grand Bridal Zari Edit Handloom Saree",
     eyebrow: "The Wedding Edit · Pure Zari",
     headline: "For The Day",
@@ -55,7 +55,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
     ctaSecondaryLabel: "Wedding Trousseau",
     ctaSecondaryHref: "/contact",
     featureImageUrl:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792655649/ungal-nesavalan/products/ymfuoncj81pfa6l3ywna.jpg",
+      "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg",
     featureImageAlt: "Crimson Bridal Zari Silk Saree",
     featureEyebrow: "Bridal Zari Edition",
     featureTitle: "Heritage Bridal Weave",
@@ -66,7 +66,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
   {
     id: "hs_default_3",
     imageUrl:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792837551/ungal-nesavalan/products/omxjjqed2mkqhxfd0r2o.jpg",
+      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg",
     imageAlt: "Maheshwari Handloom Pure Cotton Saree",
     eyebrow: "Daily Handloom · Summer Drapes",
     headline: "Light as Air,",
@@ -78,7 +78,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
     ctaSecondaryLabel: "Care Guide",
     ctaSecondaryHref: "/care-guide",
     featureImageUrl:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792837551/ungal-nesavalan/products/omxjjqed2mkqhxfd0r2o.jpg",
+      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg",
     featureImageAlt: "Maheshwari Handloom Saree in Amber Mustard",
     featureEyebrow: "Maheshwari Handloom",
     featureTitle: "Pure Comfort Handloom",
@@ -221,7 +221,7 @@ export function StitchHero({ slides = [], featureProducts = {} }: StitchHeroProp
   const visualImage =
     currentSlide?.featureImageUrl ||
     currentSlide?.imageUrl ||
-    "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg";
+    "/api/uploads/products/qykhe6ausxa7gskreldn.jpg";
   const visualAlt =
     currentSlide?.featureImageAlt ||
     currentSlide?.imageAlt ||

@@ -43,9 +43,9 @@ const DEFAULT_PRODUCTS = [
     originalPrice: "₹1,299",
     discount: "38% OFF",
     image:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1793090878/ungal-nesavalan/products/xlkyzqueh0gj9wchifnj.jpg",
+      "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg",
     thumbnails: [
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1793090878/ungal-nesavalan/products/xlkyzqueh0gj9wchifnj.jpg"
+      "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg"
     ]
   },
   {
@@ -63,9 +63,9 @@ const DEFAULT_PRODUCTS = [
     originalPrice: "₹1,450",
     discount: "39% OFF",
     image:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792837551/ungal-nesavalan/products/omxjjqed2mkqhxfd0r2o.jpg",
+      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg",
     thumbnails: [
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792837551/ungal-nesavalan/products/omxjjqed2mkqhxfd0r2o.jpg"
+      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg"
     ]
   },
   {
@@ -83,9 +83,9 @@ const DEFAULT_PRODUCTS = [
     originalPrice: "₹1,150",
     discount: "35% OFF",
     image:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg",
+      "/api/uploads/products/qykhe6ausxa7gskreldn.jpg",
     thumbnails: [
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg"
+      "/api/uploads/products/qykhe6ausxa7gskreldn.jpg"
     ]
   }
 ];

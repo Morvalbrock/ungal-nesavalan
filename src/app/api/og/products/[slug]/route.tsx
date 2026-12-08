@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
 import { catalogRepo, productRepo } from "@/server/repositories";
+import { readLocalImageAsDataUri } from "@/server/storage/uploads";
 
 export const runtime = "nodejs";
 
@@ -12,7 +13,10 @@ export async function GET(_req: Request, { params }: { params: Promise<{ slug: s
 
   const catalog = await catalogRepo.findBySlug(product.weave);
   const catalogLabel = catalog?.name ?? product.weave;
-  const primaryImage = product.images[0]?.url;
+  const rawPrimaryImage = product.images[0]?.url;
+  const primaryImage = rawPrimaryImage?.startsWith("/")
+    ? (await readLocalImageAsDataUri(rawPrimaryImage)) ?? undefined
+    : rawPrimaryImage;
   const priceRupees = ((product.salePrice ?? product.basePrice) / 100).toLocaleString("en-IN");
 
   return new ImageResponse(

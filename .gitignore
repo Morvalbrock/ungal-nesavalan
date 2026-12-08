@@ -34,6 +34,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# runtime uploaded media (stored on Hostinger server disk)
+uploads/*
+!uploads/.gitkeep
+
 # runtime JSON data (repositories write here) — seed/ is kept
 data/*.json
 !data/seed/

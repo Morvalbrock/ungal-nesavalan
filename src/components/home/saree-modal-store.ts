@@ -41,7 +41,7 @@ const DEFAULT_SAREE: SareeDetailData = {
   originalPrice: "₹1,299",
   discount: "35% OFF",
   imageUrl:
-    "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg",
+    "/api/uploads/products/qykhe6ausxa7gskreldn.jpg",
   badge: "Aarani Soft Silk",
   rating: 4.9,
   reviewCount: 96,
@@ -51,7 +51,7 @@ const DEFAULT_SAREE: SareeDetailData = {
   borderWork: "Traditional Floral Peacock Zari Tissue",
   weaver: "Master Weaver Selvam & Family (Loom #42, Elampillai)",
   thumbnails: [
-    "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg"
+    "/api/uploads/products/qykhe6ausxa7gskreldn.jpg"
   ]
 };
 

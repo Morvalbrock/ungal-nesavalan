@@ -82,7 +82,7 @@ export function ProductCard({ product, className, rating, compact = false }: Pro
       discount: onSale ? `${salePct}% OFF` : undefined,
       imageUrl:
         primary?.url ||
-        "https://res.cloudinary.com/khxbcqk3/image/upload/v1793090878/ungal-nesavalan/products/xlkyzqueh0gj9wchifnj.jpg",
+        "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg",
       badge: weaveLabel,
       rating: rating?.avg ? Number(rating.avg.toFixed(1)) : undefined,
       reviewCount: rating?.count ?? undefined,

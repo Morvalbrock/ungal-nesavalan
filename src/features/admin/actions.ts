@@ -511,9 +511,11 @@ const catalogSchema = z.object({
   imageUrl: z
     .string()
     .trim()
-    .url("Image URL must be a valid URL")
+    .refine((v) => v === "" || /^https?:\/\//.test(v) || v.startsWith("/"), {
+      message: "Upload an image or paste a valid URL"
+    })
     .optional()
-    .or(z.literal("").transform(() => undefined))
+    .transform((v) => (v === "" ? undefined : v))
 });
 
 export async function upsertCatalog(values: z.input<typeof catalogSchema>): Promise<ActionResult> {

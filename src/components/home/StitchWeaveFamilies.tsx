@@ -34,63 +34,63 @@ const WEAVE_PRESETS: Record<
     tag: "Popular",
     tagColor: "bg-purple-950/80 text-amber-300",
     defaultImage:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1793090878/ungal-nesavalan/products/xlkyzqueh0gj9wchifnj.jpg"
+      "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg"
   },
   "maheshwari-cotton": {
     subtitle: "Mustard & Dark Green",
     tag: "Cool Fabric",
     tagColor: "bg-emerald-700/90 text-white",
     defaultImage:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792837551/ungal-nesavalan/products/omxjjqed2mkqhxfd0r2o.jpg"
+      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg"
   },
   "aarani-soft-silk": {
     subtitle: "Gold Tissue Border",
     tag: "Royal Violet",
     tagColor: "bg-amber-600/90 text-white",
     defaultImage:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg"
+      "/api/uploads/products/qykhe6ausxa7gskreldn.jpg"
   },
   "aarani-checked-sarees": {
     subtitle: "Traditional Checks",
     tag: "Classic Checks",
     tagColor: "bg-indigo-700/90 text-white",
     defaultImage:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792826948/ungal-nesavalan/products/omi8newighip6nx9ohv8.jpg"
+      "/api/uploads/products/omi8newighip6nx9ohv8.jpg"
   },
   "wedding-silk-sarees": {
     subtitle: "Traditional Crimson",
     tag: "Bridal Zari",
     tagColor: "bg-rose-700/90 text-amber-200",
     defaultImage:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792655649/ungal-nesavalan/products/ymfuoncj81pfa6l3ywna.jpg"
+      "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg"
   },
   "borderless-sarees": {
     subtitle: "Modern Minimalist Weave",
     tag: "Borderless",
     tagColor: "bg-purple-800/90 text-amber-200",
     defaultImage:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1793848355/ungal-nesavalan/products/xprqgesbiucrsejmfaur.jpg"
+      "/api/uploads/products/xprqgesbiucrsejmfaur.jpg"
   },
   "nayanthara-cotton": {
     subtitle: "Soft Cotton Saree",
     tag: "Daily Wear",
     tagColor: "bg-teal-700/90 text-white",
     defaultImage:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792837551/ungal-nesavalan/products/omxjjqed2mkqhxfd0r2o.jpg"
+      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg"
   },
   "embossed-sarees": {
     subtitle: "Embossed Jacquard",
     tag: "Festive Weave",
     tagColor: "bg-purple-900/90 text-amber-200",
     defaultImage:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1793090878/ungal-nesavalan/products/xlkyzqueh0gj9wchifnj.jpg"
+      "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg"
   },
   "bridal-sarees": {
     subtitle: "Muhurtham Silk",
     tag: "Bridal Edit",
     tagColor: "bg-rose-800/90 text-amber-200",
     defaultImage:
-      "https://res.cloudinary.com/khxbcqk3/image/upload/v1792655649/ungal-nesavalan/products/ymfuoncj81pfa6l3ywna.jpg"
+      "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg"
   }
 };
 
@@ -116,7 +116,7 @@ export function StitchWeaveFamilies({ catalogs, categories, fallbackImageBySlug 
         cat.imageUrl ||
         fallbackImg ||
         preset?.defaultImage ||
-        "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg";
+        "/api/uploads/products/qykhe6ausxa7gskreldn.jpg";
       // "minPricePaise" only exists on live catalog tiles (page.tsx builds it).
       // The fallback preset-only path has no real products yet → leave priceAmount null.
       const minPricePaise = "minPricePaise" in cat ? cat.minPricePaise : undefined;

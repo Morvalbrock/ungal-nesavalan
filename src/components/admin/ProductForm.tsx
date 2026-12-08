@@ -431,8 +431,8 @@ export function ProductForm({
         </div>
         {issues.images && <p className="text-xs text-maroon">{issues.images[0]}</p>}
         <p className="text-xs text-ink-muted">
-          Upload writes to <code className="rounded bg-ink/5 px-1">/public/products/</code> (local dev only). Cloudinary/S3
-          swap arrives in Phase 9. You can also paste any hosted URL.
+          Uploaded files are stored on the Hostinger server disk and served via{" "}
+          <code className="rounded bg-ink/5 px-1">/api/uploads/</code>. You can also paste any hosted URL.
         </p>
       </Section>
 

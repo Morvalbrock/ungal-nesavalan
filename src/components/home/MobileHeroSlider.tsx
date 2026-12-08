@@ -24,21 +24,21 @@ const DEFAULT_SLIDES: SlideData[] = [
   },
   {
     id: "slide-2",
-    image: "https://res.cloudinary.com/khxbcqk3/image/upload/v1792655649/ungal-nesavalan/products/ymfuoncj81pfa6l3ywna.jpg",
+    image: "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg",
     alt: "Bridal Zari Sarees - Elampillai Pit-looms",
     tag: "Bridal Zari Edition",
     href: "/category/bridal-sarees"
   },
   {
     id: "slide-3",
-    image: "https://res.cloudinary.com/khxbcqk3/image/upload/v1792837551/ungal-nesavalan/products/omxjjqed2mkqhxfd0r2o.jpg",
+    image: "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg",
     alt: "Maheshwari & Traditional Pure Cotton Sarees",
     tag: "Maheshwari Handloom",
     href: "/products?weave=maheshwari-cotton"
   },
   {
     id: "slide-4",
-    image: "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg",
+    image: "/api/uploads/products/qykhe6ausxa7gskreldn.jpg",
     alt: "Royal Aarani Soft Silk Sarees with Pure Zari",
     tag: "Aarani Soft Silk",
     href: "/products?weave=aarani-soft-silk"

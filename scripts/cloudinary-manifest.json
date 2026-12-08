@@ -1,0 +1,3416 @@
+[
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792483673/ungal-nesavalan/banners/vejiodtt9er1esg3mxyy.jpg",
+    "targetUrl": "/api/uploads/banners/vejiodtt9er1esg3mxyy.jpg",
+    "folder": "banners",
+    "filename": "vejiodtt9er1esg3mxyy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792484129/ungal-nesavalan/banners/vio2os4nbotcftnezrme.png",
+    "targetUrl": "/api/uploads/banners/vio2os4nbotcftnezrme.png",
+    "folder": "banners",
+    "filename": "vio2os4nbotcftnezrme.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795853162/ungal-nesavalan/categories/lmi7zsgjteqsujj1mvkq.jpg",
+    "targetUrl": "/api/uploads/categories/lmi7zsgjteqsujj1mvkq.jpg",
+    "folder": "categories",
+    "filename": "lmi7zsgjteqsujj1mvkq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795842006/ungal-nesavalan/categories/vmf6d3hyj3aawfknwfza.jpg",
+    "targetUrl": "/api/uploads/categories/vmf6d3hyj3aawfknwfza.jpg",
+    "folder": "categories",
+    "filename": "vmf6d3hyj3aawfknwfza.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795854904/ungal-nesavalan/categories/xmp4u3chlvcqoj7f8lka.jpg",
+    "targetUrl": "/api/uploads/categories/xmp4u3chlvcqoj7f8lka.jpg",
+    "folder": "categories",
+    "filename": "xmp4u3chlvcqoj7f8lka.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792909843/ungal-nesavalan/hero/bghc2qjeseqmjero70ht.jpg",
+    "targetUrl": "/api/uploads/hero/bghc2qjeseqmjero70ht.jpg",
+    "folder": "hero",
+    "filename": "bghc2qjeseqmjero70ht.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792909543/ungal-nesavalan/hero/kapn3rlyszpf5wuo1qdy.jpg",
+    "targetUrl": "/api/uploads/hero/kapn3rlyszpf5wuo1qdy.jpg",
+    "folder": "hero",
+    "filename": "kapn3rlyszpf5wuo1qdy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792909984/ungal-nesavalan/hero/piv6nyvpscezlpo3h1c3.jpg",
+    "targetUrl": "/api/uploads/hero/piv6nyvpscezlpo3h1c3.jpg",
+    "folder": "hero",
+    "filename": "piv6nyvpscezlpo3h1c3.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792909748/ungal-nesavalan/hero/xmtiucwagymv8hqgmqyg.jpg",
+    "targetUrl": "/api/uploads/hero/xmtiucwagymv8hqgmqyg.jpg",
+    "folder": "hero",
+    "filename": "xmtiucwagymv8hqgmqyg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244473/ungal-nesavalan/products/a6nrkuua7qdahtkxj618.jpg",
+    "targetUrl": "/api/uploads/products/a6nrkuua7qdahtkxj618.jpg",
+    "folder": "products",
+    "filename": "a6nrkuua7qdahtkxj618.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863495/ungal-nesavalan/products/a7rmhmiryyymlxmzltsw.jpg",
+    "targetUrl": "/api/uploads/products/a7rmhmiryyymlxmzltsw.jpg",
+    "folder": "products",
+    "filename": "a7rmhmiryyymlxmzltsw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170771/ungal-nesavalan/products/a8neigmigiatwybiiaxv.jpg",
+    "targetUrl": "/api/uploads/products/a8neigmigiatwybiiaxv.jpg",
+    "folder": "products",
+    "filename": "a8neigmigiatwybiiaxv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827258/ungal-nesavalan/products/adzhttl67umtsfhiwn3d.jpg",
+    "targetUrl": "/api/uploads/products/adzhttl67umtsfhiwn3d.jpg",
+    "folder": "products",
+    "filename": "adzhttl67umtsfhiwn3d.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793846802/ungal-nesavalan/products/ajvaanymiwdutsn5lgkp.jpg",
+    "targetUrl": "/api/uploads/products/ajvaanymiwdutsn5lgkp.jpg",
+    "folder": "products",
+    "filename": "ajvaanymiwdutsn5lgkp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244106/ungal-nesavalan/products/al1usig3tnboc7t1fy4q.jpg",
+    "targetUrl": "/api/uploads/products/al1usig3tnboc7t1fy4q.jpg",
+    "folder": "products",
+    "filename": "al1usig3tnboc7t1fy4q.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997171/ungal-nesavalan/products/apeljlmoedmbu8oipsdd.jpg",
+    "targetUrl": "/api/uploads/products/apeljlmoedmbu8oipsdd.jpg",
+    "folder": "products",
+    "filename": "apeljlmoedmbu8oipsdd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863599/ungal-nesavalan/products/apytayjv2n4wfctvvfjh.jpg",
+    "targetUrl": "/api/uploads/products/apytayjv2n4wfctvvfjh.jpg",
+    "folder": "products",
+    "filename": "apytayjv2n4wfctvvfjh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592600/ungal-nesavalan/products/arsobozybjxrebccatem.jpg",
+    "targetUrl": "/api/uploads/products/arsobozybjxrebccatem.jpg",
+    "folder": "products",
+    "filename": "arsobozybjxrebccatem.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887121/ungal-nesavalan/products/as9mpxs2cg825gebp3n5.jpg",
+    "targetUrl": "/api/uploads/products/as9mpxs2cg825gebp3n5.jpg",
+    "folder": "products",
+    "filename": "as9mpxs2cg825gebp3n5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794991184/ungal-nesavalan/products/asrrkmbprpqfwihytfq2.jpg",
+    "targetUrl": "/api/uploads/products/asrrkmbprpqfwihytfq2.jpg",
+    "folder": "products",
+    "filename": "asrrkmbprpqfwihytfq2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793845786/ungal-nesavalan/products/axfk1axxg1ji6qhpjeiv.jpg",
+    "targetUrl": "/api/uploads/products/axfk1axxg1ji6qhpjeiv.jpg",
+    "folder": "products",
+    "filename": "axfk1axxg1ji6qhpjeiv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863918/ungal-nesavalan/products/ayvwveb4kj5ax43jbh3e.jpg",
+    "targetUrl": "/api/uploads/products/ayvwveb4kj5ax43jbh3e.jpg",
+    "folder": "products",
+    "filename": "ayvwveb4kj5ax43jbh3e.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016517/ungal-nesavalan/products/b0pwkfqxch1zauhxdqq1.jpg",
+    "targetUrl": "/api/uploads/products/b0pwkfqxch1zauhxdqq1.jpg",
+    "folder": "products",
+    "filename": "b0pwkfqxch1zauhxdqq1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989109/ungal-nesavalan/products/b4m8iidhdvjt1gdwbbq9.jpg",
+    "targetUrl": "/api/uploads/products/b4m8iidhdvjt1gdwbbq9.jpg",
+    "folder": "products",
+    "filename": "b4m8iidhdvjt1gdwbbq9.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592456/ungal-nesavalan/products/b5xmu4uszios66oullsw.jpg",
+    "targetUrl": "/api/uploads/products/b5xmu4uszios66oullsw.jpg",
+    "folder": "products",
+    "filename": "b5xmu4uszios66oullsw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795841850/ungal-nesavalan/products/b9uvgg3e4d5frgdiejak.jpg",
+    "targetUrl": "/api/uploads/products/b9uvgg3e4d5frgdiejak.jpg",
+    "folder": "products",
+    "filename": "b9uvgg3e4d5frgdiejak.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990500/ungal-nesavalan/products/baezhcjsmagduonpnutj.jpg",
+    "targetUrl": "/api/uploads/products/baezhcjsmagduonpnutj.jpg",
+    "folder": "products",
+    "filename": "baezhcjsmagduonpnutj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795144031/ungal-nesavalan/products/bcfyiegvze9kmfsmuibw.jpg",
+    "targetUrl": "/api/uploads/products/bcfyiegvze9kmfsmuibw.jpg",
+    "folder": "products",
+    "filename": "bcfyiegvze9kmfsmuibw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592781/ungal-nesavalan/products/bhl3b8f4djjaru2mesaj.jpg",
+    "targetUrl": "/api/uploads/products/bhl3b8f4djjaru2mesaj.jpg",
+    "folder": "products",
+    "filename": "bhl3b8f4djjaru2mesaj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997026/ungal-nesavalan/products/bhna4xlgaty6kiyfmpol.jpg",
+    "targetUrl": "/api/uploads/products/bhna4xlgaty6kiyfmpol.jpg",
+    "folder": "products",
+    "filename": "bhna4xlgaty6kiyfmpol.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493532/ungal-nesavalan/products/bic4vs3fz5pnr0gm8lgz.jpg",
+    "targetUrl": "/api/uploads/products/bic4vs3fz5pnr0gm8lgz.jpg",
+    "folder": "products",
+    "filename": "bic4vs3fz5pnr0gm8lgz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592546/ungal-nesavalan/products/boak3pzhzkkgst96c6vr.jpg",
+    "targetUrl": "/api/uploads/products/boak3pzhzkkgst96c6vr.jpg",
+    "folder": "products",
+    "filename": "boak3pzhzkkgst96c6vr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630740/ungal-nesavalan/products/bqjmb74vtdbdkwio82ec.jpg",
+    "targetUrl": "/api/uploads/products/bqjmb74vtdbdkwio82ec.jpg",
+    "folder": "products",
+    "filename": "bqjmb74vtdbdkwio82ec.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244137/ungal-nesavalan/products/brrpmhvod1g6kdq3sqqe.jpg",
+    "targetUrl": "/api/uploads/products/brrpmhvod1g6kdq3sqqe.jpg",
+    "folder": "products",
+    "filename": "brrpmhvod1g6kdq3sqqe.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630626/ungal-nesavalan/products/bty9mmkojinr1kd4db3t.jpg",
+    "targetUrl": "/api/uploads/products/bty9mmkojinr1kd4db3t.jpg",
+    "folder": "products",
+    "filename": "bty9mmkojinr1kd4db3t.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794885699/ungal-nesavalan/products/bwdtolgtwge2qn70cbu7.jpg",
+    "targetUrl": "/api/uploads/products/bwdtolgtwge2qn70cbu7.jpg",
+    "folder": "products",
+    "filename": "bwdtolgtwge2qn70cbu7.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997369/ungal-nesavalan/products/c0ewweiagvpvn4sk2o2n.jpg",
+    "targetUrl": "/api/uploads/products/c0ewweiagvpvn4sk2o2n.jpg",
+    "folder": "products",
+    "filename": "c0ewweiagvpvn4sk2o2n.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990372/ungal-nesavalan/products/cd8wqh4uupy1oum2ytyg.jpg",
+    "targetUrl": "/api/uploads/products/cd8wqh4uupy1oum2ytyg.jpg",
+    "folder": "products",
+    "filename": "cd8wqh4uupy1oum2ytyg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996757/ungal-nesavalan/products/cdxjjpszk0jbbrv8mmql.jpg",
+    "targetUrl": "/api/uploads/products/cdxjjpszk0jbbrv8mmql.jpg",
+    "folder": "products",
+    "filename": "cdxjjpszk0jbbrv8mmql.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794991122/ungal-nesavalan/products/cenxeftpk8dfxz717e6i.jpg",
+    "targetUrl": "/api/uploads/products/cenxeftpk8dfxz717e6i.jpg",
+    "folder": "products",
+    "filename": "cenxeftpk8dfxz717e6i.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793779914/ungal-nesavalan/products/cisdftnkdwvkp6isomrw.jpg",
+    "targetUrl": "/api/uploads/products/cisdftnkdwvkp6isomrw.jpg",
+    "folder": "products",
+    "filename": "cisdftnkdwvkp6isomrw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170751/ungal-nesavalan/products/ckovml8dunomvxcew6rg.jpg",
+    "targetUrl": "/api/uploads/products/ckovml8dunomvxcew6rg.jpg",
+    "folder": "products",
+    "filename": "ckovml8dunomvxcew6rg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172834/ungal-nesavalan/products/cmeuj8zqxhmebof1ybu7.jpg",
+    "targetUrl": "/api/uploads/products/cmeuj8zqxhmebof1ybu7.jpg",
+    "folder": "products",
+    "filename": "cmeuj8zqxhmebof1ybu7.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794363064/ungal-nesavalan/products/cnwtq9dcbgjeqcgyummz.jpg",
+    "targetUrl": "/api/uploads/products/cnwtq9dcbgjeqcgyummz.jpg",
+    "folder": "products",
+    "filename": "cnwtq9dcbgjeqcgyummz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996898/ungal-nesavalan/products/cofqzebwpb1pwvbjpiov.jpg",
+    "targetUrl": "/api/uploads/products/cofqzebwpb1pwvbjpiov.jpg",
+    "folder": "products",
+    "filename": "cofqzebwpb1pwvbjpiov.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795142952/ungal-nesavalan/products/conk4q2y56he6zcinwt3.jpg",
+    "targetUrl": "/api/uploads/products/conk4q2y56he6zcinwt3.jpg",
+    "folder": "products",
+    "filename": "conk4q2y56he6zcinwt3.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793779025/ungal-nesavalan/products/cp9hux198u1p5vi3be2i.jpg",
+    "targetUrl": "/api/uploads/products/cp9hux198u1p5vi3be2i.jpg",
+    "folder": "products",
+    "filename": "cp9hux198u1p5vi3be2i.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828588/ungal-nesavalan/products/cseafl92q3rln81kn3qs.jpg",
+    "targetUrl": "/api/uploads/products/cseafl92q3rln81kn3qs.jpg",
+    "folder": "products",
+    "filename": "cseafl92q3rln81kn3qs.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852649/ungal-nesavalan/products/csv8llmz8351qrouyihc.jpg",
+    "targetUrl": "/api/uploads/products/csv8llmz8351qrouyihc.jpg",
+    "folder": "products",
+    "filename": "csv8llmz8351qrouyihc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863653/ungal-nesavalan/products/cvgnn1io4maza9l46ckj.jpg",
+    "targetUrl": "/api/uploads/products/cvgnn1io4maza9l46ckj.jpg",
+    "folder": "products",
+    "filename": "cvgnn1io4maza9l46ckj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990133/ungal-nesavalan/products/cxgz2qpwemt3l0apdmmb.jpg",
+    "targetUrl": "/api/uploads/products/cxgz2qpwemt3l0apdmmb.jpg",
+    "folder": "products",
+    "filename": "cxgz2qpwemt3l0apdmmb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172557/ungal-nesavalan/products/cxifhhjptu9liovwjtjm.jpg",
+    "targetUrl": "/api/uploads/products/cxifhhjptu9liovwjtjm.jpg",
+    "folder": "products",
+    "filename": "cxifhhjptu9liovwjtjm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795142857/ungal-nesavalan/products/czpa8rhllubnmtponh7o.jpg",
+    "targetUrl": "/api/uploads/products/czpa8rhllubnmtponh7o.jpg",
+    "folder": "products",
+    "filename": "czpa8rhllubnmtponh7o.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016626/ungal-nesavalan/products/czzgmnu4wpasju4lyckb.jpg",
+    "targetUrl": "/api/uploads/products/czzgmnu4wpasju4lyckb.jpg",
+    "folder": "products",
+    "filename": "czzgmnu4wpasju4lyckb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990999/ungal-nesavalan/products/d4xhos11b0stpr1rpnfx.jpg",
+    "targetUrl": "/api/uploads/products/d4xhos11b0stpr1rpnfx.jpg",
+    "folder": "products",
+    "filename": "d4xhos11b0stpr1rpnfx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863699/ungal-nesavalan/products/d7zru6mpdjvqdrael5dw.jpg",
+    "targetUrl": "/api/uploads/products/d7zru6mpdjvqdrael5dw.jpg",
+    "folder": "products",
+    "filename": "d7zru6mpdjvqdrael5dw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792829090/ungal-nesavalan/products/d9tg1xat2iweepreqnpt.jpg",
+    "targetUrl": "/api/uploads/products/d9tg1xat2iweepreqnpt.jpg",
+    "folder": "products",
+    "filename": "d9tg1xat2iweepreqnpt.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141913/ungal-nesavalan/products/dbggj8mlnxoxs2mpnflx.png",
+    "targetUrl": "/api/uploads/products/dbggj8mlnxoxs2mpnflx.png",
+    "folder": "products",
+    "filename": "dbggj8mlnxoxs2mpnflx.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903920/ungal-nesavalan/products/dbt5jvjncr6htacryxb5.jpg",
+    "targetUrl": "/api/uploads/products/dbt5jvjncr6htacryxb5.jpg",
+    "folder": "products",
+    "filename": "dbt5jvjncr6htacryxb5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989697/ungal-nesavalan/products/dcepnbap0vr1gjg3n8lb.jpg",
+    "targetUrl": "/api/uploads/products/dcepnbap0vr1gjg3n8lb.jpg",
+    "folder": "products",
+    "filename": "dcepnbap0vr1gjg3n8lb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793845637/ungal-nesavalan/products/dfwyzyrlwmvrvwb70tin.jpg",
+    "targetUrl": "/api/uploads/products/dfwyzyrlwmvrvwb70tin.jpg",
+    "folder": "products",
+    "filename": "dfwyzyrlwmvrvwb70tin.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990679/ungal-nesavalan/products/dhfj0x5rax1ucrhjgkoi.jpg",
+    "targetUrl": "/api/uploads/products/dhfj0x5rax1ucrhjgkoi.jpg",
+    "folder": "products",
+    "filename": "dhfj0x5rax1ucrhjgkoi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795173039/ungal-nesavalan/products/dhhqfw2sctfptowuz2ww.jpg",
+    "targetUrl": "/api/uploads/products/dhhqfw2sctfptowuz2ww.jpg",
+    "folder": "products",
+    "filename": "dhhqfw2sctfptowuz2ww.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794991135/ungal-nesavalan/products/dj3wmwdobjrp3ykdbyah.jpg",
+    "targetUrl": "/api/uploads/products/dj3wmwdobjrp3ykdbyah.jpg",
+    "folder": "products",
+    "filename": "dj3wmwdobjrp3ykdbyah.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794885944/ungal-nesavalan/products/djmoisnopzxhqxv50dbj.jpg",
+    "targetUrl": "/api/uploads/products/djmoisnopzxhqxv50dbj.jpg",
+    "folder": "products",
+    "filename": "djmoisnopzxhqxv50dbj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630737/ungal-nesavalan/products/djvtr0xdfqgehbagvyu6.jpg",
+    "targetUrl": "/api/uploads/products/djvtr0xdfqgehbagvyu6.jpg",
+    "folder": "products",
+    "filename": "djvtr0xdfqgehbagvyu6.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493409/ungal-nesavalan/products/dln8vgbdhsrdh97tacfy.jpg",
+    "targetUrl": "/api/uploads/products/dln8vgbdhsrdh97tacfy.jpg",
+    "folder": "products",
+    "filename": "dln8vgbdhsrdh97tacfy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996175/ungal-nesavalan/products/dorrnybwia766iwbfpbc.jpg",
+    "targetUrl": "/api/uploads/products/dorrnybwia766iwbfpbc.jpg",
+    "folder": "products",
+    "filename": "dorrnybwia766iwbfpbc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244429/ungal-nesavalan/products/dot8jouqnu159tx3fnbn.jpg",
+    "targetUrl": "/api/uploads/products/dot8jouqnu159tx3fnbn.jpg",
+    "folder": "products",
+    "filename": "dot8jouqnu159tx3fnbn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016472/ungal-nesavalan/products/dpdu4w8cg8zn2ilfpw1x.jpg",
+    "targetUrl": "/api/uploads/products/dpdu4w8cg8zn2ilfpw1x.jpg",
+    "folder": "products",
+    "filename": "dpdu4w8cg8zn2ilfpw1x.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315442/ungal-nesavalan/products/dssnrfvgyotad1tphnub.jpg",
+    "targetUrl": "/api/uploads/products/dssnrfvgyotad1tphnub.jpg",
+    "folder": "products",
+    "filename": "dssnrfvgyotad1tphnub.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793846970/ungal-nesavalan/products/dt4fqu9wpugiyab9pbqs.jpg",
+    "targetUrl": "/api/uploads/products/dt4fqu9wpugiyab9pbqs.jpg",
+    "folder": "products",
+    "filename": "dt4fqu9wpugiyab9pbqs.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827154/ungal-nesavalan/products/du0ezeepczyz1ljnhv5c.jpg",
+    "targetUrl": "/api/uploads/products/du0ezeepczyz1ljnhv5c.jpg",
+    "folder": "products",
+    "filename": "du0ezeepczyz1ljnhv5c.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143486/ungal-nesavalan/products/dye8r6e8o0i8r1o9dpty.jpg",
+    "targetUrl": "/api/uploads/products/dye8r6e8o0i8r1o9dpty.jpg",
+    "folder": "products",
+    "filename": "dye8r6e8o0i8r1o9dpty.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827221/ungal-nesavalan/products/dzgjhdeuadjigdzqpxmm.jpg",
+    "targetUrl": "/api/uploads/products/dzgjhdeuadjigdzqpxmm.jpg",
+    "folder": "products",
+    "filename": "dzgjhdeuadjigdzqpxmm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990476/ungal-nesavalan/products/e7lvwpogqcv3xs5h1u8a.jpg",
+    "targetUrl": "/api/uploads/products/e7lvwpogqcv3xs5h1u8a.jpg",
+    "folder": "products",
+    "filename": "e7lvwpogqcv3xs5h1u8a.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827069/ungal-nesavalan/products/e8grupwupk0i0xm2ck5u.jpg",
+    "targetUrl": "/api/uploads/products/e8grupwupk0i0xm2ck5u.jpg",
+    "folder": "products",
+    "filename": "e8grupwupk0i0xm2ck5u.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171672/ungal-nesavalan/products/e9zas3r6luhmeccikfkj.jpg",
+    "targetUrl": "/api/uploads/products/e9zas3r6luhmeccikfkj.jpg",
+    "folder": "products",
+    "filename": "e9zas3r6luhmeccikfkj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996332/ungal-nesavalan/products/easjinb2mojom1q0sb4w.jpg",
+    "targetUrl": "/api/uploads/products/easjinb2mojom1q0sb4w.jpg",
+    "folder": "products",
+    "filename": "easjinb2mojom1q0sb4w.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793868378/ungal-nesavalan/products/ebfmdj49btpcc5fwoun2.jpg",
+    "targetUrl": "/api/uploads/products/ebfmdj49btpcc5fwoun2.jpg",
+    "folder": "products",
+    "filename": "ebfmdj49btpcc5fwoun2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903982/ungal-nesavalan/products/ecbvqtpmneywlb1nhfdg.jpg",
+    "targetUrl": "/api/uploads/products/ecbvqtpmneywlb1nhfdg.jpg",
+    "folder": "products",
+    "filename": "ecbvqtpmneywlb1nhfdg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794905755/ungal-nesavalan/products/eche0ul0zj2dgc7jqspb.jpg",
+    "targetUrl": "/api/uploads/products/eche0ul0zj2dgc7jqspb.jpg",
+    "folder": "products",
+    "filename": "eche0ul0zj2dgc7jqspb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795704619/ungal-nesavalan/products/echegwhng4gccced7diq.png",
+    "targetUrl": "/api/uploads/products/echegwhng4gccced7diq.png",
+    "folder": "products",
+    "filename": "echegwhng4gccced7diq.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903874/ungal-nesavalan/products/edxdsyb5guxr86lxhs1j.jpg",
+    "targetUrl": "/api/uploads/products/edxdsyb5guxr86lxhs1j.jpg",
+    "folder": "products",
+    "filename": "edxdsyb5guxr86lxhs1j.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143779/ungal-nesavalan/products/eeskf0wsktmnub0w3fsi.jpg",
+    "targetUrl": "/api/uploads/products/eeskf0wsktmnub0w3fsi.jpg",
+    "folder": "products",
+    "filename": "eeskf0wsktmnub0w3fsi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143821/ungal-nesavalan/products/efgmtzto229gdib4dwqs.jpg",
+    "targetUrl": "/api/uploads/products/efgmtzto229gdib4dwqs.jpg",
+    "folder": "products",
+    "filename": "efgmtzto229gdib4dwqs.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903345/ungal-nesavalan/products/ejtscufweytwnyozoww0.jpg",
+    "targetUrl": "/api/uploads/products/ejtscufweytwnyozoww0.jpg",
+    "folder": "products",
+    "filename": "ejtscufweytwnyozoww0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171096/ungal-nesavalan/products/eko1b5he09iepspdjuj3.jpg",
+    "targetUrl": "/api/uploads/products/eko1b5he09iepspdjuj3.jpg",
+    "folder": "products",
+    "filename": "eko1b5he09iepspdjuj3.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244408/ungal-nesavalan/products/el01ajtmkyrfsppajflr.jpg",
+    "targetUrl": "/api/uploads/products/el01ajtmkyrfsppajflr.jpg",
+    "folder": "products",
+    "filename": "el01ajtmkyrfsppajflr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794364306/ungal-nesavalan/products/elnt73azeqshoy8pzrat.jpg",
+    "targetUrl": "/api/uploads/products/elnt73azeqshoy8pzrat.jpg",
+    "folder": "products",
+    "filename": "elnt73azeqshoy8pzrat.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793866901/ungal-nesavalan/products/eo6hlc7dxzgruthxbcbu.jpg",
+    "targetUrl": "/api/uploads/products/eo6hlc7dxzgruthxbcbu.jpg",
+    "folder": "products",
+    "filename": "eo6hlc7dxzgruthxbcbu.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997045/ungal-nesavalan/products/eojfxgtzyvnxn6uqafub.jpg",
+    "targetUrl": "/api/uploads/products/eojfxgtzyvnxn6uqafub.jpg",
+    "folder": "products",
+    "filename": "eojfxgtzyvnxn6uqafub.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172516/ungal-nesavalan/products/erjqezodteujxhq5dstd.jpg",
+    "targetUrl": "/api/uploads/products/erjqezodteujxhq5dstd.jpg",
+    "folder": "products",
+    "filename": "erjqezodteujxhq5dstd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828716/ungal-nesavalan/products/esjqz9volffb4ynrebge.jpg",
+    "targetUrl": "/api/uploads/products/esjqz9volffb4ynrebge.jpg",
+    "folder": "products",
+    "filename": "esjqz9volffb4ynrebge.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997759/ungal-nesavalan/products/et2mdijfaxg6rvyiuihq.jpg",
+    "targetUrl": "/api/uploads/products/et2mdijfaxg6rvyiuihq.jpg",
+    "folder": "products",
+    "filename": "et2mdijfaxg6rvyiuihq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795142494/ungal-nesavalan/products/eu475zfmah24c7hme0cu.jpg",
+    "targetUrl": "/api/uploads/products/eu475zfmah24c7hme0cu.jpg",
+    "folder": "products",
+    "filename": "eu475zfmah24c7hme0cu.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793847147/ungal-nesavalan/products/exw1fif4blosrxlluva2.jpg",
+    "targetUrl": "/api/uploads/products/exw1fif4blosrxlluva2.jpg",
+    "folder": "products",
+    "filename": "exw1fif4blosrxlluva2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793762987/ungal-nesavalan/products/exxdyv5vjfyti5vv5qui.jpg",
+    "targetUrl": "/api/uploads/products/exxdyv5vjfyti5vv5qui.jpg",
+    "folder": "products",
+    "filename": "exxdyv5vjfyti5vv5qui.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172970/ungal-nesavalan/products/ez8q6u5phc2sdhuawivy.jpg",
+    "targetUrl": "/api/uploads/products/ez8q6u5phc2sdhuawivy.jpg",
+    "folder": "products",
+    "filename": "ez8q6u5phc2sdhuawivy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795144104/ungal-nesavalan/products/f3mtmwjmx55vo1nzo0b5.jpg",
+    "targetUrl": "/api/uploads/products/f3mtmwjmx55vo1nzo0b5.jpg",
+    "folder": "products",
+    "filename": "f3mtmwjmx55vo1nzo0b5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987789/ungal-nesavalan/products/favmcqmtvezxvaa684cq.jpg",
+    "targetUrl": "/api/uploads/products/favmcqmtvezxvaa684cq.jpg",
+    "folder": "products",
+    "filename": "favmcqmtvezxvaa684cq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051781/ungal-nesavalan/products/fbxroh8aqxrcbk7ujyeq.jpg",
+    "targetUrl": "/api/uploads/products/fbxroh8aqxrcbk7ujyeq.jpg",
+    "folder": "products",
+    "filename": "fbxroh8aqxrcbk7ujyeq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794988007/ungal-nesavalan/products/fdij3mu18q144hkphsyy.jpg",
+    "targetUrl": "/api/uploads/products/fdij3mu18q144hkphsyy.jpg",
+    "folder": "products",
+    "filename": "fdij3mu18q144hkphsyy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054647/ungal-nesavalan/products/fefhzhswmf8jlctvwcyz.png",
+    "targetUrl": "/api/uploads/products/fefhzhswmf8jlctvwcyz.png",
+    "folder": "products",
+    "filename": "fefhzhswmf8jlctvwcyz.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903626/ungal-nesavalan/products/fend4mub9v2gb0nlhv4p.jpg",
+    "targetUrl": "/api/uploads/products/fend4mub9v2gb0nlhv4p.jpg",
+    "folder": "products",
+    "filename": "fend4mub9v2gb0nlhv4p.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828537/ungal-nesavalan/products/feyf5qjpfdpru2w2j1mh.jpg",
+    "targetUrl": "/api/uploads/products/feyf5qjpfdpru2w2j1mh.jpg",
+    "folder": "products",
+    "filename": "feyf5qjpfdpru2w2j1mh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886451/ungal-nesavalan/products/fhgkvg23qk74kbwj8q5a.jpg",
+    "targetUrl": "/api/uploads/products/fhgkvg23qk74kbwj8q5a.jpg",
+    "folder": "products",
+    "filename": "fhgkvg23qk74kbwj8q5a.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996406/ungal-nesavalan/products/fhwvdxbfp5l41jxeq5af.jpg",
+    "targetUrl": "/api/uploads/products/fhwvdxbfp5l41jxeq5af.jpg",
+    "folder": "products",
+    "filename": "fhwvdxbfp5l41jxeq5af.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793862260/ungal-nesavalan/products/fkffalnb3zmxsm1u9acj.jpg",
+    "targetUrl": "/api/uploads/products/fkffalnb3zmxsm1u9acj.jpg",
+    "folder": "products",
+    "filename": "fkffalnb3zmxsm1u9acj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997189/ungal-nesavalan/products/fknhzk3ufu5qodmj2cke.jpg",
+    "targetUrl": "/api/uploads/products/fknhzk3ufu5qodmj2cke.jpg",
+    "folder": "products",
+    "filename": "fknhzk3ufu5qodmj2cke.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887369/ungal-nesavalan/products/fmjbu7t1xoqsuobjbta0.jpg",
+    "targetUrl": "/api/uploads/products/fmjbu7t1xoqsuobjbta0.jpg",
+    "folder": "products",
+    "filename": "fmjbu7t1xoqsuobjbta0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493613/ungal-nesavalan/products/fmmkqkcbi4ttctgja00i.jpg",
+    "targetUrl": "/api/uploads/products/fmmkqkcbi4ttctgja00i.jpg",
+    "folder": "products",
+    "filename": "fmmkqkcbi4ttctgja00i.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996307/ungal-nesavalan/products/fngjuewooerflodmerbw.jpg",
+    "targetUrl": "/api/uploads/products/fngjuewooerflodmerbw.jpg",
+    "folder": "products",
+    "filename": "fngjuewooerflodmerbw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592707/ungal-nesavalan/products/fnh9clx9c8zxojsrdcz2.jpg",
+    "targetUrl": "/api/uploads/products/fnh9clx9c8zxojsrdcz2.jpg",
+    "folder": "products",
+    "filename": "fnh9clx9c8zxojsrdcz2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630585/ungal-nesavalan/products/fnnpteykfq73bvcqgnwp.jpg",
+    "targetUrl": "/api/uploads/products/fnnpteykfq73bvcqgnwp.jpg",
+    "folder": "products",
+    "filename": "fnnpteykfq73bvcqgnwp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793783718/ungal-nesavalan/products/fohvulejpru07emmycbs.jpg",
+    "targetUrl": "/api/uploads/products/fohvulejpru07emmycbs.jpg",
+    "folder": "products",
+    "filename": "fohvulejpru07emmycbs.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141769/ungal-nesavalan/products/fomgssuuqeuelpru5nrx.png",
+    "targetUrl": "/api/uploads/products/fomgssuuqeuelpru5nrx.png",
+    "folder": "products",
+    "filename": "fomgssuuqeuelpru5nrx.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141738/ungal-nesavalan/products/fomveoiavzpaivrcaowl.png",
+    "targetUrl": "/api/uploads/products/fomveoiavzpaivrcaowl.png",
+    "folder": "products",
+    "filename": "fomveoiavzpaivrcaowl.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990825/ungal-nesavalan/products/fp2s0dedsxopcqari4wz.jpg",
+    "targetUrl": "/api/uploads/products/fp2s0dedsxopcqari4wz.jpg",
+    "folder": "products",
+    "filename": "fp2s0dedsxopcqari4wz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016541/ungal-nesavalan/products/fqh5ge8tvr4v6siutvko.jpg",
+    "targetUrl": "/api/uploads/products/fqh5ge8tvr4v6siutvko.jpg",
+    "folder": "products",
+    "filename": "fqh5ge8tvr4v6siutvko.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315549/ungal-nesavalan/products/ftxaqhdhxjjcrbtzyyex.jpg",
+    "targetUrl": "/api/uploads/products/ftxaqhdhxjjcrbtzyyex.jpg",
+    "folder": "products",
+    "filename": "ftxaqhdhxjjcrbtzyyex.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886859/ungal-nesavalan/products/fusgp4fqkyibidgynctr.jpg",
+    "targetUrl": "/api/uploads/products/fusgp4fqkyibidgynctr.jpg",
+    "folder": "products",
+    "filename": "fusgp4fqkyibidgynctr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795142879/ungal-nesavalan/products/fv9vwkzzdbttuxuqz5oi.jpg",
+    "targetUrl": "/api/uploads/products/fv9vwkzzdbttuxuqz5oi.jpg",
+    "folder": "products",
+    "filename": "fv9vwkzzdbttuxuqz5oi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997906/ungal-nesavalan/products/fykkyjxyfwio1s0llgac.jpg",
+    "targetUrl": "/api/uploads/products/fykkyjxyfwio1s0llgac.jpg",
+    "folder": "products",
+    "filename": "fykkyjxyfwio1s0llgac.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852591/ungal-nesavalan/products/g0azxucjbcjvrtckggwf.jpg",
+    "targetUrl": "/api/uploads/products/g0azxucjbcjvrtckggwf.jpg",
+    "folder": "products",
+    "filename": "g0azxucjbcjvrtckggwf.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143461/ungal-nesavalan/products/g0hammq3uwudctino6go.jpg",
+    "targetUrl": "/api/uploads/products/g0hammq3uwudctino6go.jpg",
+    "folder": "products",
+    "filename": "g0hammq3uwudctino6go.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051838/ungal-nesavalan/products/g1ink9pkibaxgyf7qwcz.jpg",
+    "targetUrl": "/api/uploads/products/g1ink9pkibaxgyf7qwcz.jpg",
+    "folder": "products",
+    "filename": "g1ink9pkibaxgyf7qwcz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315188/ungal-nesavalan/products/g2wdcxzpo4feapskbldb.jpg",
+    "targetUrl": "/api/uploads/products/g2wdcxzpo4feapskbldb.jpg",
+    "folder": "products",
+    "filename": "g2wdcxzpo4feapskbldb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990606/ungal-nesavalan/products/g4ytzrcvasczfsbe6syw.jpg",
+    "targetUrl": "/api/uploads/products/g4ytzrcvasczfsbe6syw.jpg",
+    "folder": "products",
+    "filename": "g4ytzrcvasczfsbe6syw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795861223/ungal-nesavalan/products/g6vnykajqq6kamuw3efo.jpg",
+    "targetUrl": "/api/uploads/products/g6vnykajqq6kamuw3efo.jpg",
+    "folder": "products",
+    "filename": "g6vnykajqq6kamuw3efo.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794905615/ungal-nesavalan/products/g6yuu9fp6e11aw4pevex.jpg",
+    "targetUrl": "/api/uploads/products/g6yuu9fp6e11aw4pevex.jpg",
+    "folder": "products",
+    "filename": "g6yuu9fp6e11aw4pevex.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996587/ungal-nesavalan/products/g7taewvtvjfezexkys60.jpg",
+    "targetUrl": "/api/uploads/products/g7taewvtvjfezexkys60.jpg",
+    "folder": "products",
+    "filename": "g7taewvtvjfezexkys60.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795682872/ungal-nesavalan/products/g9hvaxwbpiko2tpdmjua.jpg",
+    "targetUrl": "/api/uploads/products/g9hvaxwbpiko2tpdmjua.jpg",
+    "folder": "products",
+    "filename": "g9hvaxwbpiko2tpdmjua.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795841879/ungal-nesavalan/products/gcm3hzg5uqpmtecpmn9i.jpg",
+    "targetUrl": "/api/uploads/products/gcm3hzg5uqpmtecpmn9i.jpg",
+    "folder": "products",
+    "filename": "gcm3hzg5uqpmtecpmn9i.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016298/ungal-nesavalan/products/gczxmxda0cm70glcqtxm.jpg",
+    "targetUrl": "/api/uploads/products/gczxmxda0cm70glcqtxm.jpg",
+    "folder": "products",
+    "filename": "gczxmxda0cm70glcqtxm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989343/ungal-nesavalan/products/gdszcafvirbgbgxtdtb8.jpg",
+    "targetUrl": "/api/uploads/products/gdszcafvirbgbgxtdtb8.jpg",
+    "folder": "products",
+    "filename": "gdszcafvirbgbgxtdtb8.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171449/ungal-nesavalan/products/gfi2o2qaxbbbryf03hqp.jpg",
+    "targetUrl": "/api/uploads/products/gfi2o2qaxbbbryf03hqp.jpg",
+    "folder": "products",
+    "filename": "gfi2o2qaxbbbryf03hqp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795841798/ungal-nesavalan/products/ggr7yoc1zeqg1duxvguf.jpg",
+    "targetUrl": "/api/uploads/products/ggr7yoc1zeqg1duxvguf.jpg",
+    "folder": "products",
+    "filename": "ggr7yoc1zeqg1duxvguf.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793784092/ungal-nesavalan/products/gk9z3s0lgqr7lv3ubj5y.jpg",
+    "targetUrl": "/api/uploads/products/gk9z3s0lgqr7lv3ubj5y.jpg",
+    "folder": "products",
+    "filename": "gk9z3s0lgqr7lv3ubj5y.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989141/ungal-nesavalan/products/gkvqm1z1it4gtkn2wvxq.jpg",
+    "targetUrl": "/api/uploads/products/gkvqm1z1it4gtkn2wvxq.jpg",
+    "folder": "products",
+    "filename": "gkvqm1z1it4gtkn2wvxq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315345/ungal-nesavalan/products/gmve32twar9wriqcb8tl.jpg",
+    "targetUrl": "/api/uploads/products/gmve32twar9wriqcb8tl.jpg",
+    "folder": "products",
+    "filename": "gmve32twar9wriqcb8tl.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989719/ungal-nesavalan/products/gmxmpvyvdkzrtgyjbmz9.jpg",
+    "targetUrl": "/api/uploads/products/gmxmpvyvdkzrtgyjbmz9.jpg",
+    "folder": "products",
+    "filename": "gmxmpvyvdkzrtgyjbmz9.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987724/ungal-nesavalan/products/gnvryc8apwktkutlgz72.jpg",
+    "targetUrl": "/api/uploads/products/gnvryc8apwktkutlgz72.jpg",
+    "folder": "products",
+    "filename": "gnvryc8apwktkutlgz72.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794991208/ungal-nesavalan/products/godv6nry3mnrnztowods.jpg",
+    "targetUrl": "/api/uploads/products/godv6nry3mnrnztowods.jpg",
+    "folder": "products",
+    "filename": "godv6nry3mnrnztowods.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795144055/ungal-nesavalan/products/gr73hcjkraolhwhkiol2.jpg",
+    "targetUrl": "/api/uploads/products/gr73hcjkraolhwhkiol2.jpg",
+    "folder": "products",
+    "filename": "gr73hcjkraolhwhkiol2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795142905/ungal-nesavalan/products/grrduyijhre6t22t2yfg.jpg",
+    "targetUrl": "/api/uploads/products/grrduyijhre6t22t2yfg.jpg",
+    "folder": "products",
+    "filename": "grrduyijhre6t22t2yfg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886432/ungal-nesavalan/products/gyewwhduzt0b7qgpqqcg.jpg",
+    "targetUrl": "/api/uploads/products/gyewwhduzt0b7qgpqqcg.jpg",
+    "folder": "products",
+    "filename": "gyewwhduzt0b7qgpqqcg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793776973/ungal-nesavalan/products/gz7i3kgwww7wyorldzy0.jpg",
+    "targetUrl": "/api/uploads/products/gz7i3kgwww7wyorldzy0.jpg",
+    "folder": "products",
+    "filename": "gz7i3kgwww7wyorldzy0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592397/ungal-nesavalan/products/h105fr5kysvxrb8sfg7m.jpg",
+    "targetUrl": "/api/uploads/products/h105fr5kysvxrb8sfg7m.jpg",
+    "folder": "products",
+    "filename": "h105fr5kysvxrb8sfg7m.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793778492/ungal-nesavalan/products/h45ttr55grsli89rgr54.jpg",
+    "targetUrl": "/api/uploads/products/h45ttr55grsli89rgr54.jpg",
+    "folder": "products",
+    "filename": "h45ttr55grsli89rgr54.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795861006/ungal-nesavalan/products/h5rl0wic8vo75x4kpmoi.jpg",
+    "targetUrl": "/api/uploads/products/h5rl0wic8vo75x4kpmoi.jpg",
+    "folder": "products",
+    "filename": "h5rl0wic8vo75x4kpmoi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990249/ungal-nesavalan/products/hcjs9fyxdbergrlyvy43.jpg",
+    "targetUrl": "/api/uploads/products/hcjs9fyxdbergrlyvy43.jpg",
+    "folder": "products",
+    "filename": "hcjs9fyxdbergrlyvy43.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141876/ungal-nesavalan/products/he19dzd7l5xkyg4znkpa.png",
+    "targetUrl": "/api/uploads/products/he19dzd7l5xkyg4znkpa.png",
+    "folder": "products",
+    "filename": "he19dzd7l5xkyg4znkpa.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903964/ungal-nesavalan/products/heepxpuodbkzgfhd6ifz.jpg",
+    "targetUrl": "/api/uploads/products/heepxpuodbkzgfhd6ifz.jpg",
+    "folder": "products",
+    "filename": "heepxpuodbkzgfhd6ifz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863558/ungal-nesavalan/products/hfmy4mp5vti5mx69kddn.jpg",
+    "targetUrl": "/api/uploads/products/hfmy4mp5vti5mx69kddn.jpg",
+    "folder": "products",
+    "filename": "hfmy4mp5vti5mx69kddn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903411/ungal-nesavalan/products/hfviqswgsf6kct7vhg6a.jpg",
+    "targetUrl": "/api/uploads/products/hfviqswgsf6kct7vhg6a.jpg",
+    "folder": "products",
+    "filename": "hfviqswgsf6kct7vhg6a.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996265/ungal-nesavalan/products/hhcoum4zcjchs4gkhnxc.jpg",
+    "targetUrl": "/api/uploads/products/hhcoum4zcjchs4gkhnxc.jpg",
+    "folder": "products",
+    "filename": "hhcoum4zcjchs4gkhnxc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592669/ungal-nesavalan/products/hkzgzzoefispan5wrvqt.jpg",
+    "targetUrl": "/api/uploads/products/hkzgzzoefispan5wrvqt.jpg",
+    "folder": "products",
+    "filename": "hkzgzzoefispan5wrvqt.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793866176/ungal-nesavalan/products/hl9gqpb04a20rrskr6sh.jpg",
+    "targetUrl": "/api/uploads/products/hl9gqpb04a20rrskr6sh.jpg",
+    "folder": "products",
+    "filename": "hl9gqpb04a20rrskr6sh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990865/ungal-nesavalan/products/hlurrkjjqlunme3102kd.jpg",
+    "targetUrl": "/api/uploads/products/hlurrkjjqlunme3102kd.jpg",
+    "folder": "products",
+    "filename": "hlurrkjjqlunme3102kd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997414/ungal-nesavalan/products/hmh3fqtj5wdrsdlcppod.jpg",
+    "targetUrl": "/api/uploads/products/hmh3fqtj5wdrsdlcppod.jpg",
+    "folder": "products",
+    "filename": "hmh3fqtj5wdrsdlcppod.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143989/ungal-nesavalan/products/hn3ltfylpkdnyys5qpq2.jpg",
+    "targetUrl": "/api/uploads/products/hn3ltfylpkdnyys5qpq2.jpg",
+    "folder": "products",
+    "filename": "hn3ltfylpkdnyys5qpq2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016318/ungal-nesavalan/products/hnsejmhqui5zwei5twno.jpg",
+    "targetUrl": "/api/uploads/products/hnsejmhqui5zwei5twno.jpg",
+    "folder": "products",
+    "filename": "hnsejmhqui5zwei5twno.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794995968/ungal-nesavalan/products/hnwkb0fgbj9tio7y1wfv.jpg",
+    "targetUrl": "/api/uploads/products/hnwkb0fgbj9tio7y1wfv.jpg",
+    "folder": "products",
+    "filename": "hnwkb0fgbj9tio7y1wfv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852569/ungal-nesavalan/products/hrtr1jvvtn5woform2dw.jpg",
+    "targetUrl": "/api/uploads/products/hrtr1jvvtn5woform2dw.jpg",
+    "folder": "products",
+    "filename": "hrtr1jvvtn5woform2dw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171628/ungal-nesavalan/products/ht9xdlwe8eksnayj86oc.jpg",
+    "targetUrl": "/api/uploads/products/ht9xdlwe8eksnayj86oc.jpg",
+    "folder": "products",
+    "filename": "ht9xdlwe8eksnayj86oc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886474/ungal-nesavalan/products/huor37wzifwwrowpgtef.jpg",
+    "targetUrl": "/api/uploads/products/huor37wzifwwrowpgtef.jpg",
+    "folder": "products",
+    "filename": "huor37wzifwwrowpgtef.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990848/ungal-nesavalan/products/hvxtptcrcdlmskdixopt.jpg",
+    "targetUrl": "/api/uploads/products/hvxtptcrcdlmskdixopt.jpg",
+    "folder": "products",
+    "filename": "hvxtptcrcdlmskdixopt.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143436/ungal-nesavalan/products/hxgdcoy5cpbik03ed1kb.jpg",
+    "targetUrl": "/api/uploads/products/hxgdcoy5cpbik03ed1kb.jpg",
+    "folder": "products",
+    "filename": "hxgdcoy5cpbik03ed1kb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051578/ungal-nesavalan/products/hyjhj8evbr08y4g7um72.jpg",
+    "targetUrl": "/api/uploads/products/hyjhj8evbr08y4g7um72.jpg",
+    "folder": "products",
+    "filename": "hyjhj8evbr08y4g7um72.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143897/ungal-nesavalan/products/i1dnzl9x9u7djdu2hx46.jpg",
+    "targetUrl": "/api/uploads/products/i1dnzl9x9u7djdu2hx46.jpg",
+    "folder": "products",
+    "filename": "i1dnzl9x9u7djdu2hx46.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997592/ungal-nesavalan/products/i1fwcyukci8smk0roqeg.jpg",
+    "targetUrl": "/api/uploads/products/i1fwcyukci8smk0roqeg.jpg",
+    "folder": "products",
+    "filename": "i1fwcyukci8smk0roqeg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792836723/ungal-nesavalan/products/i6vettx8vm18ymhaey0j.jpg",
+    "targetUrl": "/api/uploads/products/i6vettx8vm18ymhaey0j.jpg",
+    "folder": "products",
+    "filename": "i6vettx8vm18ymhaey0j.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793846864/ungal-nesavalan/products/i7v8hb2ukr4b8c8gchy0.jpg",
+    "targetUrl": "/api/uploads/products/i7v8hb2ukr4b8c8gchy0.jpg",
+    "folder": "products",
+    "filename": "i7v8hb2ukr4b8c8gchy0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016569/ungal-nesavalan/products/i9fmhvvwhpaehqumhtod.jpg",
+    "targetUrl": "/api/uploads/products/i9fmhvvwhpaehqumhtod.jpg",
+    "folder": "products",
+    "filename": "i9fmhvvwhpaehqumhtod.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315324/ungal-nesavalan/products/icw8ceoidwvtehqgacnb.jpg",
+    "targetUrl": "/api/uploads/products/icw8ceoidwvtehqgacnb.jpg",
+    "folder": "products",
+    "filename": "icw8ceoidwvtehqgacnb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990404/ungal-nesavalan/products/idgcd4vujrn9i98lfawc.jpg",
+    "targetUrl": "/api/uploads/products/idgcd4vujrn9i98lfawc.jpg",
+    "folder": "products",
+    "filename": "idgcd4vujrn9i98lfawc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796102829/ungal-nesavalan/products/iehi5xkjzqbb904togjm.jpg",
+    "targetUrl": "/api/uploads/products/iehi5xkjzqbb904togjm.jpg",
+    "folder": "products",
+    "filename": "iehi5xkjzqbb904togjm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244309/ungal-nesavalan/products/ighadeptxz0cvxbqydjy.jpg",
+    "targetUrl": "/api/uploads/products/ighadeptxz0cvxbqydjy.jpg",
+    "folder": "products",
+    "filename": "ighadeptxz0cvxbqydjy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172650/ungal-nesavalan/products/ihgjqbmjjlx1yfnllamm.jpg",
+    "targetUrl": "/api/uploads/products/ihgjqbmjjlx1yfnllamm.jpg",
+    "folder": "products",
+    "filename": "ihgjqbmjjlx1yfnllamm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793866623/ungal-nesavalan/products/ihig6jk40q8boo5b6y7k.jpg",
+    "targetUrl": "/api/uploads/products/ihig6jk40q8boo5b6y7k.jpg",
+    "folder": "products",
+    "filename": "ihig6jk40q8boo5b6y7k.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016427/ungal-nesavalan/products/ihivqfpeo6mjgzzwfpmr.jpg",
+    "targetUrl": "/api/uploads/products/ihivqfpeo6mjgzzwfpmr.jpg",
+    "folder": "products",
+    "filename": "ihivqfpeo6mjgzzwfpmr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315094/ungal-nesavalan/products/ii7hmxrendri8wx7voka.jpg",
+    "targetUrl": "/api/uploads/products/ii7hmxrendri8wx7voka.jpg",
+    "folder": "products",
+    "filename": "ii7hmxrendri8wx7voka.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170789/ungal-nesavalan/products/iipnopiv3ncpw4w1yci3.jpg",
+    "targetUrl": "/api/uploads/products/iipnopiv3ncpw4w1yci3.jpg",
+    "folder": "products",
+    "filename": "iipnopiv3ncpw4w1yci3.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852688/ungal-nesavalan/products/ikkfe7cbtwisapbw99vo.jpg",
+    "targetUrl": "/api/uploads/products/ikkfe7cbtwisapbw99vo.jpg",
+    "folder": "products",
+    "filename": "ikkfe7cbtwisapbw99vo.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054968/ungal-nesavalan/products/ilo0ntpdto3obdx8q2nc.png",
+    "targetUrl": "/api/uploads/products/ilo0ntpdto3obdx8q2nc.png",
+    "folder": "products",
+    "filename": "ilo0ntpdto3obdx8q2nc.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493587/ungal-nesavalan/products/inu0crkopdvfzquntyc2.jpg",
+    "targetUrl": "/api/uploads/products/inu0crkopdvfzquntyc2.jpg",
+    "folder": "products",
+    "filename": "inu0crkopdvfzquntyc2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630800/ungal-nesavalan/products/ip3dngorfq6fe0enrsy9.jpg",
+    "targetUrl": "/api/uploads/products/ip3dngorfq6fe0enrsy9.jpg",
+    "folder": "products",
+    "filename": "ip3dngorfq6fe0enrsy9.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172758/ungal-nesavalan/products/iptq1abb998at0hkbioq.jpg",
+    "targetUrl": "/api/uploads/products/iptq1abb998at0hkbioq.jpg",
+    "folder": "products",
+    "filename": "iptq1abb998at0hkbioq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592841/ungal-nesavalan/products/irazrhuoxoyvqlo1mpoc.jpg",
+    "targetUrl": "/api/uploads/products/irazrhuoxoyvqlo1mpoc.jpg",
+    "folder": "products",
+    "filename": "irazrhuoxoyvqlo1mpoc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493429/ungal-nesavalan/products/isum161yjoohddu6nxfj.jpg",
+    "targetUrl": "/api/uploads/products/isum161yjoohddu6nxfj.jpg",
+    "folder": "products",
+    "filename": "isum161yjoohddu6nxfj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987600/ungal-nesavalan/products/iurorkgo0lf5ccjgrx75.jpg",
+    "targetUrl": "/api/uploads/products/iurorkgo0lf5ccjgrx75.jpg",
+    "folder": "products",
+    "filename": "iurorkgo0lf5ccjgrx75.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051724/ungal-nesavalan/products/iwbs8zd9gtotlyq4ym5p.jpg",
+    "targetUrl": "/api/uploads/products/iwbs8zd9gtotlyq4ym5p.jpg",
+    "folder": "products",
+    "filename": "iwbs8zd9gtotlyq4ym5p.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852667/ungal-nesavalan/products/iwfrqlywaokjh764ipjw.jpg",
+    "targetUrl": "/api/uploads/products/iwfrqlywaokjh764ipjw.jpg",
+    "folder": "products",
+    "filename": "iwfrqlywaokjh764ipjw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143932/ungal-nesavalan/products/ixtyifyl5rhbudru0nez.jpg",
+    "targetUrl": "/api/uploads/products/ixtyifyl5rhbudru0nez.jpg",
+    "folder": "products",
+    "filename": "ixtyifyl5rhbudru0nez.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793861965/ungal-nesavalan/products/j7dxqfdjjetkwengkzz5.jpg",
+    "targetUrl": "/api/uploads/products/j7dxqfdjjetkwengkzz5.jpg",
+    "folder": "products",
+    "filename": "j7dxqfdjjetkwengkzz5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793779766/ungal-nesavalan/products/jaamudusxen4rc1deesy.jpg",
+    "targetUrl": "/api/uploads/products/jaamudusxen4rc1deesy.jpg",
+    "folder": "products",
+    "filename": "jaamudusxen4rc1deesy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143383/ungal-nesavalan/products/jag40tbm1yan3a9yioka.jpg",
+    "targetUrl": "/api/uploads/products/jag40tbm1yan3a9yioka.jpg",
+    "folder": "products",
+    "filename": "jag40tbm1yan3a9yioka.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793780247/ungal-nesavalan/products/jakcszxir8f4zo2y9rop.jpg",
+    "targetUrl": "/api/uploads/products/jakcszxir8f4zo2y9rop.jpg",
+    "folder": "products",
+    "filename": "jakcszxir8f4zo2y9rop.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793846691/ungal-nesavalan/products/jbfaxa4gjv3nmcy45oxo.jpg",
+    "targetUrl": "/api/uploads/products/jbfaxa4gjv3nmcy45oxo.jpg",
+    "folder": "products",
+    "filename": "jbfaxa4gjv3nmcy45oxo.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143323/ungal-nesavalan/products/jcgg9jtcnokmnjmkx4cd.jpg",
+    "targetUrl": "/api/uploads/products/jcgg9jtcnokmnjmkx4cd.jpg",
+    "folder": "products",
+    "filename": "jcgg9jtcnokmnjmkx4cd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794905950/ungal-nesavalan/products/jdsjkksrtwd8bo7gpss8.jpg",
+    "targetUrl": "/api/uploads/products/jdsjkksrtwd8bo7gpss8.jpg",
+    "folder": "products",
+    "filename": "jdsjkksrtwd8bo7gpss8.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493452/ungal-nesavalan/products/jecu79dyepvl6qeqsqbz.jpg",
+    "targetUrl": "/api/uploads/products/jecu79dyepvl6qeqsqbz.jpg",
+    "folder": "products",
+    "filename": "jecu79dyepvl6qeqsqbz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315121/ungal-nesavalan/products/jgrf2jal1ewqdoof8rnx.jpg",
+    "targetUrl": "/api/uploads/products/jgrf2jal1ewqdoof8rnx.jpg",
+    "folder": "products",
+    "filename": "jgrf2jal1ewqdoof8rnx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863189/ungal-nesavalan/products/jhqo7p9c3bdkbxxyqfub.jpg",
+    "targetUrl": "/api/uploads/products/jhqo7p9c3bdkbxxyqfub.jpg",
+    "folder": "products",
+    "filename": "jhqo7p9c3bdkbxxyqfub.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244452/ungal-nesavalan/products/jjbkubafjj1zehut3tgv.jpg",
+    "targetUrl": "/api/uploads/products/jjbkubafjj1zehut3tgv.jpg",
+    "folder": "products",
+    "filename": "jjbkubafjj1zehut3tgv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143721/ungal-nesavalan/products/jkadr2st5zcoq8ifl23p.jpg",
+    "targetUrl": "/api/uploads/products/jkadr2st5zcoq8ifl23p.jpg",
+    "folder": "products",
+    "filename": "jkadr2st5zcoq8ifl23p.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170961/ungal-nesavalan/products/jkdcgejssgty38y3nnfm.jpg",
+    "targetUrl": "/api/uploads/products/jkdcgejssgty38y3nnfm.jpg",
+    "folder": "products",
+    "filename": "jkdcgejssgty38y3nnfm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793847566/ungal-nesavalan/products/jktjk8xbqxr1jysewog1.jpg",
+    "targetUrl": "/api/uploads/products/jktjk8xbqxr1jysewog1.jpg",
+    "folder": "products",
+    "filename": "jktjk8xbqxr1jysewog1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315381/ungal-nesavalan/products/jomq2ie01ct3e3noxd81.jpg",
+    "targetUrl": "/api/uploads/products/jomq2ie01ct3e3noxd81.jpg",
+    "folder": "products",
+    "filename": "jomq2ie01ct3e3noxd81.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886519/ungal-nesavalan/products/jqhbm9il7r0kcgpsynkg.jpg",
+    "targetUrl": "/api/uploads/products/jqhbm9il7r0kcgpsynkg.jpg",
+    "folder": "products",
+    "filename": "jqhbm9il7r0kcgpsynkg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795682837/ungal-nesavalan/products/jrfgke3hypdzkviadhtd.jpg",
+    "targetUrl": "/api/uploads/products/jrfgke3hypdzkviadhtd.jpg",
+    "folder": "products",
+    "filename": "jrfgke3hypdzkviadhtd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016648/ungal-nesavalan/products/jsyrlczw1nkuomeyakgn.jpg",
+    "targetUrl": "/api/uploads/products/jsyrlczw1nkuomeyakgn.jpg",
+    "folder": "products",
+    "filename": "jsyrlczw1nkuomeyakgn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793773919/ungal-nesavalan/products/jubfhwkgjbssjb2e6esi.jpg",
+    "targetUrl": "/api/uploads/products/jubfhwkgjbssjb2e6esi.jpg",
+    "folder": "products",
+    "filename": "jubfhwkgjbssjb2e6esi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903475/ungal-nesavalan/products/juhu2mcuxqjbx0yrozcg.jpg",
+    "targetUrl": "/api/uploads/products/juhu2mcuxqjbx0yrozcg.jpg",
+    "folder": "products",
+    "filename": "juhu2mcuxqjbx0yrozcg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016257/ungal-nesavalan/products/jw2adqxqzyxpptd5ctqj.jpg",
+    "targetUrl": "/api/uploads/products/jw2adqxqzyxpptd5ctqj.jpg",
+    "folder": "products",
+    "filename": "jw2adqxqzyxpptd5ctqj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051870/ungal-nesavalan/products/jxq9iokei8tt1bq2lj4s.jpg",
+    "targetUrl": "/api/uploads/products/jxq9iokei8tt1bq2lj4s.jpg",
+    "folder": "products",
+    "filename": "jxq9iokei8tt1bq2lj4s.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996026/ungal-nesavalan/products/jysfnsejrbp0zkouhkp1.jpg",
+    "targetUrl": "/api/uploads/products/jysfnsejrbp0zkouhkp1.jpg",
+    "folder": "products",
+    "filename": "jysfnsejrbp0zkouhkp1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630521/ungal-nesavalan/products/k13wklxcs15svbqe3ufc.jpg",
+    "targetUrl": "/api/uploads/products/k13wklxcs15svbqe3ufc.jpg",
+    "folder": "products",
+    "filename": "k13wklxcs15svbqe3ufc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996078/ungal-nesavalan/products/k1dfyv5ymxqcuhiawben.jpg",
+    "targetUrl": "/api/uploads/products/k1dfyv5ymxqcuhiawben.jpg",
+    "folder": "products",
+    "filename": "k1dfyv5ymxqcuhiawben.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794905910/ungal-nesavalan/products/k4ao7fc2juryeyabifxz.jpg",
+    "targetUrl": "/api/uploads/products/k4ao7fc2juryeyabifxz.jpg",
+    "folder": "products",
+    "filename": "k4ao7fc2juryeyabifxz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795052049/ungal-nesavalan/products/k5qs9bdioirwgovizrlm.jpg",
+    "targetUrl": "/api/uploads/products/k5qs9bdioirwgovizrlm.jpg",
+    "folder": "products",
+    "filename": "k5qs9bdioirwgovizrlm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997245/ungal-nesavalan/products/k5rwtvfexdbg0qo2eodp.jpg",
+    "targetUrl": "/api/uploads/products/k5rwtvfexdbg0qo2eodp.jpg",
+    "folder": "products",
+    "filename": "k5rwtvfexdbg0qo2eodp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987703/ungal-nesavalan/products/kailacyjo3no4xxsfw2h.jpg",
+    "targetUrl": "/api/uploads/products/kailacyjo3no4xxsfw2h.jpg",
+    "folder": "products",
+    "filename": "kailacyjo3no4xxsfw2h.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315301/ungal-nesavalan/products/kap9nozmsc4ukn0ww2ht.jpg",
+    "targetUrl": "/api/uploads/products/kap9nozmsc4ukn0ww2ht.jpg",
+    "folder": "products",
+    "filename": "kap9nozmsc4ukn0ww2ht.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852785/ungal-nesavalan/products/kaqiy47v82cezkjbuiuf.jpg",
+    "targetUrl": "/api/uploads/products/kaqiy47v82cezkjbuiuf.jpg",
+    "folder": "products",
+    "filename": "kaqiy47v82cezkjbuiuf.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172735/ungal-nesavalan/products/kbc6yfrmtar6jfdru7cd.jpg",
+    "targetUrl": "/api/uploads/products/kbc6yfrmtar6jfdru7cd.jpg",
+    "folder": "products",
+    "filename": "kbc6yfrmtar6jfdru7cd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172947/ungal-nesavalan/products/kciwgi8664uaqkearv43.jpg",
+    "targetUrl": "/api/uploads/products/kciwgi8664uaqkearv43.jpg",
+    "folder": "products",
+    "filename": "kciwgi8664uaqkearv43.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990564/ungal-nesavalan/products/kda69px2ffk68dzziuan.jpg",
+    "targetUrl": "/api/uploads/products/kda69px2ffk68dzziuan.jpg",
+    "folder": "products",
+    "filename": "kda69px2ffk68dzziuan.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987989/ungal-nesavalan/products/kdyfyitqrq4wpot2rcph.jpg",
+    "targetUrl": "/api/uploads/products/kdyfyitqrq4wpot2rcph.jpg",
+    "folder": "products",
+    "filename": "kdyfyitqrq4wpot2rcph.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990204/ungal-nesavalan/products/ketw3v7t6cyrgnph3pk7.jpg",
+    "targetUrl": "/api/uploads/products/ketw3v7t6cyrgnph3pk7.jpg",
+    "folder": "products",
+    "filename": "ketw3v7t6cyrgnph3pk7.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793848680/ungal-nesavalan/products/kg7u12vbdv4xxvhob0zm.jpg",
+    "targetUrl": "/api/uploads/products/kg7u12vbdv4xxvhob0zm.jpg",
+    "folder": "products",
+    "filename": "kg7u12vbdv4xxvhob0zm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793848892/ungal-nesavalan/products/kgxpmranp6jutap9oory.jpg",
+    "targetUrl": "/api/uploads/products/kgxpmranp6jutap9oory.jpg",
+    "folder": "products",
+    "filename": "kgxpmranp6jutap9oory.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172808/ungal-nesavalan/products/khvwjodrx0techuj8hot.jpg",
+    "targetUrl": "/api/uploads/products/khvwjodrx0techuj8hot.jpg",
+    "folder": "products",
+    "filename": "khvwjodrx0techuj8hot.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795144169/ungal-nesavalan/products/kjcne5bzspczopvgepgd.jpg",
+    "targetUrl": "/api/uploads/products/kjcne5bzspczopvgepgd.jpg",
+    "folder": "products",
+    "filename": "kjcne5bzspczopvgepgd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827120/ungal-nesavalan/products/kmvb7xcmjfxdzuepscck.jpg",
+    "targetUrl": "/api/uploads/products/kmvb7xcmjfxdzuepscck.jpg",
+    "folder": "products",
+    "filename": "kmvb7xcmjfxdzuepscck.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016151/ungal-nesavalan/products/kncc0svleptyiqvnp218.jpg",
+    "targetUrl": "/api/uploads/products/kncc0svleptyiqvnp218.jpg",
+    "folder": "products",
+    "filename": "kncc0svleptyiqvnp218.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987660/ungal-nesavalan/products/kozg4qhxrpxq9jatvwaw.jpg",
+    "targetUrl": "/api/uploads/products/kozg4qhxrpxq9jatvwaw.jpg",
+    "folder": "products",
+    "filename": "kozg4qhxrpxq9jatvwaw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795703772/ungal-nesavalan/products/kp4tcnwh4kgo1asdtgss.jpg",
+    "targetUrl": "/api/uploads/products/kp4tcnwh4kgo1asdtgss.jpg",
+    "folder": "products",
+    "filename": "kp4tcnwh4kgo1asdtgss.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051857/ungal-nesavalan/products/kt3lumgqvewiasal76l1.jpg",
+    "targetUrl": "/api/uploads/products/kt3lumgqvewiasal76l1.jpg",
+    "folder": "products",
+    "filename": "kt3lumgqvewiasal76l1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793848026/ungal-nesavalan/products/ktlbkmzylrr86jgesdoi.jpg",
+    "targetUrl": "/api/uploads/products/ktlbkmzylrr86jgesdoi.jpg",
+    "folder": "products",
+    "filename": "ktlbkmzylrr86jgesdoi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630468/ungal-nesavalan/products/ktwwrmkppaixtmjbuoxp.jpg",
+    "targetUrl": "/api/uploads/products/ktwwrmkppaixtmjbuoxp.jpg",
+    "folder": "products",
+    "filename": "ktwwrmkppaixtmjbuoxp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989678/ungal-nesavalan/products/kukk4egguk7nypxupszc.jpg",
+    "targetUrl": "/api/uploads/products/kukk4egguk7nypxupszc.jpg",
+    "folder": "products",
+    "filename": "kukk4egguk7nypxupszc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793845683/ungal-nesavalan/products/kuwxci60i4sjud5aogki.jpg",
+    "targetUrl": "/api/uploads/products/kuwxci60i4sjud5aogki.jpg",
+    "folder": "products",
+    "filename": "kuwxci60i4sjud5aogki.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592485/ungal-nesavalan/products/kvbrvthqfaykydken0l1.jpg",
+    "targetUrl": "/api/uploads/products/kvbrvthqfaykydken0l1.jpg",
+    "folder": "products",
+    "filename": "kvbrvthqfaykydken0l1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630526/ungal-nesavalan/products/kvww66xmm446skw3yvqh.jpg",
+    "targetUrl": "/api/uploads/products/kvww66xmm446skw3yvqh.jpg",
+    "folder": "products",
+    "filename": "kvww66xmm446skw3yvqh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795052185/ungal-nesavalan/products/kw0myastfwq1bcd9crmq.jpg",
+    "targetUrl": "/api/uploads/products/kw0myastfwq1bcd9crmq.jpg",
+    "folder": "products",
+    "filename": "kw0myastfwq1bcd9crmq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793784000/ungal-nesavalan/products/kx6k7xpvkigndniwwzwe.jpg",
+    "targetUrl": "/api/uploads/products/kx6k7xpvkigndniwwzwe.jpg",
+    "folder": "products",
+    "filename": "kx6k7xpvkigndniwwzwe.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592433/ungal-nesavalan/products/kxt5dd0dz2yxdnz2tpiy.jpg",
+    "targetUrl": "/api/uploads/products/kxt5dd0dz2yxdnz2tpiy.jpg",
+    "folder": "products",
+    "filename": "kxt5dd0dz2yxdnz2tpiy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792829542/ungal-nesavalan/products/kzp02cq74ckemmdeosvt.jpg",
+    "targetUrl": "/api/uploads/products/kzp02cq74ckemmdeosvt.jpg",
+    "folder": "products",
+    "filename": "kzp02cq74ckemmdeosvt.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795841774/ungal-nesavalan/products/l1siclrun1xkmxb4ig4x.jpg",
+    "targetUrl": "/api/uploads/products/l1siclrun1xkmxb4ig4x.jpg",
+    "folder": "products",
+    "filename": "l1siclrun1xkmxb4ig4x.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171193/ungal-nesavalan/products/l5lpw15iku4t6nlyyqc5.jpg",
+    "targetUrl": "/api/uploads/products/l5lpw15iku4t6nlyyqc5.jpg",
+    "folder": "products",
+    "filename": "l5lpw15iku4t6nlyyqc5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886494/ungal-nesavalan/products/l6iuxbmnsj1y0edvz5it.jpg",
+    "targetUrl": "/api/uploads/products/l6iuxbmnsj1y0edvz5it.jpg",
+    "folder": "products",
+    "filename": "l6iuxbmnsj1y0edvz5it.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793783519/ungal-nesavalan/products/l73tqvox9b8wpgyimgeo.jpg",
+    "targetUrl": "/api/uploads/products/l73tqvox9b8wpgyimgeo.jpg",
+    "folder": "products",
+    "filename": "l73tqvox9b8wpgyimgeo.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054556/ungal-nesavalan/products/l8zzddg5h1o6z2ftiqjq.png",
+    "targetUrl": "/api/uploads/products/l8zzddg5h1o6z2ftiqjq.png",
+    "folder": "products",
+    "filename": "l8zzddg5h1o6z2ftiqjq.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863743/ungal-nesavalan/products/l9hy50rckhxjk489i5be.jpg",
+    "targetUrl": "/api/uploads/products/l9hy50rckhxjk489i5be.jpg",
+    "folder": "products",
+    "filename": "l9hy50rckhxjk489i5be.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143572/ungal-nesavalan/products/lbyzkglq1ioxtohzuccj.jpg",
+    "targetUrl": "/api/uploads/products/lbyzkglq1ioxtohzuccj.jpg",
+    "folder": "products",
+    "filename": "lbyzkglq1ioxtohzuccj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990299/ungal-nesavalan/products/lcgn6ykkz14qym7cmhw1.jpg",
+    "targetUrl": "/api/uploads/products/lcgn6ykkz14qym7cmhw1.jpg",
+    "folder": "products",
+    "filename": "lcgn6ykkz14qym7cmhw1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997690/ungal-nesavalan/products/lcjqntyx5aqb364inkje.jpg",
+    "targetUrl": "/api/uploads/products/lcjqntyx5aqb364inkje.jpg",
+    "folder": "products",
+    "filename": "lcjqntyx5aqb364inkje.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886650/ungal-nesavalan/products/lcwpzuobleeheu5xjjy1.jpg",
+    "targetUrl": "/api/uploads/products/lcwpzuobleeheu5xjjy1.jpg",
+    "folder": "products",
+    "filename": "lcwpzuobleeheu5xjjy1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796102916/ungal-nesavalan/products/ldculeiu4yalz6jwzobk.jpg",
+    "targetUrl": "/api/uploads/products/ldculeiu4yalz6jwzobk.jpg",
+    "folder": "products",
+    "filename": "ldculeiu4yalz6jwzobk.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792655105/ungal-nesavalan/products/ldg2rjf8t5fkgzdkv54l.jpg",
+    "targetUrl": "/api/uploads/products/ldg2rjf8t5fkgzdkv54l.jpg",
+    "folder": "products",
+    "filename": "ldg2rjf8t5fkgzdkv54l.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794885968/ungal-nesavalan/products/lesiucmpbujmucx9pwgh.jpg",
+    "targetUrl": "/api/uploads/products/lesiucmpbujmucx9pwgh.jpg",
+    "folder": "products",
+    "filename": "lesiucmpbujmucx9pwgh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793783639/ungal-nesavalan/products/lfzd7pwflvpewqap1eka.jpg",
+    "targetUrl": "/api/uploads/products/lfzd7pwflvpewqap1eka.jpg",
+    "folder": "products",
+    "filename": "lfzd7pwflvpewqap1eka.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852526/ungal-nesavalan/products/ljsql42gxolluiwxs9tq.jpg",
+    "targetUrl": "/api/uploads/products/ljsql42gxolluiwxs9tq.jpg",
+    "folder": "products",
+    "filename": "ljsql42gxolluiwxs9tq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987769/ungal-nesavalan/products/lk5mhbfi2s9fm0bu9jh0.jpg",
+    "targetUrl": "/api/uploads/products/lk5mhbfi2s9fm0bu9jh0.jpg",
+    "folder": "products",
+    "filename": "lk5mhbfi2s9fm0bu9jh0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630591/ungal-nesavalan/products/lkfj0txhll5ui4pvsamp.jpg",
+    "targetUrl": "/api/uploads/products/lkfj0txhll5ui4pvsamp.jpg",
+    "folder": "products",
+    "filename": "lkfj0txhll5ui4pvsamp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903394/ungal-nesavalan/products/lkrpfbaayzlvsoavtyfo.jpg",
+    "targetUrl": "/api/uploads/products/lkrpfbaayzlvsoavtyfo.jpg",
+    "folder": "products",
+    "filename": "lkrpfbaayzlvsoavtyfo.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141694/ungal-nesavalan/products/lm8c9z7gzoin9n5025ye.png",
+    "targetUrl": "/api/uploads/products/lm8c9z7gzoin9n5025ye.png",
+    "folder": "products",
+    "filename": "lm8c9z7gzoin9n5025ye.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630768/ungal-nesavalan/products/lmdzitoa5mkfydvyda0w.jpg",
+    "targetUrl": "/api/uploads/products/lmdzitoa5mkfydvyda0w.jpg",
+    "folder": "products",
+    "filename": "lmdzitoa5mkfydvyda0w.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989091/ungal-nesavalan/products/lmp5raoboubuajbwjyeu.jpg",
+    "targetUrl": "/api/uploads/products/lmp5raoboubuajbwjyeu.jpg",
+    "folder": "products",
+    "filename": "lmp5raoboubuajbwjyeu.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054879/ungal-nesavalan/products/lmuivbcexofvfbjs0tgc.png",
+    "targetUrl": "/api/uploads/products/lmuivbcexofvfbjs0tgc.png",
+    "folder": "products",
+    "filename": "lmuivbcexofvfbjs0tgc.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170855/ungal-nesavalan/products/lnpwbqskenoub9seszxx.jpg",
+    "targetUrl": "/api/uploads/products/lnpwbqskenoub9seszxx.jpg",
+    "folder": "products",
+    "filename": "lnpwbqskenoub9seszxx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795144077/ungal-nesavalan/products/loxo2trwilc8xzttlcnq.jpg",
+    "targetUrl": "/api/uploads/products/loxo2trwilc8xzttlcnq.jpg",
+    "folder": "products",
+    "filename": "loxo2trwilc8xzttlcnq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996291/ungal-nesavalan/products/lrtvjfei5vlwr3pwxgko.jpg",
+    "targetUrl": "/api/uploads/products/lrtvjfei5vlwr3pwxgko.jpg",
+    "folder": "products",
+    "filename": "lrtvjfei5vlwr3pwxgko.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793867159/ungal-nesavalan/products/lrx56p2jixh46q3eavuk.jpg",
+    "targetUrl": "/api/uploads/products/lrx56p2jixh46q3eavuk.jpg",
+    "folder": "products",
+    "filename": "lrx56p2jixh46q3eavuk.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793866423/ungal-nesavalan/products/lsktl5jjqnussxu3dass.jpg",
+    "targetUrl": "/api/uploads/products/lsktl5jjqnussxu3dass.jpg",
+    "folder": "products",
+    "filename": "lsktl5jjqnussxu3dass.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016361/ungal-nesavalan/products/lt2ivr4boqol4cl5h4sj.jpg",
+    "targetUrl": "/api/uploads/products/lt2ivr4boqol4cl5h4sj.jpg",
+    "folder": "products",
+    "filename": "lt2ivr4boqol4cl5h4sj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792826986/ungal-nesavalan/products/lunoy7fw19oskuagte5b.jpg",
+    "targetUrl": "/api/uploads/products/lunoy7fw19oskuagte5b.jpg",
+    "folder": "products",
+    "filename": "lunoy7fw19oskuagte5b.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793848640/ungal-nesavalan/products/lyfy6hntj1mcsfgjmvpd.jpg",
+    "targetUrl": "/api/uploads/products/lyfy6hntj1mcsfgjmvpd.jpg",
+    "folder": "products",
+    "filename": "lyfy6hntj1mcsfgjmvpd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987969/ungal-nesavalan/products/lzmhls5ljelhjuf7tair.jpg",
+    "targetUrl": "/api/uploads/products/lzmhls5ljelhjuf7tair.jpg",
+    "folder": "products",
+    "filename": "lzmhls5ljelhjuf7tair.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793867647/ungal-nesavalan/products/m4kh4q07qth6ueu3ycxq.jpg",
+    "targetUrl": "/api/uploads/products/m4kh4q07qth6ueu3ycxq.jpg",
+    "folder": "products",
+    "filename": "m4kh4q07qth6ueu3ycxq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143749/ungal-nesavalan/products/ma0ldlmuykzp96ynrhvb.jpg",
+    "targetUrl": "/api/uploads/products/ma0ldlmuykzp96ynrhvb.jpg",
+    "folder": "products",
+    "filename": "ma0ldlmuykzp96ynrhvb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493667/ungal-nesavalan/products/mauy0lrmrzhswgft4rzr.jpg",
+    "targetUrl": "/api/uploads/products/mauy0lrmrzhswgft4rzr.jpg",
+    "folder": "products",
+    "filename": "mauy0lrmrzhswgft4rzr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795052027/ungal-nesavalan/products/metolk4y0lne5h1u8v6l.jpg",
+    "targetUrl": "/api/uploads/products/metolk4y0lne5h1u8v6l.jpg",
+    "folder": "products",
+    "filename": "metolk4y0lne5h1u8v6l.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793778584/ungal-nesavalan/products/mh3tvvtuuvggqxvb6bmz.jpg",
+    "targetUrl": "/api/uploads/products/mh3tvvtuuvggqxvb6bmz.jpg",
+    "folder": "products",
+    "filename": "mh3tvvtuuvggqxvb6bmz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852827/ungal-nesavalan/products/mi6ieaorfpqhithyjxrd.jpg",
+    "targetUrl": "/api/uploads/products/mi6ieaorfpqhithyjxrd.jpg",
+    "folder": "products",
+    "filename": "mi6ieaorfpqhithyjxrd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315516/ungal-nesavalan/products/mjpbqhebtpnjqeft5cu3.jpg",
+    "targetUrl": "/api/uploads/products/mjpbqhebtpnjqeft5cu3.jpg",
+    "folder": "products",
+    "filename": "mjpbqhebtpnjqeft5cu3.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793784180/ungal-nesavalan/products/mkhz7aba6pkrncvbdxph.jpg",
+    "targetUrl": "/api/uploads/products/mkhz7aba6pkrncvbdxph.jpg",
+    "folder": "products",
+    "filename": "mkhz7aba6pkrncvbdxph.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630459/ungal-nesavalan/products/mldlqubaxg7slmlbglm0.jpg",
+    "targetUrl": "/api/uploads/products/mldlqubaxg7slmlbglm0.jpg",
+    "folder": "products",
+    "filename": "mldlqubaxg7slmlbglm0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863210/ungal-nesavalan/products/mnwswfszd6ccu7wzpjh7.jpg",
+    "targetUrl": "/api/uploads/products/mnwswfszd6ccu7wzpjh7.jpg",
+    "folder": "products",
+    "filename": "mnwswfszd6ccu7wzpjh7.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997647/ungal-nesavalan/products/mof5lgrmffqeqod4gk9s.jpg",
+    "targetUrl": "/api/uploads/products/mof5lgrmffqeqod4gk9s.jpg",
+    "folder": "products",
+    "filename": "mof5lgrmffqeqod4gk9s.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795861254/ungal-nesavalan/products/mpkemrllwj2w7wkxbes1.jpg",
+    "targetUrl": "/api/uploads/products/mpkemrllwj2w7wkxbes1.jpg",
+    "folder": "products",
+    "filename": "mpkemrllwj2w7wkxbes1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493565/ungal-nesavalan/products/mqh1pxsazln2edjkrok4.jpg",
+    "targetUrl": "/api/uploads/products/mqh1pxsazln2edjkrok4.jpg",
+    "folder": "products",
+    "filename": "mqh1pxsazln2edjkrok4.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863143/ungal-nesavalan/products/mqs5whyhdgk6gzyiezmo.jpg",
+    "targetUrl": "/api/uploads/products/mqs5whyhdgk6gzyiezmo.jpg",
+    "folder": "products",
+    "filename": "mqs5whyhdgk6gzyiezmo.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996807/ungal-nesavalan/products/mti1tyxjof7ljwrrdrys.jpg",
+    "targetUrl": "/api/uploads/products/mti1tyxjof7ljwrrdrys.jpg",
+    "folder": "products",
+    "filename": "mti1tyxjof7ljwrrdrys.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244384/ungal-nesavalan/products/mu65erj9ztc8hnlv8pzi.jpg",
+    "targetUrl": "/api/uploads/products/mu65erj9ztc8hnlv8pzi.jpg",
+    "folder": "products",
+    "filename": "mu65erj9ztc8hnlv8pzi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794361948/ungal-nesavalan/products/mvkcuwhydqwuivelfb4q.jpg",
+    "targetUrl": "/api/uploads/products/mvkcuwhydqwuivelfb4q.jpg",
+    "folder": "products",
+    "filename": "mvkcuwhydqwuivelfb4q.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987626/ungal-nesavalan/products/mw35moynegy35t4hb7kf.jpg",
+    "targetUrl": "/api/uploads/products/mw35moynegy35t4hb7kf.jpg",
+    "folder": "products",
+    "filename": "mw35moynegy35t4hb7kf.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793763491/ungal-nesavalan/products/mwqbf2od816xjd1togyy.jpg",
+    "targetUrl": "/api/uploads/products/mwqbf2od816xjd1togyy.jpg",
+    "folder": "products",
+    "filename": "mwqbf2od816xjd1togyy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630687/ungal-nesavalan/products/mwrhdgerbrokqaur0s9d.jpg",
+    "targetUrl": "/api/uploads/products/mwrhdgerbrokqaur0s9d.jpg",
+    "folder": "products",
+    "filename": "mwrhdgerbrokqaur0s9d.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990921/ungal-nesavalan/products/mx8gdj6hpzfyjbmom80v.jpg",
+    "targetUrl": "/api/uploads/products/mx8gdj6hpzfyjbmom80v.jpg",
+    "folder": "products",
+    "filename": "mx8gdj6hpzfyjbmom80v.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051916/ungal-nesavalan/products/mxccj4jyvtrhszqlfuhg.jpg",
+    "targetUrl": "/api/uploads/products/mxccj4jyvtrhszqlfuhg.jpg",
+    "folder": "products",
+    "filename": "mxccj4jyvtrhszqlfuhg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795142925/ungal-nesavalan/products/n2oy0qa2hnir6shc1oy3.jpg",
+    "targetUrl": "/api/uploads/products/n2oy0qa2hnir6shc1oy3.jpg",
+    "folder": "products",
+    "filename": "n2oy0qa2hnir6shc1oy3.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886895/ungal-nesavalan/products/n62vdd2sshwkhd4plwvw.jpg",
+    "targetUrl": "/api/uploads/products/n62vdd2sshwkhd4plwvw.jpg",
+    "folder": "products",
+    "filename": "n62vdd2sshwkhd4plwvw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827087/ungal-nesavalan/products/n81htjmsag4osi55r5hr.jpg",
+    "targetUrl": "/api/uploads/products/n81htjmsag4osi55r5hr.jpg",
+    "folder": "products",
+    "filename": "n81htjmsag4osi55r5hr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795841918/ungal-nesavalan/products/nbispchzyyilse73deqz.jpg",
+    "targetUrl": "/api/uploads/products/nbispchzyyilse73deqz.jpg",
+    "folder": "products",
+    "filename": "nbispchzyyilse73deqz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795682800/ungal-nesavalan/products/nbynom3fd18s1d39mrt0.jpg",
+    "targetUrl": "/api/uploads/products/nbynom3fd18s1d39mrt0.jpg",
+    "folder": "products",
+    "filename": "nbynom3fd18s1d39mrt0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852912/ungal-nesavalan/products/nd5lsiybqsojcr5vopyo.jpg",
+    "targetUrl": "/api/uploads/products/nd5lsiybqsojcr5vopyo.jpg",
+    "folder": "products",
+    "filename": "nd5lsiybqsojcr5vopyo.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989774/ungal-nesavalan/products/nfe48ytdkypiymbw9eou.jpg",
+    "targetUrl": "/api/uploads/products/nfe48ytdkypiymbw9eou.jpg",
+    "folder": "products",
+    "filename": "nfe48ytdkypiymbw9eou.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795052004/ungal-nesavalan/products/nffxikcdje7nrafebjlq.jpg",
+    "targetUrl": "/api/uploads/products/nffxikcdje7nrafebjlq.jpg",
+    "folder": "products",
+    "filename": "nffxikcdje7nrafebjlq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592625/ungal-nesavalan/products/ngxryugtltxiaapdnhrg.jpg",
+    "targetUrl": "/api/uploads/products/ngxryugtltxiaapdnhrg.jpg",
+    "folder": "products",
+    "filename": "ngxryugtltxiaapdnhrg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793845530/ungal-nesavalan/products/niupgd6g04emjyywycoq.jpg",
+    "targetUrl": "/api/uploads/products/niupgd6g04emjyywycoq.jpg",
+    "folder": "products",
+    "filename": "niupgd6g04emjyywycoq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630562/ungal-nesavalan/products/njdzbnqm2q2lftlvbk8p.jpg",
+    "targetUrl": "/api/uploads/products/njdzbnqm2q2lftlvbk8p.jpg",
+    "folder": "products",
+    "filename": "njdzbnqm2q2lftlvbk8p.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315422/ungal-nesavalan/products/njn79yoojarws7rlxmnx.jpg",
+    "targetUrl": "/api/uploads/products/njn79yoojarws7rlxmnx.jpg",
+    "folder": "products",
+    "filename": "njn79yoojarws7rlxmnx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886995/ungal-nesavalan/products/njvldcrofe2bt2gbd5ao.jpg",
+    "targetUrl": "/api/uploads/products/njvldcrofe2bt2gbd5ao.jpg",
+    "folder": "products",
+    "filename": "njvldcrofe2bt2gbd5ao.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592950/ungal-nesavalan/products/nkcolervvikgqj8tydqi.jpg",
+    "targetUrl": "/api/uploads/products/nkcolervvikgqj8tydqi.jpg",
+    "folder": "products",
+    "filename": "nkcolervvikgqj8tydqi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827542/ungal-nesavalan/products/nkwpjrat0qxn1xczdklz.jpg",
+    "targetUrl": "/api/uploads/products/nkwpjrat0qxn1xczdklz.jpg",
+    "folder": "products",
+    "filename": "nkwpjrat0qxn1xczdklz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630853/ungal-nesavalan/products/nokycfk5lrrithwhtqcn.jpg",
+    "targetUrl": "/api/uploads/products/nokycfk5lrrithwhtqcn.jpg",
+    "folder": "products",
+    "filename": "nokycfk5lrrithwhtqcn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170676/ungal-nesavalan/products/nov13gdjvud3dctefsag.jpg",
+    "targetUrl": "/api/uploads/products/nov13gdjvud3dctefsag.jpg",
+    "folder": "products",
+    "filename": "nov13gdjvud3dctefsag.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990963/ungal-nesavalan/products/nq9oqabbnne4odv7hjsv.jpg",
+    "targetUrl": "/api/uploads/products/nq9oqabbnne4odv7hjsv.jpg",
+    "folder": "products",
+    "filename": "nq9oqabbnne4odv7hjsv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996044/ungal-nesavalan/products/nrmpnepzbj5p1zf0l9cq.jpg",
+    "targetUrl": "/api/uploads/products/nrmpnepzbj5p1zf0l9cq.jpg",
+    "folder": "products",
+    "filename": "nrmpnepzbj5p1zf0l9cq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016238/ungal-nesavalan/products/nsd95w8ew9yvtkizz3pv.jpg",
+    "targetUrl": "/api/uploads/products/nsd95w8ew9yvtkizz3pv.jpg",
+    "folder": "products",
+    "filename": "nsd95w8ew9yvtkizz3pv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051938/ungal-nesavalan/products/nxha5f6p8vm916ikldhm.jpg",
+    "targetUrl": "/api/uploads/products/nxha5f6p8vm916ikldhm.jpg",
+    "folder": "products",
+    "filename": "nxha5f6p8vm916ikldhm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493502/ungal-nesavalan/products/nypkbjq6mjztuf9qrxsc.jpg",
+    "targetUrl": "/api/uploads/products/nypkbjq6mjztuf9qrxsc.jpg",
+    "folder": "products",
+    "filename": "nypkbjq6mjztuf9qrxsc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051605/ungal-nesavalan/products/o2jye4moz0hgtjz7omjy.jpg",
+    "targetUrl": "/api/uploads/products/o2jye4moz0hgtjz7omjy.jpg",
+    "folder": "products",
+    "filename": "o2jye4moz0hgtjz7omjy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793847988/ungal-nesavalan/products/o3bw3w7u6z6bpqhl0y1q.jpg",
+    "targetUrl": "/api/uploads/products/o3bw3w7u6z6bpqhl0y1q.jpg",
+    "folder": "products",
+    "filename": "o3bw3w7u6z6bpqhl0y1q.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793847249/ungal-nesavalan/products/oehjoicl0qp1fazy7ib5.jpg",
+    "targetUrl": "/api/uploads/products/oehjoicl0qp1fazy7ib5.jpg",
+    "folder": "products",
+    "filename": "oehjoicl0qp1fazy7ib5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795682900/ungal-nesavalan/products/ok3ro1px7zndxgm2xrji.jpg",
+    "targetUrl": "/api/uploads/products/ok3ro1px7zndxgm2xrji.jpg",
+    "folder": "products",
+    "filename": "ok3ro1px7zndxgm2xrji.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051754/ungal-nesavalan/products/olwv4weozbjexkcyu1w4.jpg",
+    "targetUrl": "/api/uploads/products/olwv4weozbjexkcyu1w4.jpg",
+    "folder": "products",
+    "filename": "olwv4weozbjexkcyu1w4.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792826948/ungal-nesavalan/products/omi8newighip6nx9ohv8.jpg",
+    "targetUrl": "/api/uploads/products/omi8newighip6nx9ohv8.jpg",
+    "folder": "products",
+    "filename": "omi8newighip6nx9ohv8.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054820/ungal-nesavalan/products/omstf03ucbbmuenuz5ff.png",
+    "targetUrl": "/api/uploads/products/omstf03ucbbmuenuz5ff.png",
+    "folder": "products",
+    "filename": "omstf03ucbbmuenuz5ff.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792837551/ungal-nesavalan/products/omxjjqed2mkqhxfd0r2o.jpg",
+    "targetUrl": "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg",
+    "folder": "products",
+    "filename": "omxjjqed2mkqhxfd0r2o.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630663/ungal-nesavalan/products/on30cxcmvvmx2ufbxsg2.jpg",
+    "targetUrl": "/api/uploads/products/on30cxcmvvmx2ufbxsg2.jpg",
+    "folder": "products",
+    "filename": "on30cxcmvvmx2ufbxsg2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795144139/ungal-nesavalan/products/opk5i0wlwprr40fi4ypg.jpg",
+    "targetUrl": "/api/uploads/products/opk5i0wlwprr40fi4ypg.jpg",
+    "folder": "products",
+    "filename": "opk5i0wlwprr40fi4ypg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795841820/ungal-nesavalan/products/opyq9c1cwxzwweln2vlz.jpg",
+    "targetUrl": "/api/uploads/products/opyq9c1cwxzwweln2vlz.jpg",
+    "folder": "products",
+    "filename": "opyq9c1cwxzwweln2vlz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903432/ungal-nesavalan/products/oro0ab1r9mllhot1p6r0.jpg",
+    "targetUrl": "/api/uploads/products/oro0ab1r9mllhot1p6r0.jpg",
+    "folder": "products",
+    "filename": "oro0ab1r9mllhot1p6r0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903272/ungal-nesavalan/products/orslz8wrkmxjcpvk6xnh.jpg",
+    "targetUrl": "/api/uploads/products/orslz8wrkmxjcpvk6xnh.jpg",
+    "folder": "products",
+    "filename": "orslz8wrkmxjcpvk6xnh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987683/ungal-nesavalan/products/otfjo8ga8ghq3c1cpken.jpg",
+    "targetUrl": "/api/uploads/products/otfjo8ga8ghq3c1cpken.jpg",
+    "folder": "products",
+    "filename": "otfjo8ga8ghq3c1cpken.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795052107/ungal-nesavalan/products/ou95oemhorvlceijlspa.jpg",
+    "targetUrl": "/api/uploads/products/ou95oemhorvlceijlspa.jpg",
+    "folder": "products",
+    "filename": "ou95oemhorvlceijlspa.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987924/ungal-nesavalan/products/oycldlrhksk3ry08llar.jpg",
+    "targetUrl": "/api/uploads/products/oycldlrhksk3ry08llar.jpg",
+    "folder": "products",
+    "filename": "oycldlrhksk3ry08llar.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852890/ungal-nesavalan/products/oyjotm8lgzwjtlbfozak.jpg",
+    "targetUrl": "/api/uploads/products/oyjotm8lgzwjtlbfozak.jpg",
+    "folder": "products",
+    "filename": "oyjotm8lgzwjtlbfozak.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171565/ungal-nesavalan/products/oyvrd0xbazkdf7thd29d.jpg",
+    "targetUrl": "/api/uploads/products/oyvrd0xbazkdf7thd29d.jpg",
+    "folder": "products",
+    "filename": "oyvrd0xbazkdf7thd29d.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170914/ungal-nesavalan/products/oywhhvuc448d37rwop8j.jpg",
+    "targetUrl": "/api/uploads/products/oywhhvuc448d37rwop8j.jpg",
+    "folder": "products",
+    "filename": "oywhhvuc448d37rwop8j.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996843/ungal-nesavalan/products/p14hjznkb4p0v5uwwjp8.jpg",
+    "targetUrl": "/api/uploads/products/p14hjznkb4p0v5uwwjp8.jpg",
+    "folder": "products",
+    "filename": "p14hjznkb4p0v5uwwjp8.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315155/ungal-nesavalan/products/pbbezmoggfxm1opwiqta.jpg",
+    "targetUrl": "/api/uploads/products/pbbezmoggfxm1opwiqta.jpg",
+    "folder": "products",
+    "filename": "pbbezmoggfxm1opwiqta.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886584/ungal-nesavalan/products/pebiuiji6orftkviayze.jpg",
+    "targetUrl": "/api/uploads/products/pebiuiji6orftkviayze.jpg",
+    "folder": "products",
+    "filename": "pebiuiji6orftkviayze.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863622/ungal-nesavalan/products/pelj8ujs1pkzmz4ja8bn.jpg",
+    "targetUrl": "/api/uploads/products/pelj8ujs1pkzmz4ja8bn.jpg",
+    "folder": "products",
+    "filename": "pelj8ujs1pkzmz4ja8bn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172707/ungal-nesavalan/products/pesdvaxumqas5kl9njr2.jpg",
+    "targetUrl": "/api/uploads/products/pesdvaxumqas5kl9njr2.jpg",
+    "folder": "products",
+    "filename": "pesdvaxumqas5kl9njr2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792829336/ungal-nesavalan/products/pg4q4ggixxwttmi7jp7g.jpg",
+    "targetUrl": "/api/uploads/products/pg4q4ggixxwttmi7jp7g.jpg",
+    "folder": "products",
+    "filename": "pg4q4ggixxwttmi7jp7g.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792829076/ungal-nesavalan/products/pid44bd8uhqorvpz5ft5.jpg",
+    "targetUrl": "/api/uploads/products/pid44bd8uhqorvpz5ft5.jpg",
+    "folder": "products",
+    "filename": "pid44bd8uhqorvpz5ft5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997211/ungal-nesavalan/products/pjonghdqoidakpa767wi.jpg",
+    "targetUrl": "/api/uploads/products/pjonghdqoidakpa767wi.jpg",
+    "folder": "products",
+    "filename": "pjonghdqoidakpa767wi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827197/ungal-nesavalan/products/plwmmtbj7tb2rmkym8xa.jpg",
+    "targetUrl": "/api/uploads/products/plwmmtbj7tb2rmkym8xa.jpg",
+    "folder": "products",
+    "filename": "plwmmtbj7tb2rmkym8xa.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989826/ungal-nesavalan/products/pmkpolqbm2sxvz9idd0f.jpg",
+    "targetUrl": "/api/uploads/products/pmkpolqbm2sxvz9idd0f.jpg",
+    "folder": "products",
+    "filename": "pmkpolqbm2sxvz9idd0f.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793847653/ungal-nesavalan/products/pmm6ma0cgvceuxuuwkmq.jpg",
+    "targetUrl": "/api/uploads/products/pmm6ma0cgvceuxuuwkmq.jpg",
+    "folder": "products",
+    "filename": "pmm6ma0cgvceuxuuwkmq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141816/ungal-nesavalan/products/pmpap2yafkhhbqa7gq4g.png",
+    "targetUrl": "/api/uploads/products/pmpap2yafkhhbqa7gq4g.png",
+    "folder": "products",
+    "filename": "pmpap2yafkhhbqa7gq4g.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795052079/ungal-nesavalan/products/pmqmfelnpqont9i7kauj.jpg",
+    "targetUrl": "/api/uploads/products/pmqmfelnpqont9i7kauj.jpg",
+    "folder": "products",
+    "filename": "pmqmfelnpqont9i7kauj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051632/ungal-nesavalan/products/poahdjhwqnrqbzl0skum.jpg",
+    "targetUrl": "/api/uploads/products/poahdjhwqnrqbzl0skum.jpg",
+    "folder": "products",
+    "filename": "poahdjhwqnrqbzl0skum.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887350/ungal-nesavalan/products/ppf6q1pjxfzym0qlgfra.jpg",
+    "targetUrl": "/api/uploads/products/ppf6q1pjxfzym0qlgfra.jpg",
+    "folder": "products",
+    "filename": "ppf6q1pjxfzym0qlgfra.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051984/ungal-nesavalan/products/pqd4x1dzotcwwwsypwdc.jpg",
+    "targetUrl": "/api/uploads/products/pqd4x1dzotcwwwsypwdc.jpg",
+    "folder": "products",
+    "filename": "pqd4x1dzotcwwwsypwdc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793761366/ungal-nesavalan/products/pqrvtv0uu2epcrrpesah.jpg",
+    "targetUrl": "/api/uploads/products/pqrvtv0uu2epcrrpesah.jpg",
+    "folder": "products",
+    "filename": "pqrvtv0uu2epcrrpesah.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054912/ungal-nesavalan/products/pryrqgncxr3yivdqprsb.png",
+    "targetUrl": "/api/uploads/products/pryrqgncxr3yivdqprsb.png",
+    "folder": "products",
+    "filename": "pryrqgncxr3yivdqprsb.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141573/ungal-nesavalan/products/ptstp9zmlworbbjvtzcf.png",
+    "targetUrl": "/api/uploads/products/ptstp9zmlworbbjvtzcf.png",
+    "folder": "products",
+    "filename": "ptstp9zmlworbbjvtzcf.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990434/ungal-nesavalan/products/ptvvh3vcqsm2fl4ipk04.jpg",
+    "targetUrl": "/api/uploads/products/ptvvh3vcqsm2fl4ipk04.jpg",
+    "folder": "products",
+    "filename": "ptvvh3vcqsm2fl4ipk04.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793867841/ungal-nesavalan/products/puz5bkxm3tzltgrtwyio.jpg",
+    "targetUrl": "/api/uploads/products/puz5bkxm3tzltgrtwyio.jpg",
+    "folder": "products",
+    "filename": "puz5bkxm3tzltgrtwyio.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990288/ungal-nesavalan/products/pvffz0fuqooklicgi9jz.jpg",
+    "targetUrl": "/api/uploads/products/pvffz0fuqooklicgi9jz.jpg",
+    "folder": "products",
+    "filename": "pvffz0fuqooklicgi9jz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863230/ungal-nesavalan/products/pwk2eouvibh2bb4z39ql.jpg",
+    "targetUrl": "/api/uploads/products/pwk2eouvibh2bb4z39ql.jpg",
+    "folder": "products",
+    "filename": "pwk2eouvibh2bb4z39ql.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794905738/ungal-nesavalan/products/pyntleib4hgypx2jxpty.jpg",
+    "targetUrl": "/api/uploads/products/pyntleib4hgypx2jxpty.jpg",
+    "folder": "products",
+    "filename": "pyntleib4hgypx2jxpty.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141849/ungal-nesavalan/products/pzs8199ri0ycynqcwzbm.png",
+    "targetUrl": "/api/uploads/products/pzs8199ri0ycynqcwzbm.png",
+    "folder": "products",
+    "filename": "pzs8199ri0ycynqcwzbm.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990940/ungal-nesavalan/products/q1klynopwktdczt1ii4t.jpg",
+    "targetUrl": "/api/uploads/products/q1klynopwktdczt1ii4t.jpg",
+    "folder": "products",
+    "filename": "q1klynopwktdczt1ii4t.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996119/ungal-nesavalan/products/q4os48gwp7wrk75juiwl.jpg",
+    "targetUrl": "/api/uploads/products/q4os48gwp7wrk75juiwl.jpg",
+    "folder": "products",
+    "filename": "q4os48gwp7wrk75juiwl.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315211/ungal-nesavalan/products/q7eg7rvppxzofawu98um.jpg",
+    "targetUrl": "/api/uploads/products/q7eg7rvppxzofawu98um.jpg",
+    "folder": "products",
+    "filename": "q7eg7rvppxzofawu98um.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793773041/ungal-nesavalan/products/qbxipvkyj58pxf9evkyh.jpg",
+    "targetUrl": "/api/uploads/products/qbxipvkyj58pxf9evkyh.jpg",
+    "folder": "products",
+    "filename": "qbxipvkyj58pxf9evkyh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903855/ungal-nesavalan/products/qd3do48wpmicnmyt2zgv.jpg",
+    "targetUrl": "/api/uploads/products/qd3do48wpmicnmyt2zgv.jpg",
+    "folder": "products",
+    "filename": "qd3do48wpmicnmyt2zgv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796102876/ungal-nesavalan/products/qd52ckfqqsdjozsmzind.jpg",
+    "targetUrl": "/api/uploads/products/qd52ckfqqsdjozsmzind.jpg",
+    "folder": "products",
+    "filename": "qd52ckfqqsdjozsmzind.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887018/ungal-nesavalan/products/qikvr5ed1lucp9xgqzvb.jpg",
+    "targetUrl": "/api/uploads/products/qikvr5ed1lucp9xgqzvb.jpg",
+    "folder": "products",
+    "filename": "qikvr5ed1lucp9xgqzvb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795055023/ungal-nesavalan/products/qjx1ytnlyc2ptezgagdd.png",
+    "targetUrl": "/api/uploads/products/qjx1ytnlyc2ptezgagdd.png",
+    "folder": "products",
+    "filename": "qjx1ytnlyc2ptezgagdd.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989744/ungal-nesavalan/products/qjzqwfiz5exy2r3rhavi.jpg",
+    "targetUrl": "/api/uploads/products/qjzqwfiz5exy2r3rhavi.jpg",
+    "folder": "products",
+    "filename": "qjzqwfiz5exy2r3rhavi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996438/ungal-nesavalan/products/qksilwnwtblcxvb6uupu.jpg",
+    "targetUrl": "/api/uploads/products/qksilwnwtblcxvb6uupu.jpg",
+    "folder": "products",
+    "filename": "qksilwnwtblcxvb6uupu.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054584/ungal-nesavalan/products/qlhoro0qnxrravwavnsn.png",
+    "targetUrl": "/api/uploads/products/qlhoro0qnxrravwavnsn.png",
+    "folder": "products",
+    "filename": "qlhoro0qnxrravwavnsn.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171340/ungal-nesavalan/products/qogztfgb3rigezmthcve.jpg",
+    "targetUrl": "/api/uploads/products/qogztfgb3rigezmthcve.jpg",
+    "folder": "products",
+    "filename": "qogztfgb3rigezmthcve.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997801/ungal-nesavalan/products/qotgoz03kcwldjjhc5oj.jpg",
+    "targetUrl": "/api/uploads/products/qotgoz03kcwldjjhc5oj.jpg",
+    "folder": "products",
+    "filename": "qotgoz03kcwldjjhc5oj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016448/ungal-nesavalan/products/qqkd0kfkdvddhqh9gdcx.jpg",
+    "targetUrl": "/api/uploads/products/qqkd0kfkdvddhqh9gdcx.jpg",
+    "folder": "products",
+    "filename": "qqkd0kfkdvddhqh9gdcx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863164/ungal-nesavalan/products/qrceph5woankv31jmnvs.jpg",
+    "targetUrl": "/api/uploads/products/qrceph5woankv31jmnvs.jpg",
+    "folder": "products",
+    "filename": "qrceph5woankv31jmnvs.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051892/ungal-nesavalan/products/qu9rghwk29elzzbczcbv.jpg",
+    "targetUrl": "/api/uploads/products/qu9rghwk29elzzbczcbv.jpg",
+    "folder": "products",
+    "filename": "qu9rghwk29elzzbczcbv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171120/ungal-nesavalan/products/quifc3ratgssjsh9jxd3.jpg",
+    "targetUrl": "/api/uploads/products/quifc3ratgssjsh9jxd3.jpg",
+    "folder": "products",
+    "filename": "quifc3ratgssjsh9jxd3.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172607/ungal-nesavalan/products/qxcxussrlvyqu8qx0r13.jpg",
+    "targetUrl": "/api/uploads/products/qxcxussrlvyqu8qx0r13.jpg",
+    "folder": "products",
+    "filename": "qxcxussrlvyqu8qx0r13.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828212/ungal-nesavalan/products/qykhe6ausxa7gskreldn.jpg",
+    "targetUrl": "/api/uploads/products/qykhe6ausxa7gskreldn.jpg",
+    "folder": "products",
+    "filename": "qykhe6ausxa7gskreldn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792829505/ungal-nesavalan/products/qzmjsito9ov058bmtoti.jpg",
+    "targetUrl": "/api/uploads/products/qzmjsito9ov058bmtoti.jpg",
+    "folder": "products",
+    "filename": "qzmjsito9ov058bmtoti.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315461/ungal-nesavalan/products/qzvyibqwep0ommmjzio6.jpg",
+    "targetUrl": "/api/uploads/products/qzvyibqwep0ommmjzio6.jpg",
+    "folder": "products",
+    "filename": "qzvyibqwep0ommmjzio6.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143407/ungal-nesavalan/products/r2dmjbcvam2hbkpvg5h0.jpg",
+    "targetUrl": "/api/uploads/products/r2dmjbcvam2hbkpvg5h0.jpg",
+    "folder": "products",
+    "filename": "r2dmjbcvam2hbkpvg5h0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592570/ungal-nesavalan/products/r4usr4svgdp1hunc88ni.jpg",
+    "targetUrl": "/api/uploads/products/r4usr4svgdp1hunc88ni.jpg",
+    "folder": "products",
+    "filename": "r4usr4svgdp1hunc88ni.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989297/ungal-nesavalan/products/rcheyahtm2rh9fhlbxxk.jpg",
+    "targetUrl": "/api/uploads/products/rcheyahtm2rh9fhlbxxk.jpg",
+    "folder": "products",
+    "filename": "rcheyahtm2rh9fhlbxxk.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990228/ungal-nesavalan/products/rcztmr4mkszjq6rngsi0.jpg",
+    "targetUrl": "/api/uploads/products/rcztmr4mkszjq6rngsi0.jpg",
+    "folder": "products",
+    "filename": "rcztmr4mkszjq6rngsi0.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852766/ungal-nesavalan/products/rhclaxaeanswlii7gnkf.jpg",
+    "targetUrl": "/api/uploads/products/rhclaxaeanswlii7gnkf.jpg",
+    "folder": "products",
+    "filename": "rhclaxaeanswlii7gnkf.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793866312/ungal-nesavalan/products/rhuthjyyhdbmotoeozv8.jpg",
+    "targetUrl": "/api/uploads/products/rhuthjyyhdbmotoeozv8.jpg",
+    "folder": "products",
+    "filename": "rhuthjyyhdbmotoeozv8.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172860/ungal-nesavalan/products/rik93jx6og7ilcmxuz86.jpg",
+    "targetUrl": "/api/uploads/products/rik93jx6og7ilcmxuz86.jpg",
+    "folder": "products",
+    "filename": "rik93jx6og7ilcmxuz86.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996147/ungal-nesavalan/products/rilf27uov8yjndabvs6a.jpg",
+    "targetUrl": "/api/uploads/products/rilf27uov8yjndabvs6a.jpg",
+    "folder": "products",
+    "filename": "rilf27uov8yjndabvs6a.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143293/ungal-nesavalan/products/rkj9fdgkhoobyeulru52.jpg",
+    "targetUrl": "/api/uploads/products/rkj9fdgkhoobyeulru52.jpg",
+    "folder": "products",
+    "filename": "rkj9fdgkhoobyeulru52.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887183/ungal-nesavalan/products/rmxkrg32p17jg5lh7gll.jpg",
+    "targetUrl": "/api/uploads/products/rmxkrg32p17jg5lh7gll.jpg",
+    "folder": "products",
+    "filename": "rmxkrg32p17jg5lh7gll.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887242/ungal-nesavalan/products/rqcbwujtofnf9svq6jbf.jpg",
+    "targetUrl": "/api/uploads/products/rqcbwujtofnf9svq6jbf.jpg",
+    "folder": "products",
+    "filename": "rqcbwujtofnf9svq6jbf.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990160/ungal-nesavalan/products/rqyimhtvhxchp0ylolxr.jpg",
+    "targetUrl": "/api/uploads/products/rqyimhtvhxchp0ylolxr.jpg",
+    "folder": "products",
+    "filename": "rqyimhtvhxchp0ylolxr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016594/ungal-nesavalan/products/rr7hhn9caqwpv3kphfdp.jpg",
+    "targetUrl": "/api/uploads/products/rr7hhn9caqwpv3kphfdp.jpg",
+    "folder": "products",
+    "filename": "rr7hhn9caqwpv3kphfdp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793772228/ungal-nesavalan/products/rtlrcr4jzdatdvwy1yeq.jpg",
+    "targetUrl": "/api/uploads/products/rtlrcr4jzdatdvwy1yeq.jpg",
+    "folder": "products",
+    "filename": "rtlrcr4jzdatdvwy1yeq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054852/ungal-nesavalan/products/ru1uaiafhao0ar672ndj.png",
+    "targetUrl": "/api/uploads/products/ru1uaiafhao0ar672ndj.png",
+    "folder": "products",
+    "filename": "ru1uaiafhao0ar672ndj.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143365/ungal-nesavalan/products/rwj2ogaje8jul4qsqlza.jpg",
+    "targetUrl": "/api/uploads/products/rwj2ogaje8jul4qsqlza.jpg",
+    "folder": "products",
+    "filename": "rwj2ogaje8jul4qsqlza.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796103017/ungal-nesavalan/products/sclqov1epr2se4jjcoko.png",
+    "targetUrl": "/api/uploads/products/sclqov1epr2se4jjcoko.png",
+    "folder": "products",
+    "filename": "sclqov1epr2se4jjcoko.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990180/ungal-nesavalan/products/scobjmcp8a5rro9awpdp.jpg",
+    "targetUrl": "/api/uploads/products/scobjmcp8a5rro9awpdp.jpg",
+    "folder": "products",
+    "filename": "scobjmcp8a5rro9awpdp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171167/ungal-nesavalan/products/setrspgrlwzrmkfcq0ke.jpg",
+    "targetUrl": "/api/uploads/products/setrspgrlwzrmkfcq0ke.jpg",
+    "folder": "products",
+    "filename": "setrspgrlwzrmkfcq0ke.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996862/ungal-nesavalan/products/sfcjogg6lkufi1xzptae.jpg",
+    "targetUrl": "/api/uploads/products/sfcjogg6lkufi1xzptae.jpg",
+    "folder": "products",
+    "filename": "sfcjogg6lkufi1xzptae.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054738/ungal-nesavalan/products/sg842ppbhyko6rpkwwqp.png",
+    "targetUrl": "/api/uploads/products/sg842ppbhyko6rpkwwqp.png",
+    "folder": "products",
+    "filename": "sg842ppbhyko6rpkwwqp.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016712/ungal-nesavalan/products/sh9rcmxfjerzb7ofnmnh.jpg",
+    "targetUrl": "/api/uploads/products/sh9rcmxfjerzb7ofnmnh.jpg",
+    "folder": "products",
+    "filename": "sh9rcmxfjerzb7ofnmnh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852806/ungal-nesavalan/products/sheaov3bbjeq7qe5gmee.jpg",
+    "targetUrl": "/api/uploads/products/sheaov3bbjeq7qe5gmee.jpg",
+    "folder": "products",
+    "filename": "sheaov3bbjeq7qe5gmee.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592878/ungal-nesavalan/products/shqw5mssjob74uxrx3mi.jpg",
+    "targetUrl": "/api/uploads/products/shqw5mssjob74uxrx3mi.jpg",
+    "folder": "products",
+    "filename": "shqw5mssjob74uxrx3mi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903375/ungal-nesavalan/products/si4wdhlcupqaowev7z7w.jpg",
+    "targetUrl": "/api/uploads/products/si4wdhlcupqaowev7z7w.jpg",
+    "folder": "products",
+    "filename": "si4wdhlcupqaowev7z7w.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794905692/ungal-nesavalan/products/sl1rngvdhqbn4s91yiyg.jpg",
+    "targetUrl": "/api/uploads/products/sl1rngvdhqbn4s91yiyg.jpg",
+    "folder": "products",
+    "filename": "sl1rngvdhqbn4s91yiyg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630659/ungal-nesavalan/products/slj8a9xdtfxictdmme1y.jpg",
+    "targetUrl": "/api/uploads/products/slj8a9xdtfxictdmme1y.jpg",
+    "folder": "products",
+    "filename": "slj8a9xdtfxictdmme1y.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793847320/ungal-nesavalan/products/smaarphtrt4sh2cjke1f.jpg",
+    "targetUrl": "/api/uploads/products/smaarphtrt4sh2cjke1f.jpg",
+    "folder": "products",
+    "filename": "smaarphtrt4sh2cjke1f.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016674/ungal-nesavalan/products/spbmvtuca4kyh9fa0jhp.jpg",
+    "targetUrl": "/api/uploads/products/spbmvtuca4kyh9fa0jhp.jpg",
+    "folder": "products",
+    "filename": "spbmvtuca4kyh9fa0jhp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997299/ungal-nesavalan/products/srivb0pq2zusu48b9xpf.jpg",
+    "targetUrl": "/api/uploads/products/srivb0pq2zusu48b9xpf.jpg",
+    "folder": "products",
+    "filename": "srivb0pq2zusu48b9xpf.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592759/ungal-nesavalan/products/sto0wpzpjv9of1dekxuj.jpg",
+    "targetUrl": "/api/uploads/products/sto0wpzpjv9of1dekxuj.jpg",
+    "folder": "products",
+    "filename": "sto0wpzpjv9of1dekxuj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795861229/ungal-nesavalan/products/stsgvty69hhhf6yqqjjm.jpg",
+    "targetUrl": "/api/uploads/products/stsgvty69hhhf6yqqjjm.jpg",
+    "folder": "products",
+    "filename": "stsgvty69hhhf6yqqjjm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630692/ungal-nesavalan/products/swy1ekpxrxi6iahqew4d.jpg",
+    "targetUrl": "/api/uploads/products/swy1ekpxrxi6iahqew4d.jpg",
+    "folder": "products",
+    "filename": "swy1ekpxrxi6iahqew4d.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141639/ungal-nesavalan/products/szwbhgcjqnfovp1p7m2p.png",
+    "targetUrl": "/api/uploads/products/szwbhgcjqnfovp1p7m2p.png",
+    "folder": "products",
+    "filename": "szwbhgcjqnfovp1p7m2p.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171021/ungal-nesavalan/products/t0fwtgr9p5guvr7ehb8c.jpg",
+    "targetUrl": "/api/uploads/products/t0fwtgr9p5guvr7ehb8c.jpg",
+    "folder": "products",
+    "filename": "t0fwtgr9p5guvr7ehb8c.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792829276/ungal-nesavalan/products/t29uxcnfm32wb2jjcbkt.jpg",
+    "targetUrl": "/api/uploads/products/t29uxcnfm32wb2jjcbkt.jpg",
+    "folder": "products",
+    "filename": "t29uxcnfm32wb2jjcbkt.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987951/ungal-nesavalan/products/t8csywv26zpf1fwseldj.jpg",
+    "targetUrl": "/api/uploads/products/t8csywv26zpf1fwseldj.jpg",
+    "folder": "products",
+    "filename": "t8csywv26zpf1fwseldj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171432/ungal-nesavalan/products/tasoq6bzibyzmhiviuqd.jpg",
+    "targetUrl": "/api/uploads/products/tasoq6bzibyzmhiviuqd.jpg",
+    "folder": "products",
+    "filename": "tasoq6bzibyzmhiviuqd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630804/ungal-nesavalan/products/tassfvchwodmkt5lgjq2.jpg",
+    "targetUrl": "/api/uploads/products/tassfvchwodmkt5lgjq2.jpg",
+    "folder": "products",
+    "filename": "tassfvchwodmkt5lgjq2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143536/ungal-nesavalan/products/tg6ptiupvnj9snsea6wn.jpg",
+    "targetUrl": "/api/uploads/products/tg6ptiupvnj9snsea6wn.jpg",
+    "folder": "products",
+    "filename": "tg6ptiupvnj9snsea6wn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171239/ungal-nesavalan/products/thhiqlfif84iatkqbkj7.jpg",
+    "targetUrl": "/api/uploads/products/thhiqlfif84iatkqbkj7.jpg",
+    "folder": "products",
+    "filename": "thhiqlfif84iatkqbkj7.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989652/ungal-nesavalan/products/thkgmuwasiix4nfrtsfg.jpg",
+    "targetUrl": "/api/uploads/products/thkgmuwasiix4nfrtsfg.jpg",
+    "folder": "products",
+    "filename": "thkgmuwasiix4nfrtsfg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795703990/ungal-nesavalan/products/tla4p6cptzpfzzpxuqs7.jpg",
+    "targetUrl": "/api/uploads/products/tla4p6cptzpfzzpxuqs7.jpg",
+    "folder": "products",
+    "filename": "tla4p6cptzpfzzpxuqs7.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592898/ungal-nesavalan/products/tmrvxasnkpljtoeheaxx.jpg",
+    "targetUrl": "/api/uploads/products/tmrvxasnkpljtoeheaxx.jpg",
+    "folder": "products",
+    "filename": "tmrvxasnkpljtoeheaxx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054508/ungal-nesavalan/products/tmwg8jnoinlksovkx2p0.png",
+    "targetUrl": "/api/uploads/products/tmwg8jnoinlksovkx2p0.png",
+    "folder": "products",
+    "filename": "tmwg8jnoinlksovkx2p0.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170872/ungal-nesavalan/products/tqdfkn4ekzmtendameuz.jpg",
+    "targetUrl": "/api/uploads/products/tqdfkn4ekzmtendameuz.jpg",
+    "folder": "products",
+    "filename": "tqdfkn4ekzmtendameuz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886261/ungal-nesavalan/products/ttc6ekzfxyv6gmffbvjm.jpg",
+    "targetUrl": "/api/uploads/products/ttc6ekzfxyv6gmffbvjm.jpg",
+    "folder": "products",
+    "filename": "ttc6ekzfxyv6gmffbvjm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054993/ungal-nesavalan/products/ttxa2fvpr8sikuinh5pu.png",
+    "targetUrl": "/api/uploads/products/ttxa2fvpr8sikuinh5pu.png",
+    "folder": "products",
+    "filename": "ttxa2fvpr8sikuinh5pu.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795144010/ungal-nesavalan/products/ttxy0hwqngec6ni9jyki.jpg",
+    "targetUrl": "/api/uploads/products/ttxy0hwqngec6ni9jyki.jpg",
+    "folder": "products",
+    "filename": "ttxy0hwqngec6ni9jyki.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171211/ungal-nesavalan/products/tuddizejxxdkk91cee7l.jpg",
+    "targetUrl": "/api/uploads/products/tuddizejxxdkk91cee7l.jpg",
+    "folder": "products",
+    "filename": "tuddizejxxdkk91cee7l.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172883/ungal-nesavalan/products/tvlxyoizaxy0xuej6uq1.jpg",
+    "targetUrl": "/api/uploads/products/tvlxyoizaxy0xuej6uq1.jpg",
+    "folder": "products",
+    "filename": "tvlxyoizaxy0xuej6uq1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170701/ungal-nesavalan/products/twwsairgt1dandtc68v5.jpg",
+    "targetUrl": "/api/uploads/products/twwsairgt1dandtc68v5.jpg",
+    "folder": "products",
+    "filename": "twwsairgt1dandtc68v5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244364/ungal-nesavalan/products/txmqfl3n3lnravwwh9we.jpg",
+    "targetUrl": "/api/uploads/products/txmqfl3n3lnravwwh9we.jpg",
+    "folder": "products",
+    "filename": "txmqfl3n3lnravwwh9we.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989542/ungal-nesavalan/products/u1e30dbqpcf03f77bfrg.jpg",
+    "targetUrl": "/api/uploads/products/u1e30dbqpcf03f77bfrg.jpg",
+    "folder": "products",
+    "filename": "u1e30dbqpcf03f77bfrg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170891/ungal-nesavalan/products/u2sa2z2sufe3ikikaisn.jpg",
+    "targetUrl": "/api/uploads/products/u2sa2z2sufe3ikikaisn.jpg",
+    "folder": "products",
+    "filename": "u2sa2z2sufe3ikikaisn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171595/ungal-nesavalan/products/u2utq3xe5a6vd5bnpmad.jpg",
+    "targetUrl": "/api/uploads/products/u2utq3xe5a6vd5bnpmad.jpg",
+    "folder": "products",
+    "filename": "u2utq3xe5a6vd5bnpmad.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172989/ungal-nesavalan/products/u4fdspumlqvkzfhmgozv.jpg",
+    "targetUrl": "/api/uploads/products/u4fdspumlqvkzfhmgozv.jpg",
+    "folder": "products",
+    "filename": "u4fdspumlqvkzfhmgozv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887220/ungal-nesavalan/products/u4gj19a12zlljzjfzp7s.jpg",
+    "targetUrl": "/api/uploads/products/u4gj19a12zlljzjfzp7s.jpg",
+    "folder": "products",
+    "filename": "u4gj19a12zlljzjfzp7s.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630558/ungal-nesavalan/products/u511gzpxlkt8zkm6l6dc.jpg",
+    "targetUrl": "/api/uploads/products/u511gzpxlkt8zkm6l6dc.jpg",
+    "folder": "products",
+    "filename": "u511gzpxlkt8zkm6l6dc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863888/ungal-nesavalan/products/ubbkrvmoy5jr9euu9gnc.jpg",
+    "targetUrl": "/api/uploads/products/ubbkrvmoy5jr9euu9gnc.jpg",
+    "folder": "products",
+    "filename": "ubbkrvmoy5jr9euu9gnc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793868211/ungal-nesavalan/products/uboxvo1qkrvffr61sqex.jpg",
+    "targetUrl": "/api/uploads/products/uboxvo1qkrvffr61sqex.jpg",
+    "folder": "products",
+    "filename": "uboxvo1qkrvffr61sqex.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016381/ungal-nesavalan/products/ucfrphbezmo3xlzcdfde.jpg",
+    "targetUrl": "/api/uploads/products/ucfrphbezmo3xlzcdfde.jpg",
+    "folder": "products",
+    "filename": "ucfrphbezmo3xlzcdfde.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793867346/ungal-nesavalan/products/udhxu5yiwhzdgs8dqjqs.jpg",
+    "targetUrl": "/api/uploads/products/udhxu5yiwhzdgs8dqjqs.jpg",
+    "folder": "products",
+    "filename": "udhxu5yiwhzdgs8dqjqs.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997393/ungal-nesavalan/products/ue9soxaqtfyq8vi8zgij.jpg",
+    "targetUrl": "/api/uploads/products/ue9soxaqtfyq8vi8zgij.jpg",
+    "folder": "products",
+    "filename": "ue9soxaqtfyq8vi8zgij.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996197/ungal-nesavalan/products/uezb4wbqezinsfu3y97r.jpg",
+    "targetUrl": "/api/uploads/products/uezb4wbqezinsfu3y97r.jpg",
+    "folder": "products",
+    "filename": "uezb4wbqezinsfu3y97r.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989160/ungal-nesavalan/products/ugfixbkantqentcj8ljr.jpg",
+    "targetUrl": "/api/uploads/products/ugfixbkantqentcj8ljr.jpg",
+    "folder": "products",
+    "filename": "ugfixbkantqentcj8ljr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886287/ungal-nesavalan/products/uleasihiacgke8yp7efg.jpg",
+    "targetUrl": "/api/uploads/products/uleasihiacgke8yp7efg.jpg",
+    "folder": "products",
+    "filename": "uleasihiacgke8yp7efg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592646/ungal-nesavalan/products/uojgq4w6e8wmbgkx082x.jpg",
+    "targetUrl": "/api/uploads/products/uojgq4w6e8wmbgkx082x.jpg",
+    "folder": "products",
+    "filename": "uojgq4w6e8wmbgkx082x.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794905926/ungal-nesavalan/products/up9znz0eiihpr5cj0ogf.jpg",
+    "targetUrl": "/api/uploads/products/up9znz0eiihpr5cj0ogf.jpg",
+    "folder": "products",
+    "filename": "up9znz0eiihpr5cj0ogf.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852497/ungal-nesavalan/products/uq525of5selk1ocdr0xz.jpg",
+    "targetUrl": "/api/uploads/products/uq525of5selk1ocdr0xz.jpg",
+    "folder": "products",
+    "filename": "uq525of5selk1ocdr0xz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990899/ungal-nesavalan/products/urrh3uxxoufrgm5c7e5a.jpg",
+    "targetUrl": "/api/uploads/products/urrh3uxxoufrgm5c7e5a.jpg",
+    "folder": "products",
+    "filename": "urrh3uxxoufrgm5c7e5a.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592734/ungal-nesavalan/products/urw8w6omr5dntdhaz6su.jpg",
+    "targetUrl": "/api/uploads/products/urw8w6omr5dntdhaz6su.jpg",
+    "folder": "products",
+    "filename": "urw8w6omr5dntdhaz6su.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796102895/ungal-nesavalan/products/usbnqw4p8ak3merh3ptq.jpg",
+    "targetUrl": "/api/uploads/products/usbnqw4p8ak3merh3ptq.jpg",
+    "folder": "products",
+    "filename": "usbnqw4p8ak3merh3ptq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016198/ungal-nesavalan/products/uteiyavme5ehnus5kubg.jpg",
+    "targetUrl": "/api/uploads/products/uteiyavme5ehnus5kubg.jpg",
+    "folder": "products",
+    "filename": "uteiyavme5ehnus5kubg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630829/ungal-nesavalan/products/utzhu9imy8y5g7gmpptr.jpg",
+    "targetUrl": "/api/uploads/products/utzhu9imy8y5g7gmpptr.jpg",
+    "folder": "products",
+    "filename": "utzhu9imy8y5g7gmpptr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143869/ungal-nesavalan/products/uvac0wzqcntpfauz2vlz.jpg",
+    "targetUrl": "/api/uploads/products/uvac0wzqcntpfauz2vlz.jpg",
+    "folder": "products",
+    "filename": "uvac0wzqcntpfauz2vlz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990346/ungal-nesavalan/products/uvemptu8qb45uvxonslq.jpg",
+    "targetUrl": "/api/uploads/products/uvemptu8qb45uvxonslq.jpg",
+    "folder": "products",
+    "filename": "uvemptu8qb45uvxonslq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827037/ungal-nesavalan/products/uw04l5tkwlw2szffute4.jpg",
+    "targetUrl": "/api/uploads/products/uw04l5tkwlw2szffute4.jpg",
+    "folder": "products",
+    "filename": "uw04l5tkwlw2szffute4.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887099/ungal-nesavalan/products/uwucvoaif94m8ia4s8ap.jpg",
+    "targetUrl": "/api/uploads/products/uwucvoaif94m8ia4s8ap.jpg",
+    "folder": "products",
+    "filename": "uwucvoaif94m8ia4s8ap.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863120/ungal-nesavalan/products/uxlvf4iyjhbzt0ib7yfq.jpg",
+    "targetUrl": "/api/uploads/products/uxlvf4iyjhbzt0ib7yfq.jpg",
+    "folder": "products",
+    "filename": "uxlvf4iyjhbzt0ib7yfq.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793847358/ungal-nesavalan/products/uxpu4f83vkfmun64rzob.jpg",
+    "targetUrl": "/api/uploads/products/uxpu4f83vkfmun64rzob.jpg",
+    "folder": "products",
+    "filename": "uxpu4f83vkfmun64rzob.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903833/ungal-nesavalan/products/v1osorvtkmmbc3onbyaf.jpg",
+    "targetUrl": "/api/uploads/products/v1osorvtkmmbc3onbyaf.jpg",
+    "folder": "products",
+    "filename": "v1osorvtkmmbc3onbyaf.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794991029/ungal-nesavalan/products/v7phstpwmadydfffsgl9.jpg",
+    "targetUrl": "/api/uploads/products/v7phstpwmadydfffsgl9.jpg",
+    "folder": "products",
+    "filename": "v7phstpwmadydfffsgl9.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796102965/ungal-nesavalan/products/vcdqjrv6jcsmwd4ffhqz.jpg",
+    "targetUrl": "/api/uploads/products/vcdqjrv6jcsmwd4ffhqz.jpg",
+    "folder": "products",
+    "filename": "vcdqjrv6jcsmwd4ffhqz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852711/ungal-nesavalan/products/vceox1oatwpzwlga9hdn.jpg",
+    "targetUrl": "/api/uploads/products/vceox1oatwpzwlga9hdn.jpg",
+    "folder": "products",
+    "filename": "vceox1oatwpzwlga9hdn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863942/ungal-nesavalan/products/vcxih4zpvulkk6sxzzbi.jpg",
+    "targetUrl": "/api/uploads/products/vcxih4zpvulkk6sxzzbi.jpg",
+    "folder": "products",
+    "filename": "vcxih4zpvulkk6sxzzbi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244222/ungal-nesavalan/products/vfqptd6oxmutwteznxfr.jpg",
+    "targetUrl": "/api/uploads/products/vfqptd6oxmutwteznxfr.jpg",
+    "folder": "products",
+    "filename": "vfqptd6oxmutwteznxfr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793866532/ungal-nesavalan/products/vgr576cpp3ufpjabh69p.jpg",
+    "targetUrl": "/api/uploads/products/vgr576cpp3ufpjabh69p.jpg",
+    "folder": "products",
+    "filename": "vgr576cpp3ufpjabh69p.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794905676/ungal-nesavalan/products/vk7vzgsykeekbjvp3ttx.jpg",
+    "targetUrl": "/api/uploads/products/vk7vzgsykeekbjvp3ttx.jpg",
+    "folder": "products",
+    "filename": "vk7vzgsykeekbjvp3ttx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793866211/ungal-nesavalan/products/vmeg6wqb09we7s5flb3g.jpg",
+    "targetUrl": "/api/uploads/products/vmeg6wqb09we7s5flb3g.jpg",
+    "folder": "products",
+    "filename": "vmeg6wqb09we7s5flb3g.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793779498/ungal-nesavalan/products/vneasmqaud8lsqwqyhne.jpg",
+    "targetUrl": "/api/uploads/products/vneasmqaud8lsqwqyhne.jpg",
+    "folder": "products",
+    "filename": "vneasmqaud8lsqwqyhne.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016340/ungal-nesavalan/products/vnscnviormaw2txdjek7.jpg",
+    "targetUrl": "/api/uploads/products/vnscnviormaw2txdjek7.jpg",
+    "folder": "products",
+    "filename": "vnscnviormaw2txdjek7.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989241/ungal-nesavalan/products/vpfbjcrezjo82hnd9q8q.jpg",
+    "targetUrl": "/api/uploads/products/vpfbjcrezjo82hnd9q8q.jpg",
+    "folder": "products",
+    "filename": "vpfbjcrezjo82hnd9q8q.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051689/ungal-nesavalan/products/vscx3jfpeveu3xnggzqr.jpg",
+    "targetUrl": "/api/uploads/products/vscx3jfpeveu3xnggzqr.jpg",
+    "folder": "products",
+    "filename": "vscx3jfpeveu3xnggzqr.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989126/ungal-nesavalan/products/vu33ygyn1bhviw7hqivc.jpg",
+    "targetUrl": "/api/uploads/products/vu33ygyn1bhviw7hqivc.jpg",
+    "folder": "products",
+    "filename": "vu33ygyn1bhviw7hqivc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793784243/ungal-nesavalan/products/vucyi4sgunfhnjuva3p7.jpg",
+    "targetUrl": "/api/uploads/products/vucyi4sgunfhnjuva3p7.jpg",
+    "folder": "products",
+    "filename": "vucyi4sgunfhnjuva3p7.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989804/ungal-nesavalan/products/vyokx9h89rcz59f2z1jx.jpg",
+    "targetUrl": "/api/uploads/products/vyokx9h89rcz59f2z1jx.jpg",
+    "folder": "products",
+    "filename": "vyokx9h89rcz59f2z1jx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794991153/ungal-nesavalan/products/vzsriarzlsjuqvtk63cb.jpg",
+    "targetUrl": "/api/uploads/products/vzsriarzlsjuqvtk63cb.jpg",
+    "folder": "products",
+    "filename": "vzsriarzlsjuqvtk63cb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795863529/ungal-nesavalan/products/w0gauamybrwzagszasnm.jpg",
+    "targetUrl": "/api/uploads/products/w0gauamybrwzagszasnm.jpg",
+    "folder": "products",
+    "filename": "w0gauamybrwzagszasnm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794989637/ungal-nesavalan/products/w0i2ve1wpj8fljmggosx.jpg",
+    "targetUrl": "/api/uploads/products/w0i2ve1wpj8fljmggosx.jpg",
+    "folder": "products",
+    "filename": "w0i2ve1wpj8fljmggosx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903941/ungal-nesavalan/products/w1zqzierfli0wcep55bm.jpg",
+    "targetUrl": "/api/uploads/products/w1zqzierfli0wcep55bm.jpg",
+    "folder": "products",
+    "filename": "w1zqzierfli0wcep55bm.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794991049/ungal-nesavalan/products/w5eyi1hfe1zcphr7oq2i.jpg",
+    "targetUrl": "/api/uploads/products/w5eyi1hfe1zcphr7oq2i.jpg",
+    "folder": "products",
+    "filename": "w5eyi1hfe1zcphr7oq2i.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852619/ungal-nesavalan/products/w6al4ppclaknedulbkjv.jpg",
+    "targetUrl": "/api/uploads/products/w6al4ppclaknedulbkjv.jpg",
+    "folder": "products",
+    "filename": "w6al4ppclaknedulbkjv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793848111/ungal-nesavalan/products/w6jwlyneg2rdko0oendg.jpg",
+    "targetUrl": "/api/uploads/products/w6jwlyneg2rdko0oendg.jpg",
+    "folder": "products",
+    "filename": "w6jwlyneg2rdko0oendg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016218/ungal-nesavalan/products/w7hoinsmayg4fiw35s2d.jpg",
+    "targetUrl": "/api/uploads/products/w7hoinsmayg4fiw35s2d.jpg",
+    "folder": "products",
+    "filename": "w7hoinsmayg4fiw35s2d.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171144/ungal-nesavalan/products/wb4srhjfy6xv4sk6uxio.jpg",
+    "targetUrl": "/api/uploads/products/wb4srhjfy6xv4sk6uxio.jpg",
+    "folder": "products",
+    "filename": "wb4srhjfy6xv4sk6uxio.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315270/ungal-nesavalan/products/wd7f9cyavnm9zihfh2nt.jpg",
+    "targetUrl": "/api/uploads/products/wd7f9cyavnm9zihfh2nt.jpg",
+    "folder": "products",
+    "filename": "wd7f9cyavnm9zihfh2nt.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903809/ungal-nesavalan/products/wdselmfcrjvt18accxe9.jpg",
+    "targetUrl": "/api/uploads/products/wdselmfcrjvt18accxe9.jpg",
+    "folder": "products",
+    "filename": "wdselmfcrjvt18accxe9.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828634/ungal-nesavalan/products/weqj98l4nhepzingqvsw.jpg",
+    "targetUrl": "/api/uploads/products/weqj98l4nhepzingqvsw.jpg",
+    "folder": "products",
+    "filename": "weqj98l4nhepzingqvsw.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244346/ungal-nesavalan/products/wheixucvrdkoq6s8xbed.jpg",
+    "targetUrl": "/api/uploads/products/wheixucvrdkoq6s8xbed.jpg",
+    "folder": "products",
+    "filename": "wheixucvrdkoq6s8xbed.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170937/ungal-nesavalan/products/wj5irqfckhxfhp6enbd9.jpg",
+    "targetUrl": "/api/uploads/products/wj5irqfckhxfhp6enbd9.jpg",
+    "folder": "products",
+    "filename": "wj5irqfckhxfhp6enbd9.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793867045/ungal-nesavalan/products/wluv850kigzdanzzukrd.jpg",
+    "targetUrl": "/api/uploads/products/wluv850kigzdanzzukrd.jpg",
+    "folder": "products",
+    "filename": "wluv850kigzdanzzukrd.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493639/ungal-nesavalan/products/wmicaxfzmsadmtz2m5aa.jpg",
+    "targetUrl": "/api/uploads/products/wmicaxfzmsadmtz2m5aa.jpg",
+    "folder": "products",
+    "filename": "wmicaxfzmsadmtz2m5aa.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793866827/ungal-nesavalan/products/wn25xr3swnptnzfaht9c.jpg",
+    "targetUrl": "/api/uploads/products/wn25xr3swnptnzfaht9c.jpg",
+    "folder": "products",
+    "filename": "wn25xr3swnptnzfaht9c.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794885738/ungal-nesavalan/products/wnyvqrdyzksauehelo4n.jpg",
+    "targetUrl": "/api/uploads/products/wnyvqrdyzksauehelo4n.jpg",
+    "folder": "products",
+    "filename": "wnyvqrdyzksauehelo4n.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887202/ungal-nesavalan/products/wqahnyoqe9qgwenprb09.jpg",
+    "targetUrl": "/api/uploads/products/wqahnyoqe9qgwenprb09.jpg",
+    "folder": "products",
+    "filename": "wqahnyoqe9qgwenprb09.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794886941/ungal-nesavalan/products/wqotom6caua3xs0oxask.jpg",
+    "targetUrl": "/api/uploads/products/wqotom6caua3xs0oxask.jpg",
+    "folder": "products",
+    "filename": "wqotom6caua3xs0oxask.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171259/ungal-nesavalan/products/ww2usapipkn1ysvbhw4l.jpg",
+    "targetUrl": "/api/uploads/products/ww2usapipkn1ysvbhw4l.jpg",
+    "folder": "products",
+    "filename": "ww2usapipkn1ysvbhw4l.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794887145/ungal-nesavalan/products/wwuuew12e49oitxa30zh.jpg",
+    "targetUrl": "/api/uploads/products/wwuuew12e49oitxa30zh.jpg",
+    "folder": "products",
+    "filename": "wwuuew12e49oitxa30zh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793763216/ungal-nesavalan/products/x54kfznqpfq8bch02u0t.jpg",
+    "targetUrl": "/api/uploads/products/x54kfznqpfq8bch02u0t.jpg",
+    "folder": "products",
+    "filename": "x54kfznqpfq8bch02u0t.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794905721/ungal-nesavalan/products/x6rw9dp2bn7j1ldqaop1.jpg",
+    "targetUrl": "/api/uploads/products/x6rw9dp2bn7j1ldqaop1.jpg",
+    "folder": "products",
+    "filename": "x6rw9dp2bn7j1ldqaop1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792827006/ungal-nesavalan/products/xa2cnmjn66f6ou209vcz.jpg",
+    "targetUrl": "/api/uploads/products/xa2cnmjn66f6ou209vcz.jpg",
+    "folder": "products",
+    "filename": "xa2cnmjn66f6ou209vcz.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794990522/ungal-nesavalan/products/xawzofvp3gbp55cb4fvy.jpg",
+    "targetUrl": "/api/uploads/products/xawzofvp3gbp55cb4fvy.jpg",
+    "folder": "products",
+    "filename": "xawzofvp3gbp55cb4fvy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793776631/ungal-nesavalan/products/xb4y9xl4ikhcx5agawuk.jpg",
+    "targetUrl": "/api/uploads/products/xb4y9xl4ikhcx5agawuk.jpg",
+    "folder": "products",
+    "filename": "xb4y9xl4ikhcx5agawuk.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051963/ungal-nesavalan/products/xd0lzs81hglw6tfait5j.jpg",
+    "targetUrl": "/api/uploads/products/xd0lzs81hglw6tfait5j.jpg",
+    "folder": "products",
+    "filename": "xd0lzs81hglw6tfait5j.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793779252/ungal-nesavalan/products/xfprvanslj0bpnhp9cxp.jpg",
+    "targetUrl": "/api/uploads/products/xfprvanslj0bpnhp9cxp.jpg",
+    "folder": "products",
+    "filename": "xfprvanslj0bpnhp9cxp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171611/ungal-nesavalan/products/xgantq0sbf764ccirqq8.jpg",
+    "targetUrl": "/api/uploads/products/xgantq0sbf764ccirqq8.jpg",
+    "folder": "products",
+    "filename": "xgantq0sbf764ccirqq8.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793761196/ungal-nesavalan/products/xgatw1ksadr4uaefvpas.jpg",
+    "targetUrl": "/api/uploads/products/xgatw1ksadr4uaefvpas.jpg",
+    "folder": "products",
+    "filename": "xgatw1ksadr4uaefvpas.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987517/ungal-nesavalan/products/xjmnudrd3pa9lawm4g1y.jpg",
+    "targetUrl": "/api/uploads/products/xjmnudrd3pa9lawm4g1y.jpg",
+    "folder": "products",
+    "filename": "xjmnudrd3pa9lawm4g1y.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795173010/ungal-nesavalan/products/xjy4o83hep9ifb1xfnss.jpg",
+    "targetUrl": "/api/uploads/products/xjy4o83hep9ifb1xfnss.jpg",
+    "folder": "products",
+    "filename": "xjy4o83hep9ifb1xfnss.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793090878/ungal-nesavalan/products/xlkyzqueh0gj9wchifnj.jpg",
+    "targetUrl": "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg",
+    "folder": "products",
+    "filename": "xlkyzqueh0gj9wchifnj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793783910/ungal-nesavalan/products/xmaduhipqacb7lprdmlk.jpg",
+    "targetUrl": "/api/uploads/products/xmaduhipqacb7lprdmlk.jpg",
+    "folder": "products",
+    "filename": "xmaduhipqacb7lprdmlk.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244601/ungal-nesavalan/products/xo64dsp2ywknhawtlvf8.jpg",
+    "targetUrl": "/api/uploads/products/xo64dsp2ywknhawtlvf8.jpg",
+    "folder": "products",
+    "filename": "xo64dsp2ywknhawtlvf8.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143849/ungal-nesavalan/products/xoef8z2elgorzgawo2vu.jpg",
+    "targetUrl": "/api/uploads/products/xoef8z2elgorzgawo2vu.jpg",
+    "folder": "products",
+    "filename": "xoef8z2elgorzgawo2vu.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794996389/ungal-nesavalan/products/xoepkqw1ja9hjcwge5fi.jpg",
+    "targetUrl": "/api/uploads/products/xoepkqw1ja9hjcwge5fi.jpg",
+    "folder": "products",
+    "filename": "xoepkqw1ja9hjcwge5fi.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793848355/ungal-nesavalan/products/xprqgesbiucrsejmfaur.jpg",
+    "targetUrl": "/api/uploads/products/xprqgesbiucrsejmfaur.jpg",
+    "folder": "products",
+    "filename": "xprqgesbiucrsejmfaur.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794987754/ungal-nesavalan/products/xqum8kyl0qsfhhrivpoj.jpg",
+    "targetUrl": "/api/uploads/products/xqum8kyl0qsfhhrivpoj.jpg",
+    "folder": "products",
+    "filename": "xqum8kyl0qsfhhrivpoj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793866666/ungal-nesavalan/products/xwugao0uhbkqhawhv2i5.jpg",
+    "targetUrl": "/api/uploads/products/xwugao0uhbkqhawhv2i5.jpg",
+    "folder": "products",
+    "filename": "xwugao0uhbkqhawhv2i5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592507/ungal-nesavalan/products/xxo5b0s0yy2as3v7jnpp.jpg",
+    "targetUrl": "/api/uploads/products/xxo5b0s0yy2as3v7jnpp.jpg",
+    "folder": "products",
+    "filename": "xxo5b0s0yy2as3v7jnpp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793846166/ungal-nesavalan/products/xynoozjwpyza5ahmkbpp.jpg",
+    "targetUrl": "/api/uploads/products/xynoozjwpyza5ahmkbpp.jpg",
+    "folder": "products",
+    "filename": "xynoozjwpyza5ahmkbpp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054940/ungal-nesavalan/products/xzfwxohmph8slhfkcdyv.png",
+    "targetUrl": "/api/uploads/products/xzfwxohmph8slhfkcdyv.png",
+    "folder": "products",
+    "filename": "xzfwxohmph8slhfkcdyv.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795682917/ungal-nesavalan/products/y08ju38huxqm03lyjpcy.jpg",
+    "targetUrl": "/api/uploads/products/y08ju38huxqm03lyjpcy.jpg",
+    "folder": "products",
+    "filename": "y08ju38huxqm03lyjpcy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793845462/ungal-nesavalan/products/y2qrah6314yfxblc8a4x.jpg",
+    "targetUrl": "/api/uploads/products/y2qrah6314yfxblc8a4x.jpg",
+    "folder": "products",
+    "filename": "y2qrah6314yfxblc8a4x.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244329/ungal-nesavalan/products/y45htbnrukmlybwv9oaa.jpg",
+    "targetUrl": "/api/uploads/products/y45htbnrukmlybwv9oaa.jpg",
+    "folder": "products",
+    "filename": "y45htbnrukmlybwv9oaa.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793861863/ungal-nesavalan/products/y6eyh3zjaedfewivfn9s.jpg",
+    "targetUrl": "/api/uploads/products/y6eyh3zjaedfewivfn9s.jpg",
+    "folder": "products",
+    "filename": "y6eyh3zjaedfewivfn9s.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852548/ungal-nesavalan/products/y7piz3hd6iyj5nx4xohb.jpg",
+    "targetUrl": "/api/uploads/products/y7piz3hd6iyj5nx4xohb.jpg",
+    "folder": "products",
+    "filename": "y7piz3hd6iyj5nx4xohb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796102935/ungal-nesavalan/products/yaojeuqgyejy96jpyok2.jpg",
+    "targetUrl": "/api/uploads/products/yaojeuqgyejy96jpyok2.jpg",
+    "folder": "products",
+    "filename": "yaojeuqgyejy96jpyok2.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795841751/ungal-nesavalan/products/yc752dzvsle9u0l8eecb.jpg",
+    "targetUrl": "/api/uploads/products/yc752dzvsle9u0l8eecb.jpg",
+    "folder": "products",
+    "filename": "yc752dzvsle9u0l8eecb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997842/ungal-nesavalan/products/yhibcl9gohvzxrpf6mcn.jpg",
+    "targetUrl": "/api/uploads/products/yhibcl9gohvzxrpf6mcn.jpg",
+    "folder": "products",
+    "filename": "yhibcl9gohvzxrpf6mcn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792655649/ungal-nesavalan/products/ymfuoncj81pfa6l3ywna.jpg",
+    "targetUrl": "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg",
+    "folder": "products",
+    "filename": "ymfuoncj81pfa6l3ywna.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143605/ungal-nesavalan/products/yohtj2gdhahjgbame9y9.jpg",
+    "targetUrl": "/api/uploads/products/yohtj2gdhahjgbame9y9.jpg",
+    "folder": "products",
+    "filename": "yohtj2gdhahjgbame9y9.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796630858/ungal-nesavalan/products/ypeaedaczpeje3milkg5.jpg",
+    "targetUrl": "/api/uploads/products/ypeaedaczpeje3milkg5.jpg",
+    "folder": "products",
+    "filename": "ypeaedaczpeje3milkg5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852850/ungal-nesavalan/products/yrn7liovk5k6k2dndkxs.jpg",
+    "targetUrl": "/api/uploads/products/yrn7liovk5k6k2dndkxs.jpg",
+    "folder": "products",
+    "filename": "yrn7liovk5k6k2dndkxs.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795051708/ungal-nesavalan/products/ysqny1xuxnkpoc4vxnt1.jpg",
+    "targetUrl": "/api/uploads/products/ysqny1xuxnkpoc4vxnt1.jpg",
+    "folder": "products",
+    "filename": "ysqny1xuxnkpoc4vxnt1.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592526/ungal-nesavalan/products/ytaa5zdqfiicv88aue9q.jpg",
+    "targetUrl": "/api/uploads/products/ytaa5zdqfiicv88aue9q.jpg",
+    "folder": "products",
+    "filename": "ytaa5zdqfiicv88aue9q.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795172787/ungal-nesavalan/products/ytpkbcbizngxqpl2qtry.jpg",
+    "targetUrl": "/api/uploads/products/ytpkbcbizngxqpl2qtry.jpg",
+    "folder": "products",
+    "filename": "ytpkbcbizngxqpl2qtry.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793760855/ungal-nesavalan/products/ywqgs6jcjxqhopaysiyc.jpg",
+    "targetUrl": "/api/uploads/products/ywqgs6jcjxqhopaysiyc.jpg",
+    "folder": "products",
+    "filename": "ywqgs6jcjxqhopaysiyc.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795052208/ungal-nesavalan/products/z0iriwak8hagddwwaepn.jpg",
+    "targetUrl": "/api/uploads/products/z0iriwak8hagddwwaepn.jpg",
+    "folder": "products",
+    "filename": "z0iriwak8hagddwwaepn.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795054618/ungal-nesavalan/products/z1zuugluikdltayybgel.png",
+    "targetUrl": "/api/uploads/products/z1zuugluikdltayybgel.png",
+    "folder": "products",
+    "filename": "z1zuugluikdltayybgel.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795493351/ungal-nesavalan/products/z2eey0fo713thxjrnumu.jpg",
+    "targetUrl": "/api/uploads/products/z2eey0fo713thxjrnumu.jpg",
+    "folder": "products",
+    "filename": "z2eey0fo713thxjrnumu.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315486/ungal-nesavalan/products/z3ambadqhfurzh9ngiso.jpg",
+    "targetUrl": "/api/uploads/products/z3ambadqhfurzh9ngiso.jpg",
+    "folder": "products",
+    "filename": "z3ambadqhfurzh9ngiso.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1793868116/ungal-nesavalan/products/z5vjaa6oj1cxdtcpxjmg.jpg",
+    "targetUrl": "/api/uploads/products/z5vjaa6oj1cxdtcpxjmg.jpg",
+    "folder": "products",
+    "filename": "z5vjaa6oj1cxdtcpxjmg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592925/ungal-nesavalan/products/z9xbsqc5klv5lo6hcurg.jpg",
+    "targetUrl": "/api/uploads/products/z9xbsqc5klv5lo6hcurg.jpg",
+    "folder": "products",
+    "filename": "z9xbsqc5klv5lo6hcurg.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795315403/ungal-nesavalan/products/zauoes3nm9avgierwlcp.jpg",
+    "targetUrl": "/api/uploads/products/zauoes3nm9avgierwlcp.jpg",
+    "folder": "products",
+    "filename": "zauoes3nm9avgierwlcp.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795141658/ungal-nesavalan/products/zdvyfjvwko8slkb2zi8f.png",
+    "targetUrl": "/api/uploads/products/zdvyfjvwko8slkb2zi8f.png",
+    "folder": "products",
+    "filename": "zdvyfjvwko8slkb2zi8f.png"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016402/ungal-nesavalan/products/zgnz4fyr8rls7pcssrbx.jpg",
+    "targetUrl": "/api/uploads/products/zgnz4fyr8rls7pcssrbx.jpg",
+    "folder": "products",
+    "filename": "zgnz4fyr8rls7pcssrbx.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171480/ungal-nesavalan/products/zgsviyobe3qpq9riafqh.jpg",
+    "targetUrl": "/api/uploads/products/zgsviyobe3qpq9riafqh.jpg",
+    "folder": "products",
+    "filename": "zgsviyobe3qpq9riafqh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903452/ungal-nesavalan/products/zh7kvxm4hwni3xikjjqv.jpg",
+    "targetUrl": "/api/uploads/products/zh7kvxm4hwni3xikjjqv.jpg",
+    "folder": "products",
+    "filename": "zh7kvxm4hwni3xikjjqv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794903285/ungal-nesavalan/products/zk9acsze4pat9hmuolsk.jpg",
+    "targetUrl": "/api/uploads/products/zk9acsze4pat9hmuolsk.jpg",
+    "folder": "products",
+    "filename": "zk9acsze4pat9hmuolsk.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795852734/ungal-nesavalan/products/zluo2ifevc5mibkbxwrh.jpg",
+    "targetUrl": "/api/uploads/products/zluo2ifevc5mibkbxwrh.jpg",
+    "folder": "products",
+    "filename": "zluo2ifevc5mibkbxwrh.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795244511/ungal-nesavalan/products/zmemavqnpd4iet6jupak.jpg",
+    "targetUrl": "/api/uploads/products/zmemavqnpd4iet6jupak.jpg",
+    "folder": "products",
+    "filename": "zmemavqnpd4iet6jupak.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796016275/ungal-nesavalan/products/zqwe6h0pillrxyvutrb5.jpg",
+    "targetUrl": "/api/uploads/products/zqwe6h0pillrxyvutrb5.jpg",
+    "folder": "products",
+    "filename": "zqwe6h0pillrxyvutrb5.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795143669/ungal-nesavalan/products/zrnkgbafph3wckikvhvb.jpg",
+    "targetUrl": "/api/uploads/products/zrnkgbafph3wckikvhvb.jpg",
+    "folder": "products",
+    "filename": "zrnkgbafph3wckikvhvb.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795170729/ungal-nesavalan/products/zrqi2p9mfnxlayxcv5wv.jpg",
+    "targetUrl": "/api/uploads/products/zrqi2p9mfnxlayxcv5wv.jpg",
+    "folder": "products",
+    "filename": "zrqi2p9mfnxlayxcv5wv.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795171649/ungal-nesavalan/products/ztngzcddacipyg8txsxj.jpg",
+    "targetUrl": "/api/uploads/products/ztngzcddacipyg8txsxj.jpg",
+    "folder": "products",
+    "filename": "ztngzcddacipyg8txsxj.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1792828744/ungal-nesavalan/products/zx6j7cscd8euv2fteudu.jpg",
+    "targetUrl": "/api/uploads/products/zx6j7cscd8euv2fteudu.jpg",
+    "folder": "products",
+    "filename": "zx6j7cscd8euv2fteudu.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1796102853/ungal-nesavalan/products/zxxsxdrqycrtj8czuisy.jpg",
+    "targetUrl": "/api/uploads/products/zxxsxdrqycrtj8czuisy.jpg",
+    "folder": "products",
+    "filename": "zxxsxdrqycrtj8czuisy.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1795592821/ungal-nesavalan/products/zzivwahj6aorkgauv3e8.jpg",
+    "targetUrl": "/api/uploads/products/zzivwahj6aorkgauv3e8.jpg",
+    "folder": "products",
+    "filename": "zzivwahj6aorkgauv3e8.jpg"
+  },
+  {
+    "cloudinaryUrl": "https://res.cloudinary.com/khxbcqk3/image/upload/v1794997132/ungal-nesavalan/products/zzjxbsrkrwj6msn6cmv9.jpg",
+    "targetUrl": "/api/uploads/products/zzjxbsrkrwj6msn6cmv9.jpg",
+    "folder": "products",
+    "filename": "zzjxbsrkrwj6msn6cmv9.jpg"
+  }
+]

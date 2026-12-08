@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "make:admin": "node --env-file=.env.local scripts/make-admin.mjs",
-    "db:migrate": "node --env-file=.env.local scripts/migrate-to-neon.mjs"
+    "db:migrate": "node --env-file=.env.local scripts/migrate-to-neon.mjs",
+    "media:migrate": "node --env-file=.env.local scripts/migrate-cloudinary-to-hostinger.mjs"
   },
   "dependencies": {
     "@ducanh2912/next-pwa": "^10.2.9",
