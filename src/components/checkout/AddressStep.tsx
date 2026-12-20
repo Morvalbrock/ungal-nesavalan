@@ -7,9 +7,11 @@ import { cn } from "@/lib/utils";
 
 export function AddressStep({
   initial,
+  paymentMode,
   onSubmit
 }: {
   initial?: AddressForm;
+  paymentMode?: "prepaid" | "cod";
   onSubmit: (data: AddressForm) => void;
 }) {
   const {
@@ -77,7 +79,7 @@ export function AddressStep({
       </form>
 
       <div>
-        <CartSummary showCheckoutButton={false} />
+        <CartSummary showCheckoutButton={false} paymentMode={paymentMode} />
       </div>
     </div>
   );

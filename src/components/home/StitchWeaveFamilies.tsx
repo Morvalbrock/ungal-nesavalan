@@ -34,63 +34,63 @@ const WEAVE_PRESETS: Record<
     tag: "Popular",
     tagColor: "bg-purple-950/80 text-amber-300",
     defaultImage:
-      "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg"
+      "/api/uploads/products/mxfk205v-e392101df322.jpg"
   },
   "maheshwari-cotton": {
     subtitle: "Mustard & Dark Green",
     tag: "Cool Fabric",
     tagColor: "bg-emerald-700/90 text-white",
     defaultImage:
-      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg"
+      "/api/uploads/products/mxraza98-caa2a192625b.jpg"
   },
   "aarani-soft-silk": {
     subtitle: "Gold Tissue Border",
     tag: "Royal Violet",
     tagColor: "bg-amber-600/90 text-white",
     defaultImage:
-      "/api/uploads/products/qykhe6ausxa7gskreldn.jpg"
+      "/api/uploads/products/mxfjg2nc-addf512af35f.jpg"
   },
   "aarani-checked-sarees": {
     subtitle: "Traditional Checks",
     tag: "Classic Checks",
     tagColor: "bg-indigo-700/90 text-white",
     defaultImage:
-      "/api/uploads/products/omi8newighip6nx9ohv8.jpg"
+      "/api/uploads/products/mxfjcron-b0aa307b9c4f.jpg"
   },
   "wedding-silk-sarees": {
     subtitle: "Traditional Crimson",
     tag: "Bridal Zari",
     tagColor: "bg-rose-700/90 text-amber-200",
     defaultImage:
-      "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg"
+      "/api/uploads/products/mxtx0k2v-52304f1396e0.jpg"
   },
   "borderless-sarees": {
     subtitle: "Modern Minimalist Weave",
     tag: "Borderless",
     tagColor: "bg-purple-800/90 text-amber-200",
     defaultImage:
-      "/api/uploads/products/xprqgesbiucrsejmfaur.jpg"
+      "/api/uploads/products/mxpjd6fh-aebe51f7d931.jpg"
   },
   "nayanthara-cotton": {
     subtitle: "Soft Cotton Saree",
     tag: "Daily Wear",
     tagColor: "bg-teal-700/90 text-white",
     defaultImage:
-      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg"
+      "/api/uploads/products/mxraza98-caa2a192625b.jpg"
   },
   "embossed-sarees": {
     subtitle: "Embossed Jacquard",
     tag: "Festive Weave",
     tagColor: "bg-purple-900/90 text-amber-200",
     defaultImage:
-      "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg"
+      "/api/uploads/products/mxfk205v-e392101df322.jpg"
   },
   "bridal-sarees": {
     subtitle: "Muhurtham Silk",
     tag: "Bridal Edit",
     tagColor: "bg-rose-800/90 text-amber-200",
     defaultImage:
-      "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg"
+      "/api/uploads/products/mxtx0k2v-52304f1396e0.jpg"
   }
 };
 
@@ -116,7 +116,7 @@ export function StitchWeaveFamilies({ catalogs, categories, fallbackImageBySlug 
         cat.imageUrl ||
         fallbackImg ||
         preset?.defaultImage ||
-        "/api/uploads/products/qykhe6ausxa7gskreldn.jpg";
+        "/api/uploads/products/mxfjg2nc-addf512af35f.jpg";
       // "minPricePaise" only exists on live catalog tiles (page.tsx builds it).
       // The fallback preset-only path has no real products yet → leave priceAmount null.
       const minPricePaise = "minPricePaise" in cat ? cat.minPricePaise : undefined;

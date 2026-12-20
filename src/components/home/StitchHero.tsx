@@ -32,7 +32,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
     ctaSecondaryLabel: "Contact Us",
     ctaSecondaryHref: "/contact",
     featureImageUrl:
-      "/api/uploads/products/qykhe6ausxa7gskreldn.jpg",
+      "/api/uploads/products/mxfjg2nc-addf512af35f.jpg",
     featureImageAlt: "Royal Violet Aarani Soft Silk Saree with Pure Zari Border",
     featureEyebrow: "Aarani Soft Silk",
     featureTitle: "Tradition Since 1994",
@@ -43,7 +43,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
   {
     id: "hs_default_2",
     imageUrl:
-      "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg",
+      "/api/uploads/products/mxtx0k2v-52304f1396e0.jpg",
     imageAlt: "Grand Bridal Zari Edit Handloom Saree",
     eyebrow: "The Wedding Edit · Pure Zari",
     headline: "For The Day",
@@ -55,7 +55,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
     ctaSecondaryLabel: "Wedding Trousseau",
     ctaSecondaryHref: "/contact",
     featureImageUrl:
-      "/api/uploads/products/ymfuoncj81pfa6l3ywna.jpg",
+      "/api/uploads/products/mxtx0k2v-52304f1396e0.jpg",
     featureImageAlt: "Crimson Bridal Zari Silk Saree",
     featureEyebrow: "Bridal Zari Edition",
     featureTitle: "Heritage Bridal Weave",
@@ -66,7 +66,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
   {
     id: "hs_default_3",
     imageUrl:
-      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg",
+      "/api/uploads/products/mxraza98-caa2a192625b.jpg",
     imageAlt: "Maheshwari Handloom Pure Cotton Saree",
     eyebrow: "Daily Handloom · Summer Drapes",
     headline: "Light as Air,",
@@ -78,7 +78,7 @@ const DEFAULT_HERO_SLIDES: HeroSlide[] = [
     ctaSecondaryLabel: "Care Guide",
     ctaSecondaryHref: "/care-guide",
     featureImageUrl:
-      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg",
+      "/api/uploads/products/mxraza98-caa2a192625b.jpg",
     featureImageAlt: "Maheshwari Handloom Saree in Amber Mustard",
     featureEyebrow: "Maheshwari Handloom",
     featureTitle: "Pure Comfort Handloom",
@@ -221,7 +221,7 @@ export function StitchHero({ slides = [], featureProducts = {} }: StitchHeroProp
   const visualImage =
     currentSlide?.featureImageUrl ||
     currentSlide?.imageUrl ||
-    "/api/uploads/products/qykhe6ausxa7gskreldn.jpg";
+    "/api/uploads/products/mxfjg2nc-addf512af35f.jpg";
   const visualAlt =
     currentSlide?.featureImageAlt ||
     currentSlide?.imageAlt ||

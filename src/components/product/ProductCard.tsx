@@ -82,7 +82,7 @@ export function ProductCard({ product, className, rating, compact = false }: Pro
       discount: onSale ? `${salePct}% OFF` : undefined,
       imageUrl:
         primary?.url ||
-        "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg",
+        "/api/uploads/products/mxfk205v-e392101df322.jpg",
       badge: weaveLabel,
       rating: rating?.avg ? Number(rating.avg.toFixed(1)) : undefined,
       reviewCount: rating?.count ?? undefined,

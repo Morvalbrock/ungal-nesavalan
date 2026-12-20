@@ -43,9 +43,9 @@ const DEFAULT_PRODUCTS = [
     originalPrice: "₹1,299",
     discount: "38% OFF",
     image:
-      "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg",
+      "/api/uploads/products/mxfk205v-e392101df322.jpg",
     thumbnails: [
-      "/api/uploads/products/xlkyzqueh0gj9wchifnj.jpg"
+      "/api/uploads/products/mxfk205v-e392101df322.jpg"
     ]
   },
   {
@@ -63,9 +63,9 @@ const DEFAULT_PRODUCTS = [
     originalPrice: "₹1,450",
     discount: "39% OFF",
     image:
-      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg",
+      "/api/uploads/products/mxraza98-caa2a192625b.jpg",
     thumbnails: [
-      "/api/uploads/products/omxjjqed2mkqhxfd0r2o.jpg"
+      "/api/uploads/products/mxraza98-caa2a192625b.jpg"
     ]
   },
   {
@@ -83,9 +83,9 @@ const DEFAULT_PRODUCTS = [
     originalPrice: "₹1,150",
     discount: "35% OFF",
     image:
-      "/api/uploads/products/qykhe6ausxa7gskreldn.jpg",
+      "/api/uploads/products/mxfjg2nc-addf512af35f.jpg",
     thumbnails: [
-      "/api/uploads/products/qykhe6ausxa7gskreldn.jpg"
+      "/api/uploads/products/mxfjg2nc-addf512af35f.jpg"
     ]
   }
 ];

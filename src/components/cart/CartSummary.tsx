@@ -1,11 +1,16 @@
 "use client";
-import Link from "next/link";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { BadgePercent, Tag, Wallet } from "lucide-react";
 import { useCartTotals } from "@/features/cart/cart.store";
 import { useAppliedCouponStore } from "@/features/coupons/applied-coupon.store";
 import { isCouponCompatibleWithPayment } from "@/features/coupons/format";
 import type { OnlinePaymentMethod } from "@/types/coupon";
 import { formatINR } from "@/lib/utils";
+import {
+  PaymentMethodModal,
+  type PaymentChoice
+} from "@/components/checkout/PaymentMethodModal";
 
 export function CartSummary({
   showCheckoutButton = true,
@@ -28,7 +33,14 @@ export function CartSummary({
   codDepositPaise?: number;
   codDuePaise?: number;
 }) {
+  const router = useRouter();
+  const [paymentModalOpen, setPaymentModalOpen] = useState(false);
   const { subtotal, count } = useCartTotals();
+
+  const handlePaymentSelect = (choice: PaymentChoice) => {
+    setPaymentModalOpen(false);
+    router.push(`/checkout?payment=${choice === "prepaid" ? "online" : "cod"}`);
+  };
   const applied = useAppliedCouponStore((s) => s.coupon);
   // Coupons are online-payment only. isCouponCompatibleWithPayment already
   // returns false for COD, but keeping the explicit guard here protects against
@@ -141,7 +153,15 @@ export function CartSummary({
                 Advance Payment (Pay Now)
               </dt>
               <dd className="font-semibold">
-                {codAdvance > 0 ? `−${formatINR(codAdvance)}` : "—"}
+                {typeof codDepositPaise !== "number" ? (
+                  <span className="text-xs font-medium text-purple-900/60">
+                    Calculated next
+                  </span>
+                ) : codAdvance > 0 ? (
+                  `−${formatINR(codAdvance)}`
+                ) : (
+                  "—"
+                )}
               </dd>
             </div>
 
@@ -172,21 +192,31 @@ export function CartSummary({
 
       {showCheckoutButton && (
         <div className="px-6 pb-6">
-          <Link
-            href="/checkout"
-            aria-disabled={count === 0}
+          <button
+            type="button"
+            disabled={count === 0}
+            onClick={() => setPaymentModalOpen(true)}
             className={`btn-primary mt-4 w-full font-semibold shadow-md shadow-brand-deep/20 ${
               count === 0 ? "pointer-events-none opacity-40" : ""
             }`}
           >
             Proceed to Checkout
-          </Link>
+          </button>
         </div>
       )}
 
       <div className="mx-6 mb-6 rounded-xl bg-purple-50/60 p-3 border border-purple-100 text-center text-xs text-purple-900/70">
         100% Weaver Direct · Authentic Handloom · Secure Checkout
       </div>
+
+      {showCheckoutButton && (
+        <PaymentMethodModal
+          open={paymentModalOpen}
+          onClose={() => setPaymentModalOpen(false)}
+          onSelect={handlePaymentSelect}
+          subtotalPaise={subtotal}
+        />
+      )}
     </div>
   );
 }

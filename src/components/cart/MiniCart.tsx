@@ -1,18 +1,30 @@
 "use client";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ShoppingBag } from "lucide-react";
 import { useCartHydrated, useCartStore, useCartTotals } from "@/features/cart/cart.store";
 import { formatINR } from "@/lib/utils";
+import {
+  PaymentMethodModal,
+  type PaymentChoice
+} from "@/components/checkout/PaymentMethodModal";
 import { CartLine } from "./CartLine";
 
 export function MiniCart() {
   const [open, setOpen] = useState(false);
+  const [paymentModalOpen, setPaymentModalOpen] = useState(false);
+  const router = useRouter();
   const hydrated = useCartHydrated();
   const items = useCartStore((s) => s.items);
   const { subtotal, count } = useCartTotals();
   const rootRef = useRef<HTMLDivElement>(null);
   const showCount = hydrated && count > 0;
+
+  const handlePaymentSelect = (choice: PaymentChoice) => {
+    setPaymentModalOpen(false);
+    router.push(`/checkout?payment=${choice === "prepaid" ? "online" : "cod"}`);
+  };
 
   useEffect(() => {
     if (!open) return;
@@ -77,15 +89,29 @@ export function MiniCart() {
                   <Link href="/cart" onClick={() => setOpen(false)} className="btn-ghost flex-1 text-center py-2 text-xs font-semibold">
                     View Cart
                   </Link>
-                  <Link href="/checkout" onClick={() => setOpen(false)} className="btn-primary flex-1 text-center py-2 text-xs font-semibold">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setOpen(false);
+                      setPaymentModalOpen(true);
+                    }}
+                    className="btn-primary flex-1 text-center py-2 text-xs font-semibold"
+                  >
                     Checkout
-                  </Link>
+                  </button>
                 </div>
               </div>
             </>
           )}
         </div>
       )}
+
+      <PaymentMethodModal
+        open={paymentModalOpen}
+        onClose={() => setPaymentModalOpen(false)}
+        onSelect={handlePaymentSelect}
+        subtotalPaise={subtotal}
+      />
     </div>
   );
 }

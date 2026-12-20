@@ -5,7 +5,18 @@ import { shippingChargesRepo, userRepo } from "@/server/repositories";
 
 export const metadata: Metadata = { title: "Checkout" };
 
-export default async function CheckoutPage() {
+export default async function CheckoutPage({
+  searchParams
+}: {
+  searchParams: Promise<{ payment?: string | string[] }>;
+}) {
+  const params = await searchParams;
+  const rawPayment = Array.isArray(params.payment) ? params.payment[0] : params.payment;
+  const normalized = rawPayment?.toLowerCase();
+  const hasExplicitPayment =
+    normalized === "cod" || normalized === "online" || normalized === "prepaid";
+  const initialPaymentMode: "prepaid" | "cod" = normalized === "cod" ? "cod" : "prepaid";
+
   const session = await getSession();
   const user = session ? await userRepo.findById(session.userId) : null;
 
@@ -34,6 +45,8 @@ export default async function CheckoutPage() {
       }
       shippingCharges={shippingCharges}
       shippingDefaults={shippingDefaults}
+      initialPaymentMode={initialPaymentMode}
+      hasExplicitPayment={hasExplicitPayment}
     />
   );
 }

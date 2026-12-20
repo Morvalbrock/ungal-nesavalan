@@ -239,7 +239,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
             </div>
 
             <div className="mt-6">
-              <PurchasePanel product={product} />
+              <PurchasePanel product={product} coupons={activeCoupons} />
             </div>
 
             <AvailableOffers coupons={activeCoupons} />

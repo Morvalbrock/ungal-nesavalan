@@ -1,8 +1,10 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { Smartphone, Wallet } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { useCartHydrated, useCartStore, useCartTotals } from "@/features/cart/cart.store";
+import { useAppliedCouponStore } from "@/features/coupons/applied-coupon.store";
 import { useAuth } from "@/features/auth/AuthContext";
 import { track } from "@/features/analytics/track";
 import type { AddressForm } from "@/features/checkout/checkout.schema";
@@ -10,27 +12,62 @@ import type { ShippingCharge, ShippingDefaults } from "@/types/shipping-charge";
 import type { OnlinePaymentMethod } from "@/types/coupon";
 import { AddressStep } from "./AddressStep";
 import { ReviewStep } from "./ReviewStep";
+import { PaymentMethodModal, type PaymentChoice } from "./PaymentMethodModal";
 
 type Step = "address" | "review";
 
 export function CheckoutFlow({
   prefill,
   shippingCharges,
-  shippingDefaults
+  shippingDefaults,
+  initialPaymentMode = "prepaid",
+  hasExplicitPayment = false
 }: {
   prefill?: { name?: string; email?: string; phone?: string };
   shippingCharges: ShippingCharge[];
   shippingDefaults: ShippingDefaults;
+  initialPaymentMode?: "prepaid" | "cod";
+  hasExplicitPayment?: boolean;
 }) {
   const hydrated = useCartHydrated();
   const items = useCartStore((s) => s.items);
   const { subtotal, count } = useCartTotals();
+  const clearCoupon = useAppliedCouponStore((s) => s.clear);
   const { user } = useAuth();
   const [step, setStep] = useState<Step>("address");
   const [address, setAddress] = useState<AddressForm | null>(null);
   const [preferredCourier, setPreferredCourier] = useState<string>("ST Courier");
-  const [paymentMode, setPaymentMode] = useState<"prepaid" | "cod">("prepaid");
+  const [paymentMode, setPaymentMode] = useState<"prepaid" | "cod">(initialPaymentMode);
   const [onlineMethod, setOnlineMethod] = useState<OnlinePaymentMethod>("upi");
+  const [paymentModalOpen, setPaymentModalOpen] = useState(!hasExplicitPayment);
+
+  // Sync payment mode if the URL query changes (e.g. client navigation).
+  useEffect(() => {
+    setPaymentMode(initialPaymentMode);
+    if (hasExplicitPayment) {
+      setPaymentModalOpen(false);
+    }
+  }, [initialPaymentMode, hasExplicitPayment]);
+
+  // Coupons never apply on Cash on Delivery — drop any stale applied coupon.
+  useEffect(() => {
+    if (paymentMode === "cod") {
+      clearCoupon();
+    }
+  }, [paymentMode, clearCoupon]);
+
+  const handlePaymentSelect = (choice: PaymentChoice) => {
+    setPaymentMode(choice);
+    if (choice === "cod") {
+      clearCoupon();
+    }
+    setPaymentModalOpen(false);
+    if (typeof window !== "undefined") {
+      const url = new URL(window.location.href);
+      url.searchParams.set("payment", choice === "prepaid" ? "online" : "cod");
+      window.history.replaceState(null, "", url.pathname + url.search);
+    }
+  };
 
   // Fire begin_checkout once per checkout mount with a non-empty cart.
   useEffect(() => {
@@ -96,9 +133,41 @@ export function CheckoutFlow({
         <h1 className="mt-3 font-heritage text-3xl sm:text-4xl text-brand-plum">Checkout</h1>
         <Steps step={step} onStepClick={(s) => (s === "address" ? setStep("address") : null)} />
 
+        {step === "address" && (
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-purple-200/80 bg-white px-4 py-3 text-xs sm:text-sm shadow-xs">
+            <div className="flex items-center gap-2.5 text-brand-plum">
+              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-purple-100 text-brand-purple">
+                {paymentMode === "cod" ? (
+                  <Wallet className="h-4 w-4" />
+                ) : (
+                  <Smartphone className="h-4 w-4" />
+                )}
+              </span>
+              <div>
+                <p className="font-bold leading-tight">
+                  {paymentMode === "cod" ? "Cash on Delivery" : "Online Payment"}
+                </p>
+                <p className="text-[11px] text-purple-900/65">
+                  {paymentMode === "cod"
+                    ? "Available for Tamil Nadu addresses · Online coupons do not apply."
+                    : "UPI, Card, or Net Banking · Eligible coupon auto-applies at review."}
+                </p>
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={() => setPaymentModalOpen(true)}
+              className="text-xs font-semibold text-brand-purple hover:underline"
+            >
+              Change
+            </button>
+          </div>
+        )}
+
         <div className="mt-8">
           {step === "address" && (
             <AddressStep
+              paymentMode={paymentMode}
               initial={
                 address ??
                 (prefill
@@ -146,6 +215,13 @@ export function CheckoutFlow({
           )}
         </div>
       </Container>
+
+      <PaymentMethodModal
+        open={paymentModalOpen}
+        onClose={() => setPaymentModalOpen(false)}
+        onSelect={handlePaymentSelect}
+        subtotalPaise={subtotal}
+      />
     </div>
   );
 }
