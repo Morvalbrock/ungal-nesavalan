@@ -584,7 +584,7 @@ function StitchThisWeeksWeaveInner({ products, ratings }: StitchThisWeeksWeavePr
                           ) : (
                             <>
                               <Zap className="h-3 w-3 text-amber-400 fill-amber-400 shrink-0" />
-                              <span className="truncate">Direct Buy</span>
+                              <span className="truncate">Buy Now</span>
                             </>
                           )}
                         </button>
@@ -827,7 +827,7 @@ function StitchThisWeeksWeaveInner({ products, ratings }: StitchThisWeeksWeavePr
                           ) : (
                             <>
                               <Zap className="h-3 w-3 xl:h-3.5 xl:w-3.5 text-amber-400 fill-amber-400 shrink-0" />
-                              <span className="truncate">Direct Buy</span>
+                              <span className="truncate">Buy Now</span>
                             </>
                           )}
                         </button>

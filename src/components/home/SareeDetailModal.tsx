@@ -447,7 +447,7 @@ export function SareeDetailModal() {
                     ) : (
                       <>
                         <Zap className="h-4 w-4 text-amber-300 fill-amber-300" />
-                        <span>Direct Buy Now &bull; {saree.price}</span>
+                        <span>Buy Now &bull; {saree.price}</span>
                       </>
                     )}
                   </button>

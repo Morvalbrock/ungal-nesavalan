@@ -314,7 +314,7 @@ export function PurchasePanel({
               ? "Sold out"
               : sizeRequiredButMissing
                 ? "Select a size"
-                : `Direct Buy Now · ${formatINR(unitPrice * effectiveQty)}`}
+                : `Buy Now · ${formatINR(unitPrice * effectiveQty)}`}
         </button>
       </div>
 

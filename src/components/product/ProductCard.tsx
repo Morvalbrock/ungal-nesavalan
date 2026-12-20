@@ -320,7 +320,7 @@ export function ProductCard({ product, className, rating, compact = false }: Pro
           ) : (
             <>
               <Zap className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-amber-400 fill-amber-400 shrink-0" />
-              <span className="truncate">Direct Buy</span>
+              <span className="truncate">Buy Now</span>
             </>
           )}
         </button>
