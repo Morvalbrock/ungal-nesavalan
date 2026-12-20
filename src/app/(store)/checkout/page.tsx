@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { CheckoutFlow } from "@/components/checkout/CheckoutFlow";
 import { getSession } from "@/features/auth/session";
 import { shippingChargesRepo, userRepo } from "@/server/repositories";
@@ -22,18 +23,20 @@ export default async function CheckoutPage() {
   ]);
 
   return (
-    <CheckoutFlow
-      prefill={
-        user
-          ? {
-              name: isPhoneAsName ? "" : user.name,
-              email: isDummyEmail ? "" : user.email,
-              phone: user.phone ?? ""
-            }
-          : { name: "", email: "", phone: "" }
-      }
-      shippingCharges={shippingCharges}
-      shippingDefaults={shippingDefaults}
-    />
+    <Suspense fallback={null}>
+      <CheckoutFlow
+        prefill={
+          user
+            ? {
+                name: isPhoneAsName ? "" : user.name,
+                email: isDummyEmail ? "" : user.email,
+                phone: user.phone ?? ""
+              }
+            : { name: "", email: "", phone: "" }
+        }
+        shippingCharges={shippingCharges}
+        shippingDefaults={shippingDefaults}
+      />
+    </Suspense>
   );
 }
