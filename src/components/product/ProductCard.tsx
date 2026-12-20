@@ -171,7 +171,7 @@ export function ProductCard({ product, className, rating, compact = false }: Pro
   return (
     <article
       className={cn(
-        "bg-white rounded-2xl border border-purple-100 p-2.5 sm:p-3 flex flex-col justify-between hover:shadow-lg transition-all relative group",
+        "bg-white rounded-2xl border border-purple-100 p-2.5 sm:p-3 flex flex-col justify-between hover:shadow-lg transition-all relative group min-w-0 overflow-hidden",
         className
       )}
     >
@@ -294,33 +294,33 @@ export function ProductCard({ product, className, rating, compact = false }: Pro
       </div>
 
       {/* Action Buttons: View & Direct Buy */}
-      <div className="mt-2.5 flex items-center gap-1.5">
+      <div className="mt-2.5 flex items-center gap-1.5 min-w-0 w-full">
         <button
           type="button"
           onClick={handleQuickView}
           aria-label="View saree details"
           title="View"
-          className="px-2.5 sm:px-3 py-1.5 rounded-full bg-purple-50/80 hover:bg-purple-100 text-[#4a044e] text-xs font-semibold transition-all border border-purple-200/80 flex items-center justify-center gap-1 shrink-0 whitespace-nowrap cursor-pointer shadow-2xs"
+          className="h-8 w-8 sm:h-auto sm:w-auto sm:px-2.5 sm:py-1.5 rounded-full bg-purple-50/80 hover:bg-purple-100 text-[#4a044e] text-xs font-semibold transition-all border border-purple-200/80 flex items-center justify-center gap-1 shrink-0 whitespace-nowrap cursor-pointer shadow-2xs"
         >
           <Eye className="h-3.5 w-3.5 text-brand-purple shrink-0" />
-          <span>View</span>
+          <span className="hidden sm:inline">View</span>
         </button>
 
         <button
           type="button"
           onClick={handleDirectBuy}
           disabled={isBuying}
-          className="flex-1 py-1.5 px-2.5 sm:px-3 rounded-full bg-[#3b0744] hover:bg-[#4d0c58] text-white text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1 active:scale-95 disabled:opacity-75 whitespace-nowrap cursor-pointer"
+          className="flex-1 min-w-0 h-8 sm:h-auto py-1.5 px-2 sm:px-2.5 rounded-full bg-[#3b0744] hover:bg-[#4d0c58] text-white text-[11px] sm:text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1 active:scale-95 disabled:opacity-75 whitespace-nowrap cursor-pointer overflow-hidden"
         >
           {isBuying ? (
             <>
               <Loader2 className="h-3.5 w-3.5 animate-spin shrink-0 text-amber-300" />
-              <span className="whitespace-nowrap">Buying…</span>
+              <span className="truncate">Buying…</span>
             </>
           ) : (
             <>
-              <Zap className="h-3.5 w-3.5 text-amber-400 fill-amber-400 shrink-0" />
-              <span className="whitespace-nowrap">Direct Buy</span>
+              <Zap className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-amber-400 fill-amber-400 shrink-0" />
+              <span className="truncate">Direct Buy</span>
             </>
           )}
         </button>

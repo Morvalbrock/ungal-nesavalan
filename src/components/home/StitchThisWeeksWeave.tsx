@@ -530,7 +530,7 @@ function StitchThisWeeksWeaveInner({ products, ratings }: StitchThisWeeksWeavePr
                         </div>
                       </div>
 
-                      <div className="mt-2 flex items-center gap-1">
+                      <div className="mt-2 flex items-center gap-1.5 min-w-0 w-full">
                         <button
                           type="button"
                           onClick={(e) => {
@@ -563,10 +563,9 @@ function StitchThisWeeksWeaveInner({ products, ratings }: StitchThisWeeksWeavePr
                           }}
                           aria-label="View saree details"
                           title="View"
-                          className="px-2 py-1.5 rounded-full bg-purple-50/80 hover:bg-purple-100 text-[#4a044e] text-[10.5px] font-semibold transition-all border border-purple-200/80 flex items-center justify-center gap-1 shrink-0 whitespace-nowrap cursor-pointer shadow-2xs"
+                          className="h-7 w-7 rounded-full bg-purple-50/80 hover:bg-purple-100 text-[#4a044e] transition-all border border-purple-200/80 flex items-center justify-center shrink-0 cursor-pointer shadow-2xs"
                         >
-                          <Eye className="h-3 w-3 text-brand-purple shrink-0" />
-                          <span>View</span>
+                          <Eye className="h-3.5 w-3.5 text-brand-purple shrink-0" />
                         </button>
                         <button
                           type="button"
@@ -575,17 +574,17 @@ function StitchThisWeeksWeaveInner({ products, ratings }: StitchThisWeeksWeavePr
                             handleDirectBuy(p);
                           }}
                           disabled={buyingId === p.id}
-                          className="flex-1 py-1.5 px-2 rounded-full bg-[#3b0744] hover:bg-[#4d0c58] text-white text-[10.5px] font-bold transition-all shadow-sm flex items-center justify-center gap-1 active:scale-95 disabled:opacity-75 whitespace-nowrap cursor-pointer"
+                          className="flex-1 min-w-0 h-7 px-2 rounded-full bg-[#3b0744] hover:bg-[#4d0c58] text-white text-[10.5px] font-bold transition-all shadow-sm flex items-center justify-center gap-1 active:scale-95 disabled:opacity-75 whitespace-nowrap cursor-pointer overflow-hidden"
                         >
                           {buyingId === p.id ? (
                             <>
                               <Loader2 className="h-3 w-3 animate-spin shrink-0 text-amber-300" />
-                              <span className="whitespace-nowrap">Adding…</span>
+                              <span className="truncate">Adding…</span>
                             </>
                           ) : (
                             <>
                               <Zap className="h-3 w-3 text-amber-400 fill-amber-400 shrink-0" />
-                              <span className="whitespace-nowrap">Direct Buy</span>
+                              <span className="truncate">Direct Buy</span>
                             </>
                           )}
                         </button>
@@ -773,7 +772,7 @@ function StitchThisWeeksWeaveInner({ products, ratings }: StitchThisWeeksWeavePr
                       </div>
 
                       {/* Action Buttons: View & Direct Buy */}
-                      <div className="mt-2.5 flex items-center gap-1.5">
+                      <div className="mt-2.5 flex items-center gap-1.5 min-w-0 w-full">
                         <button
                           type="button"
                           onClick={(e) => {
@@ -806,10 +805,10 @@ function StitchThisWeeksWeaveInner({ products, ratings }: StitchThisWeeksWeavePr
                           }}
                           aria-label="View saree details"
                           title="View"
-                          className="px-2.5 sm:px-3 py-1.5 rounded-full bg-purple-50/80 hover:bg-purple-100 text-[#4a044e] text-xs font-semibold transition-all border border-purple-200/80 flex items-center justify-center gap-1 shrink-0 whitespace-nowrap cursor-pointer shadow-2xs"
+                          className="h-8 w-8 xl:h-auto xl:w-auto xl:px-2.5 xl:py-1.5 rounded-full bg-purple-50/80 hover:bg-purple-100 text-[#4a044e] text-xs font-semibold transition-all border border-purple-200/80 flex items-center justify-center gap-1 shrink-0 whitespace-nowrap cursor-pointer shadow-2xs"
                         >
                           <Eye className="h-3.5 w-3.5 text-brand-purple shrink-0" />
-                          <span>View</span>
+                          <span className="hidden xl:inline">View</span>
                         </button>
                         <button
                           type="button"
@@ -818,17 +817,17 @@ function StitchThisWeeksWeaveInner({ products, ratings }: StitchThisWeeksWeavePr
                             handleDirectBuy(p);
                           }}
                           disabled={buyingId === p.id}
-                          className="flex-1 py-1.5 px-2.5 sm:px-3 rounded-full bg-[#3b0744] hover:bg-[#4d0c58] text-white text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1 active:scale-95 disabled:opacity-75 whitespace-nowrap cursor-pointer"
+                          className="flex-1 min-w-0 h-8 xl:h-auto py-1.5 px-2 xl:px-2.5 rounded-full bg-[#3b0744] hover:bg-[#4d0c58] text-white text-[11px] xl:text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1 active:scale-95 disabled:opacity-75 whitespace-nowrap cursor-pointer overflow-hidden"
                         >
                           {buyingId === p.id ? (
                             <>
                               <Loader2 className="h-3.5 w-3.5 animate-spin shrink-0 text-amber-300" />
-                              <span className="whitespace-nowrap">Adding…</span>
+                              <span className="truncate">Adding…</span>
                             </>
                           ) : (
                             <>
-                              <Zap className="h-3.5 w-3.5 text-amber-400 fill-amber-400 shrink-0" />
-                              <span className="whitespace-nowrap">Direct Buy</span>
+                              <Zap className="h-3 w-3 xl:h-3.5 xl:w-3.5 text-amber-400 fill-amber-400 shrink-0" />
+                              <span className="truncate">Direct Buy</span>
                             </>
                           )}
                         </button>
