@@ -3,24 +3,16 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Check, ShoppingBag, Zap } from "lucide-react";
 import type { Product } from "@/types/product";
-import type { Coupon } from "@/types/coupon";
 import { useCartStore } from "@/features/cart/cart.store";
 import { makeCartLineKey } from "@/features/cart/cart.types";
 import { useSelectedVariantStore } from "@/features/products/selected-variant.store";
 import { track } from "@/features/analytics/track";
 import { cn, formatINR } from "@/lib/utils";
 import { WishlistButton } from "./WishlistButton";
-import { PaymentMethodModal, type PaymentChoice } from "./PaymentMethodModal";
 
 const MAX_PURCHASE_LIMIT = 30;
 
-export function PurchasePanel({
-  product,
-  coupons = []
-}: {
-  product: Product;
-  coupons?: Coupon[];
-}) {
+export function PurchasePanel({ product }: { product: Product }) {
   const firstInStock = useMemo(
     () => product.variants.find((v) => v.stock > 0) ?? product.variants[0],
     [product.variants]
@@ -29,7 +21,6 @@ export function PurchasePanel({
   const [typedQty, setTypedQty] = useState("1");
   const [justAdded, setJustAdded] = useState(false);
   const [buyingNow, setBuyingNow] = useState(false);
-  const [paymentModalOpen, setPaymentModalOpen] = useState(false);
   const addItem = useCartStore((s) => s.addItem);
   const storeVariantId = useSelectedVariantStore((s) =>
     s.productId === product.id ? s.variantId : null
@@ -163,22 +154,10 @@ export function PurchasePanel({
   };
 
   const handleBuyNow = () => {
-    if (outOfStock) return;
-    if (hasSizes && !selectedSize) return;
-    setPaymentModalOpen(true);
-  };
-
-  const handlePaymentChoice = (choice: PaymentChoice) => {
-    if (!addToCart()) {
-      setPaymentModalOpen(false);
-      return;
-    }
-    setPaymentModalOpen(false);
+    if (!addToCart()) return;
     setBuyingNow(true);
-    router.push(`/checkout?payment=${choice === "prepaid" ? "online" : "cod"}`);
+    router.push("/checkout");
   };
-
-  const primaryCoupon = coupons.find((c) => c.primary) ?? coupons[0] ?? null;
 
   // A single "Default" variant signals a product with no colour options
   // (set via the admin Basics → Stock field). Hide the colour label entirely.
@@ -322,13 +301,6 @@ export function PurchasePanel({
           <strong>Loom Direct Guarantee:</strong> 100% Authentic Handloom · Free shipping in Tamil Nadu &amp; India · 7-day hassle-free return
         </span>
       </div>
-
-      <PaymentMethodModal
-        open={paymentModalOpen}
-        onClose={() => setPaymentModalOpen(false)}
-        onSelect={handlePaymentChoice}
-        primaryCoupon={primaryCoupon}
-      />
     </div>
   );
 }

@@ -1,6 +1,5 @@
 "use client";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Container } from "@/components/layout/Container";
 import { useCartHydrated, useCartStore, useCartTotals } from "@/features/cart/cart.store";
@@ -27,13 +26,10 @@ export function CheckoutFlow({
   const items = useCartStore((s) => s.items);
   const { subtotal, count } = useCartTotals();
   const { user } = useAuth();
-  const searchParams = useSearchParams();
-  const paymentParam = searchParams?.get("payment");
-  const initialPaymentMode: "prepaid" | "cod" = paymentParam === "cod" ? "cod" : "prepaid";
   const [step, setStep] = useState<Step>("address");
   const [address, setAddress] = useState<AddressForm | null>(null);
   const [preferredCourier, setPreferredCourier] = useState<string>("ST Courier");
-  const [paymentMode, setPaymentMode] = useState<"prepaid" | "cod">(initialPaymentMode);
+  const [paymentMode, setPaymentMode] = useState<"prepaid" | "cod">("prepaid");
   const [onlineMethod, setOnlineMethod] = useState<OnlinePaymentMethod>("upi");
 
   // Fire begin_checkout once per checkout mount with a non-empty cart.
